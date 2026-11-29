@@ -1,83 +1,83 @@
 {
- "generated_at": "2026-11-28T12:07:46Z",
- "universe_declared_pypi": 1773,
+ "generated_at": "2026-11-29T12:14:04Z",
+ "universe_declared_pypi": 1736,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 92,
-  "desync_pct": 18.4,
+  "version_desync": 79,
+  "desync_pct": 15.8,
   "ci95": [
-   15.2,
-   22.0
+   12.9,
+   19.3
   ],
   "extrapolated_desync": [
-   269,
-   390
+   224,
+   335
   ],
-  "description_drift": 30,
-  "drift_pct": 6.0
+  "description_drift": 33,
+  "drift_pct": 6.6
  },
  "examples_drift": [
   {
-   "server": "io.github.Leviathan0x0/chronicle-mcp",
-   "pkg": "chronicle-mcp-server",
-   "prev": "Local MCP server to sync, clean, and index AI chat logs locally. Saves up to 40% context t",
-   "cur": "Local, private AI chat history search & memory MCP server: BM25 search over Cursor, Claude"
+   "server": "com.kashrock/kashrock-mcp",
+   "pkg": "kashrock-mcp",
+   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
+   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
   },
   {
-   "server": "io.github.AnnasMazhar/pyspark-mcp",
-   "pkg": "pyspark-tools",
-   "prev": "MCP server for SQL migration, AWS Glue job generation, and PySpark optimization",
-   "cur": "Not the live-Spark pyspark-mcp package \u2014 this is SQL\u2192PySpark/Glue codegen. MCP server for "
+   "server": "io.github.CSOAI-ORG/pdf-document-mcp",
+   "pkg": "pdf-document-mcp",
+   "prev": "AI-powered pdf document MCP server for agents. Supports extract text from pdf, convert pdf",
+   "cur": "Pdf Document Mcp: extract text from pdf (Extract text content from a PDF file. Optionally "
   },
   {
-   "server": "app.srift/srift",
-   "pkg": "srift",
-   "prev": "Send any file as a download link from the CLI, Python or an AI agent (MCP server). Encrypt",
-   "cur": "Decentralized, end-to-end encrypted P2P file transfer, chat and calls: human to human, hum"
+   "server": "io.github.Bortlesboat/bitcoin-mcp",
+   "pkg": "bitcoin-mcp",
+   "prev": "MCP server for Bitcoin \u2014 49 tools for AI agents to save money on fees. Zero config, works ",
+   "cur": "MCP server for Bitcoin \u2014 50 tools for AI agents using Bitcoin Core or a compatible API."
   },
   {
-   "server": "io.github.KitchenSink4AI/kitchensink4xl",
-   "pkg": "kitchensink4xl",
-   "prev": "Read and edit Excel (.xlsx) files with your AI assistant: formulas, tables, CSV and JSON, ",
-   "cur": "Read and edit Excel (.xlsx) files with your AI assistant: 131 actions, a backup before eve"
+   "server": "com.getsingularis/singularis",
+   "pkg": "singularis-mcp",
+   "prev": "Singularis is unlimited computation. Bring us your hardest problems. Free tryout, credits ",
+   "cur": "Bring us your hardest problems. Free tryout, credits up front; sharing results is requeste"
   },
   {
-   "server": "io.github.Massed-Compute/mcp",
-   "pkg": "massed-compute-mcp",
-   "prev": "MCP server for the Massed Compute API.",
-   "cur": "Stdio bridge to the hosted Massed Compute MCP endpoint \u2014 a verbatim JSON-RPC pass-through."
+   "server": "io.github.MilnaOS/kilonova-mcp",
+   "pkg": "kilonova-mcp",
+   "prev": "Persistent knowledge base MCP server for Claude Code \u2014 remember everything across sessions",
+   "cur": "Local-first persistent memory and structured Knowledge Base MCP server & Antigravity plugi"
   },
   {
-   "server": "io.github.BigJai/codemunch-pro",
-   "pkg": "codemunch-pro",
-   "prev": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve",
-   "cur": "DEPRECATED: renamed to tokennuke. Run: pip install tokennuke"
+   "server": "io.github.GoogleCloudPlatform/cxidk",
+   "pkg": "cxidk",
+   "prev": "A high-level API for Google's CX Insights.",
+   "cur": "AI-native Python toolkit, MCP server, and ADK toolset for Google Cloud Conversational Insi"
   },
   {
-   "server": "io.github.Hyperliquidguide/hyperliquid-guide",
-   "pkg": "hyperliquid-starter-bots",
-   "prev": "Starter trading bots for Hyperliquid plus a read-only MCP server for coding agents",
-   "cur": "Starter trading bots for Hyperliquid plus an MCP server for coding agents (read-only by de"
+   "server": "app.peil/peil-mcp",
+   "pkg": "peil-mcp",
+   "prev": "MCP server for Peil \u2014 log hours, draft invoices and check where you stand from an AI assis",
+   "cur": "MCP server for Peil \u2014 log hours, draft invoices, add expenses and check where you stand fr"
   },
   {
-   "server": "io.github.GabMJ23/nyambot-mcp",
-   "pkg": "nyambot-mcp",
-   "prev": "L'administration fran\u00e7aise pour vos agents IA \u2014 serveur MCP (communes, g\u00e9ocodage, risques ",
-   "cur": "La couche d'intelligence qui rend la donn\u00e9e publique fran\u00e7aise exploitable par vos agents "
+   "server": "com.coinrailz/mcp",
+   "pkg": "coinrailz-mcp",
+   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
+   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
   },
   {
-   "server": "io.github.FeraTerra/feraterra-sdk",
-   "pkg": "feraterra-sdk",
-   "prev": "FeraTerra / Arena Exchange official zero-dependency Python REST/WS, 64-byte HFT binary wir",
-   "cur": "FeraTerra / Arena Exchange official zero-dependency Python REST/WS, 64-byte HFT binary wir"
+   "server": "io.github.BigJai/tokennuke",
+   "pkg": "tokennuke",
+   "prev": "Nuke your token usage. Intelligent code indexer with O(1) symbol retrieval, hybrid search,",
+   "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
   },
   {
-   "server": "com.twelvetake/gimp-studio-mcp",
-   "pkg": "twelvetake-gimp-studio-mcp",
-   "prev": "A GIMP 3.x MCP server with structured returns, a compat layer, safety checkpoints, and pri",
-   "cur": "Model Context Protocol server that enables AI assistants to edit images in GIMP 3, with to"
+   "server": "io.github.Aitherium/aither-adk",
+   "pkg": "aither-adk",
+   "prev": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: fr",
+   "cur": "Deprecated alias for awdk - installs awdk, which provides the same `adk` commands."
   }
  ]
 }

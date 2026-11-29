@@ -1,95 +1,65 @@
 {
- "generated_at": "2026-11-28T12:07:37Z",
- "universe_declared_github_repos": 14099,
- "universe_declared_npm_packages": 4710,
+ "generated_at": "2026-11-29T12:13:55Z",
+ "universe_declared_github_repos": 14028,
+ "universe_declared_npm_packages": 4660,
  "github_sample": {
   "n": 1200,
-  "dead": 186,
-  "dead_pct": 15.5,
+  "dead": 179,
+  "dead_pct": 14.9,
   "ci95": [
-   13.6,
-   17.7
+   13.0,
+   17.0
   ],
-  "archived": 13,
-  "no_license": 127,
+  "archived": 11,
+  "no_license": 123,
   "stale_365d": 13,
   "extrapolated_dead": [
-   1917,
-   2496
+   1824,
+   2385
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 166,
-  "desync_pct": 20.8,
+  "version_desync": 180,
+  "desync_pct": 22.5,
   "ci95": [
-   18.1,
-   23.7
+   19.7,
+   25.5
   ],
-  "description_drift": 209,
-  "drift_pct": 26.1,
-  "desc_mismatch_vs_registry": 731,
-  "mismatch_pct": 91.4,
+  "description_drift": 197,
+  "drift_pct": 24.6,
+  "desc_mismatch_vs_registry": 745,
+  "mismatch_pct": 93.1,
   "extrapolated_desync": [
-   853,
-   1116
+   918,
+   1188
   ]
  },
  "examples_dead_repo": [
-  "junter1989k-ai/poland-invoice-mcp",
-  "entity-zero/entity-mcp",
-  "david025445/ankusi-wheel-fitment-data",
-  "CGABrew7/rentalanalytics",
-  "people-analyst/bicycle-guide",
-  "luogangan7-lgtm/HumauxMemory",
-  "AndrewVG23/nutrition_mcp",
-  "Ra-Pay-AI/rapay",
-  "FSHolmberg/gridually-mcp",
+  "BAS-More/Total-Recall",
+  "bwalvoord/gumball",
+  "kmdesle/sendinel-ai",
+  "ee324/a2awire",
+  "junter1989k-ai/ukraine-payments-mcp",
+  "junter1989k-ai/mexico-payments-mcp",
+  "autonomous-computer/omni-datastream",
+  "6mickswagger9/x402-risk-mcp",
+  "borissedov/pp-static-edge",
+  "Ghostkey316/vaultfire-mcp-server",
   "u00dxk2/agentic-news",
-  "Alfred768/prediction-router-portal",
-  "DabbleLabs-UK/BrainMop",
-  "Ansvar-Systems/Cypriot-law-mcp",
-  "VibeMirror-coder/humanmirror",
-  "talltimbersgroup/VolunteerReminder"
+  "Ageree/gateway-monitor",
+  "joeetdev/venture-estate",
+  "Muao/innate-personal-qualities",
+  "junter1989k-ai/belgium-payments-mcp"
  ],
  "examples_drift": [
   {
-   "server": "cc.ipforai/ipforai",
-   "pkg": "ipforai-mcp",
-   "prev": "MCP server: check whether your exit IP works for ChatGPT, Claude, Gemini and other AI serv",
-   "cur": "MCP server for ipforai.cc: check exit IP, AI official status (weather), regional API reach"
-  },
-  {
-   "server": "io.github.EzkielynaGroup/mcp-hari-libur-indonesia",
-   "pkg": "mcp-hari-libur-indonesia",
+   "server": "io.github.CloudCorpRecords/pdfporter",
+   "pkg": "@reneturcios/pdfporter",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Indonesian public holidays, cuti bersama (SKB 3 Menteri 2025-2027) and work"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/dashmetrics",
-   "pkg": "@reneturcios/dashmetrics",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Search Grafana dashboards, inspect datasources, query Prometheus and Loki, and read alert "
-  },
-  {
-   "server": "io.github.Mahesvannan/tx402",
-   "pkg": "tx402-mcp",
-   "prev": "MCP server for plain-English Algorand transaction explanations paid per call with x402.",
-   "cur": "MCP server for Algorand transaction, atomic-group, batch, and account-activity explanation"
-  },
-  {
-   "server": "im.peoplesearch/email-finder",
-   "pkg": "peoplesearch-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for PeopleSearch.im: search people and companies, reveal profiles, and fetch ve"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/prepboard",
-   "pkg": "@reneturcios/prepboard",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Calaf recruiting-workspace seeds via MCP: get the seed format, validate a seed, import a s"
+   "cur": "Convert documents, images and web pages to PDF and work with PDFs (merge, split, extract, "
   },
   {
    "server": "ai.neuralverge/neuralverge",
@@ -98,22 +68,52 @@
    "cur": "NeuralVerge MCP server: the data layer for agentic AI. Search, AI Extract and 300+ data so"
   },
   {
-   "server": "io.github.GilbertKamau/fpl-mcp",
-   "pkg": "fpl-mcp-server",
+   "server": "io.github.CloudCorpRecords/zscorecalc",
+   "pkg": "@reneturcios/zscorecalc",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Fantasy Premier League MCP server: data, points predictions, and transfer, captain and chi"
+   "cur": "Altman Z-Score for a US-listed ticker from SEC EDGAR data \u2014 score plus safe, grey or distr"
   },
   {
-   "server": "com.dataxapi/mcp",
-   "pkg": "@dataxapi/mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "DataXAPI's MCP server on stdio for Claude Desktop, Cursor, Cherry Studio, Cline and other "
+   "server": "com.dashboardbase/mcp",
+   "pkg": "@dashboardbase/mcp",
+   "prev": "MCP server that validates Dashboardbase widget endpoint responses and setup files against ",
+   "cur": "MCP server that validates dashboardbase widget endpoint responses and setup files against "
+  },
+  {
+   "server": "io.github.Braynexservices/nigeria-grid3-boundaries",
+   "pkg": "@braynexservices/nigeria-mcp-grid3-boundaries",
+   "prev": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b",
+   "cur": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b"
   },
   {
    "server": "ai.snapdiff/mcp",
    "pkg": "@corralimited/snapdiff-mcp",
    "prev": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect",
    "cur": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/imgpage",
+   "pkg": "@reneturcios/imgpage",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Render HTML to an image or PDF from your agent: a local bridge to the hosted html2img MCP "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/formwire",
+   "pkg": "@reneturcios/formwire",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Wire up contact forms from your agent: a local bridge to the hosted Formpaste MCP service "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/pageport",
+   "pkg": "@reneturcios/pageport",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Fetch a URL from the internet and return its contents as readable markdown, with slicing c"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/chatport",
+   "pkg": "@reneturcios/chatport",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "WhatsApp messaging through a self-hosted GoWA REST service: send text messages, contact ca"
   }
  ]
 }

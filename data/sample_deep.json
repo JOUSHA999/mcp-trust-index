@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-11-29T12:13:55Z",
- "universe_declared_github_repos": 14028,
- "universe_declared_npm_packages": 4660,
+ "generated_at": "2026-11-30T14:03:05Z",
+ "universe_declared_github_repos": 14002,
+ "universe_declared_npm_packages": 4588,
  "github_sample": {
   "n": 1200,
-  "dead": 179,
-  "dead_pct": 14.9,
+  "dead": 202,
+  "dead_pct": 16.8,
   "ci95": [
-   13.0,
-   17.0
+   14.8,
+   19.1
   ],
-  "archived": 11,
-  "no_license": 123,
-  "stale_365d": 13,
+  "archived": 9,
+  "no_license": 118,
+  "stale_365d": 15,
   "extrapolated_dead": [
-   1824,
-   2385
+   2072,
+   2674
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 180,
-  "desync_pct": 22.5,
+  "version_desync": 160,
+  "desync_pct": 20.0,
   "ci95": [
-   19.7,
-   25.5
+   17.4,
+   22.9
   ],
-  "description_drift": 197,
-  "drift_pct": 24.6,
-  "desc_mismatch_vs_registry": 745,
-  "mismatch_pct": 93.1,
+  "description_drift": 222,
+  "drift_pct": 27.8,
+  "desc_mismatch_vs_registry": 738,
+  "mismatch_pct": 92.2,
   "extrapolated_desync": [
-   918,
-   1188
+   798,
+   1051
   ]
  },
  "examples_dead_repo": [
-  "BAS-More/Total-Recall",
-  "bwalvoord/gumball",
-  "kmdesle/sendinel-ai",
+  "gibsonai/mcp",
   "ee324/a2awire",
-  "junter1989k-ai/ukraine-payments-mcp",
-  "junter1989k-ai/mexico-payments-mcp",
-  "autonomous-computer/omni-datastream",
-  "6mickswagger9/x402-risk-mcp",
-  "borissedov/pp-static-edge",
-  "Ghostkey316/vaultfire-mcp-server",
-  "u00dxk2/agentic-news",
-  "Ageree/gateway-monitor",
+  "junter1989k-ai/slovakia-payments-mcp",
+  "junter1989k-ai/japan-logistics-mcp",
+  "hanshs474/saymaker-mcp",
+  "jonwlee-dev/vibe-bi",
+  "danielarnaizcuesta/proceres",
+  "machiasturner/simmon-core",
+  "CryptoLibertus/myvideogift",
+  "FoundryNet/social-intel-mcp",
+  "agentdmai/agentdm",
+  "AMEOBIUS/opendaw-mcp",
+  "6mickswagger9/x402-image-mcp",
   "joeetdev/venture-estate",
-  "Muao/innate-personal-qualities",
-  "junter1989k-ai/belgium-payments-mcp"
+  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-faircharge-mcp"
  ],
  "examples_drift": [
   {
-   "server": "io.github.CloudCorpRecords/pdfporter",
-   "pkg": "@reneturcios/pdfporter",
+   "server": "io.github.LigiaAdam/reloop-role-intel",
+   "pkg": "reloop-role-intel-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Convert documents, images and web pages to PDF and work with PDFs (merge, split, extract, "
+   "cur": "MCP server for the ReLoop.me Role Intel API: capability intelligence for job ads. Free qui"
   },
   {
-   "server": "ai.neuralverge/neuralverge",
-   "pkg": "@neuralverge/mcp-server",
+   "server": "io.github.CloudCorpRecords/momentfind",
+   "pkg": "@reneturcios/momentfind",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "NeuralVerge MCP server: the data layer for agentic AI. Search, AI Extract and 300+ data so"
+   "cur": "Search attribution-verified public podcast moments and episode summaries with canonical li"
   },
   {
-   "server": "io.github.CloudCorpRecords/zscorecalc",
-   "pkg": "@reneturcios/zscorecalc",
+   "server": "io.github.AiGanak/llm-cost",
+   "pkg": "@aiganak/llm-cost-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Altman Z-Score for a US-listed ticker from SEC EDGAR data \u2014 score plus safe, grey or distr"
+   "cur": "MCP server for current LLM API prices, cost estimates, model comparisons and the language "
   },
   {
-   "server": "com.dashboardbase/mcp",
-   "pkg": "@dashboardbase/mcp",
-   "prev": "MCP server that validates Dashboardbase widget endpoint responses and setup files against ",
-   "cur": "MCP server that validates dashboardbase widget endpoint responses and setup files against "
+   "server": "com.cryptoquant/mcp-server",
+   "pkg": "cryptoquant-mcp",
+   "prev": "CryptoQuant MCP Server - On-chain analytics for Claude and AI coding agents",
+   "cur": "CryptoQuant MCP stdio proxy - connects MCP clients to the remote CryptoQuant MCP server"
   },
   {
-   "server": "io.github.Braynexservices/nigeria-grid3-boundaries",
-   "pkg": "@braynexservices/nigeria-mcp-grid3-boundaries",
-   "prev": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b",
-   "cur": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b"
-  },
-  {
-   "server": "ai.snapdiff/mcp",
-   "pkg": "@corralimited/snapdiff-mcp",
-   "prev": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect",
-   "cur": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/imgpage",
-   "pkg": "@reneturcios/imgpage",
+   "server": "io.github.CloudCorpRecords/typegap",
+   "pkg": "@reneturcios/typegap",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Render HTML to an image or PDF from your agent: a local bridge to the hosted html2img MCP "
+   "cur": "Type debt ranking per file: explicit any and TypeScript suppression comments counted per f"
   },
   {
-   "server": "io.github.CloudCorpRecords/formwire",
-   "pkg": "@reneturcios/formwire",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Wire up contact forms from your agent: a local bridge to the hosted Formpaste MCP service "
+   "server": "com.crustapi/search",
+   "pkg": "crustapi-mcp",
+   "prev": "MCP server for CrustAPI. Lets AI agents pull live Google data (Search, Maps, News, Shoppin",
+   "cur": "Google Maps and public LinkedIn data for AI agents. Pay only for results."
   },
   {
-   "server": "io.github.CloudCorpRecords/pageport",
-   "pkg": "@reneturcios/pageport",
+   "server": "io.github.CloudCorpRecords/gitcleanplan",
+   "pkg": "@reneturcios/gitcleanplan",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Fetch a URL from the internet and return its contents as readable markdown, with slicing c"
+   "cur": "Plan stale and merged branch cleanup from branch data: a keep / review / delete decision w"
   },
   {
-   "server": "io.github.CloudCorpRecords/chatport",
-   "pkg": "@reneturcios/chatport",
+   "server": "io.github.CloudCorpRecords/factdocs",
+   "pkg": "@reneturcios/factdocs",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "WhatsApp messaging through a self-hosted GoWA REST service: send text messages, contact ca"
+   "cur": "Ecuafact API documentation: guides, error codes, example e-invoices and OpenAPI reference."
+  },
+  {
+   "server": "com.renzojohnson/google-slides-mcp",
+   "pkg": "@renzo.johnson/google-slides-mcp",
+   "prev": "Google Slides MCP server for Claude Code, Cursor, Copilot and five more AI agents.",
+   "cur": "Google Slides MCP server for Claude Code, Cursor, Copilot and five more AI agents. mcprush"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/matixworks",
+   "pkg": "@reneturcios/matixworks",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "A software studio's public site data \u2014 open positions, case studies and company profile \u2014 "
   }
  ]
 }

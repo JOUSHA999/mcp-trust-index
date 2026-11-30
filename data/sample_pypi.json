@@ -1,71 +1,29 @@
 {
- "generated_at": "2026-11-29T12:14:04Z",
- "universe_declared_pypi": 1736,
+ "generated_at": "2026-11-30T14:03:10Z",
+ "universe_declared_pypi": 1697,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 79,
-  "desync_pct": 15.8,
+  "version_desync": 81,
+  "desync_pct": 16.2,
   "ci95": [
-   12.9,
-   19.3
+   13.2,
+   19.7
   ],
   "extrapolated_desync": [
    224,
-   335
+   334
   ],
-  "description_drift": 33,
-  "drift_pct": 6.6
+  "description_drift": 30,
+  "drift_pct": 6.0
  },
  "examples_drift": [
   {
-   "server": "com.kashrock/kashrock-mcp",
-   "pkg": "kashrock-mcp",
-   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
-   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
-  },
-  {
-   "server": "io.github.CSOAI-ORG/pdf-document-mcp",
-   "pkg": "pdf-document-mcp",
-   "prev": "AI-powered pdf document MCP server for agents. Supports extract text from pdf, convert pdf",
-   "cur": "Pdf Document Mcp: extract text from pdf (Extract text content from a PDF file. Optionally "
-  },
-  {
-   "server": "io.github.Bortlesboat/bitcoin-mcp",
-   "pkg": "bitcoin-mcp",
-   "prev": "MCP server for Bitcoin \u2014 49 tools for AI agents to save money on fees. Zero config, works ",
-   "cur": "MCP server for Bitcoin \u2014 50 tools for AI agents using Bitcoin Core or a compatible API."
-  },
-  {
-   "server": "com.getsingularis/singularis",
-   "pkg": "singularis-mcp",
-   "prev": "Singularis is unlimited computation. Bring us your hardest problems. Free tryout, credits ",
-   "cur": "Bring us your hardest problems. Free tryout, credits up front; sharing results is requeste"
-  },
-  {
-   "server": "io.github.MilnaOS/kilonova-mcp",
-   "pkg": "kilonova-mcp",
-   "prev": "Persistent knowledge base MCP server for Claude Code \u2014 remember everything across sessions",
-   "cur": "Local-first persistent memory and structured Knowledge Base MCP server & Antigravity plugi"
-  },
-  {
-   "server": "io.github.GoogleCloudPlatform/cxidk",
-   "pkg": "cxidk",
-   "prev": "A high-level API for Google's CX Insights.",
-   "cur": "AI-native Python toolkit, MCP server, and ADK toolset for Google Cloud Conversational Insi"
-  },
-  {
-   "server": "app.peil/peil-mcp",
-   "pkg": "peil-mcp",
-   "prev": "MCP server for Peil \u2014 log hours, draft invoices and check where you stand from an AI assis",
-   "cur": "MCP server for Peil \u2014 log hours, draft invoices, add expenses and check where you stand fr"
-  },
-  {
-   "server": "com.coinrailz/mcp",
-   "pkg": "coinrailz-mcp",
-   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
-   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
+   "server": "io.github.Alenroyfeild/ai-dev-workspace",
+   "pkg": "ai-dev-workspace",
+   "prev": "Shared task memory for AI coding assistants: Claude Code, Codex, Cursor, Copilot, Gemini C",
+   "cur": "Local Markdown memory your AI coding agents share: Claude Code, Codex, Cursor (preview) an"
   },
   {
    "server": "io.github.BigJai/tokennuke",
@@ -74,10 +32,52 @@
    "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
   },
   {
-   "server": "io.github.Aitherium/aither-adk",
-   "pkg": "aither-adk",
-   "prev": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: fr",
-   "cur": "Deprecated alias for awdk - installs awdk, which provides the same `adk` commands."
+   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
+   "pkg": "veles-finance-mcp",
+   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
+   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+  },
+  {
+   "server": "io.github.Jason26214/computer-use-omni",
+   "pkg": "computer-use-omni",
+   "prev": "Windows computer-use MCP for the Claude Code CLI \u2014 a 1:1 replica of Claude Desktop's compu",
+   "cur": "Renamed: this project is now published as omni-computer-use-mcp. This package just forward"
+  },
+  {
+   "server": "io.github.Fino-wind/vaultbeat",
+   "pkg": "vaultbeat-mcp",
+   "prev": "Local MCP server for Vaultbeat \u2014 AI Health Sync: your AI agent reads your end-to-end-encry",
+   "cur": "Renamed to vaultbeat-apple-health. This package forwards to it \u2014 install vaultbeat-apple-h"
+  },
+  {
+   "server": "app.peil/peil-mcp",
+   "pkg": "peil-mcp",
+   "prev": "MCP server for Peil \u2014 log hours, draft invoices and check where you stand from an AI assis",
+   "cur": "MCP server for Peil \u2014 log hours, draft invoices, add expenses and check where you stand fr"
+  },
+  {
+   "server": "io.github.19Alma98/trekking-mcp",
+   "pkg": "trekking-mcp",
+   "prev": "Server MCP per sentieri, rifugi e condizioni di montagna sulle Alpi italiane",
+   "cur": "Server MCP per sentieri, rifugi e condizioni di montagna sul territorio italiano"
+  },
+  {
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+  },
+  {
+   "server": "com.cgajs/nl2cga-mcp",
+   "pkg": "nl2cga-mcp",
+   "prev": "NL2CGA Cloud MCP server: natural language to CGA rules for MCP clients (kimi code, codex, ",
+   "cur": "MCP server for nl2cga.com"
+  },
+  {
+   "server": "com.matlogica/aadc-mcp",
+   "pkg": "aadc-mcp",
+   "prev": "MatLogica AADC and the AADC Tracer from your coding agent: a local MCP server that checks ",
+   "cur": "MatLogica AADC from your coding agent: exact AAD derivatives and Greeks for Python pricers"
   }
  ]
 }

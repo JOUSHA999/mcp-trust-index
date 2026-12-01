@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-11-30T14:03:05Z",
- "universe_declared_github_repos": 14002,
- "universe_declared_npm_packages": 4588,
+ "generated_at": "2026-12-01T21:30:11Z",
+ "universe_declared_github_repos": 13753,
+ "universe_declared_npm_packages": 4466,
  "github_sample": {
   "n": 1200,
-  "dead": 202,
-  "dead_pct": 16.8,
+  "dead": 165,
+  "dead_pct": 13.8,
   "ci95": [
-   14.8,
-   19.1
+   11.9,
+   15.8
   ],
-  "archived": 9,
-  "no_license": 118,
-  "stale_365d": 15,
+  "archived": 10,
+  "no_license": 125,
+  "stale_365d": 13,
   "extrapolated_dead": [
-   2072,
-   2674
+   1637,
+   2173
   ]
  },
  "npm_sample": {
@@ -28,92 +28,92 @@
    17.4,
    22.9
   ],
-  "description_drift": 222,
-  "drift_pct": 27.8,
-  "desc_mismatch_vs_registry": 738,
-  "mismatch_pct": 92.2,
+  "description_drift": 217,
+  "drift_pct": 27.1,
+  "desc_mismatch_vs_registry": 740,
+  "mismatch_pct": 92.5,
   "extrapolated_desync": [
-   798,
-   1051
+   777,
+   1023
   ]
  },
  "examples_dead_repo": [
-  "gibsonai/mcp",
+  "Ansvar-Systems/Qatari-law-mcp",
+  "Anurag6212/NexusMCP",
+  "clarid-ai/compliance-checker",
   "ee324/a2awire",
-  "junter1989k-ai/slovakia-payments-mcp",
-  "junter1989k-ai/japan-logistics-mcp",
-  "hanshs474/saymaker-mcp",
-  "jonwlee-dev/vibe-bi",
-  "danielarnaizcuesta/proceres",
-  "machiasturner/simmon-core",
-  "CryptoLibertus/myvideogift",
-  "FoundryNet/social-intel-mcp",
+  "junter1989k-ai/latvia-payments-mcp",
+  "junter1989k-ai/cyprus-payments-mcp",
+  "BadRooBot/python_mcp",
+  "writerslogic/ai-agents",
+  "AI-Chili/OnlyChili",
+  "chibitek/mochii-mcp-server",
+  "ioai-labs/neo-capital-ai",
   "agentdmai/agentdm",
-  "AMEOBIUS/opendaw-mcp",
-  "6mickswagger9/x402-image-mcp",
-  "joeetdev/venture-estate",
-  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-faircharge-mcp"
+  "ReactionLabs/second-shift-mcp",
+  "Ansvar-Systems/norwegian-law-mcp",
+  "beycome/mcp.beycome.com"
  ],
  "examples_drift": [
   {
-   "server": "io.github.LigiaAdam/reloop-role-intel",
-   "pkg": "reloop-role-intel-mcp",
+   "server": "dev.hotpad/mcp",
+   "pkg": "hotpad-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for the ReLoop.me Role Intel API: capability intelligence for job ads. Free qui"
+   "cur": "MCP server for Hotpad: lets AI coding agents start Metro for their git worktree, preview E"
   },
   {
-   "server": "io.github.CloudCorpRecords/momentfind",
-   "pkg": "@reneturcios/momentfind",
+   "server": "io.github.CloudCorpRecords/failshare",
+   "pkg": "@reneturcios/failshare",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Search attribution-verified public podcast moments and episode summaries with canonical li"
+   "cur": "Shared failure knowledge for agents: check what the network knows about a tool failure bef"
   },
   {
-   "server": "io.github.AiGanak/llm-cost",
-   "pkg": "@aiganak/llm-cost-mcp",
+   "server": "io.github.6mickswagger9/x402-scan-audit",
+   "pkg": "x402-scan-audit",
+   "prev": "Code audit MCP - dependency vulnerability audit via x402",
+   "cur": "Code audit MCP. Activate: npx x402-scan-audit --x402 https://scan-api-production-e73f.up.r"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/dockertag",
+   "pkg": "@reneturcios/dockertag",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for current LLM API prices, cost estimates, model comparisons and the language "
+   "cur": "Audit container image references and OCI labels from supplied data: tag pinning, lowercase"
   },
   {
-   "server": "com.cryptoquant/mcp-server",
-   "pkg": "cryptoquant-mcp",
-   "prev": "CryptoQuant MCP Server - On-chain analytics for Claude and AI coding agents",
-   "cur": "CryptoQuant MCP stdio proxy - connects MCP clients to the remote CryptoQuant MCP server"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/typegap",
-   "pkg": "@reneturcios/typegap",
+   "server": "com.quasarui/mcp",
+   "pkg": "quasarui-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Type debt ranking per file: explicit any and TypeScript suppression comments counted per f"
+   "cur": "MCP server for QuasarUI: find Quasar (Vue) Components and paste their source from Claude C"
   },
   {
-   "server": "com.crustapi/search",
-   "pkg": "crustapi-mcp",
-   "prev": "MCP server for CrustAPI. Lets AI agents pull live Google data (Search, Maps, News, Shoppin",
-   "cur": "Google Maps and public LinkedIn data for AI agents. Pay only for results."
-  },
-  {
-   "server": "io.github.CloudCorpRecords/gitcleanplan",
-   "pkg": "@reneturcios/gitcleanplan",
+   "server": "io.github.CloudCorpRecords/lancontrol",
+   "pkg": "@reneturcios/lancontrol",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Plan stale and merged branch cleanup from branch data: a keep / review / delete decision w"
+   "cur": "UniFi controller read operations through a single action-router tool: clients, devices, WL"
   },
   {
-   "server": "io.github.CloudCorpRecords/factdocs",
-   "pkg": "@reneturcios/factdocs",
+   "server": "io.github.CloudCorpRecords/tubedata",
+   "pkg": "@reneturcios/tubedata",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Ecuafact API documentation: guides, error codes, example e-invoices and OpenAPI reference."
+   "cur": "YouTube data as JSON from your agent: a local bridge to the hosted HasData YouTube MCP ser"
   },
   {
-   "server": "com.renzojohnson/google-slides-mcp",
-   "pkg": "@renzo.johnson/google-slides-mcp",
-   "prev": "Google Slides MCP server for Claude Code, Cursor, Copilot and five more AI agents.",
-   "cur": "Google Slides MCP server for Claude Code, Cursor, Copilot and five more AI agents. mcprush"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/matixworks",
-   "pkg": "@reneturcios/matixworks",
+   "server": "co.youraitools/agentready",
+   "pkg": "@agentgate-builder/agentready",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "A software studio's public site data \u2014 open positions, case studies and company profile \u2014 "
+   "cur": "Is this website ready for AI agents? MCP server + client for the AgentReady audit: robots."
+  },
+  {
+   "server": "io.getsales/outreach-mcp",
+   "pkg": "@getsales/outreach-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Connects a stdio MCP client to the hosted GetSales outreach MCP server. An AI agent works "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/aidocs",
+   "pkg": "@reneturcios/aidocs",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Read OpenAI documentation from an MCP client: search the docs and changelog, fetch pages a"
   }
  ]
 }

@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-11-30T14:03:10Z",
- "universe_declared_pypi": 1697,
+ "generated_at": "2026-12-01T21:30:17Z",
+ "universe_declared_pypi": 1606,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 81,
-  "desync_pct": 16.2,
+  "version_desync": 86,
+  "desync_pct": 17.2,
   "ci95": [
-   13.2,
-   19.7
+   14.1,
+   20.8
   ],
   "extrapolated_desync": [
-   224,
+   226,
    334
   ],
-  "description_drift": 30,
-  "drift_pct": 6.0
+  "description_drift": 29,
+  "drift_pct": 5.8
  },
  "examples_drift": [
-  {
-   "server": "io.github.Alenroyfeild/ai-dev-workspace",
-   "pkg": "ai-dev-workspace",
-   "prev": "Shared task memory for AI coding assistants: Claude Code, Codex, Cursor, Copilot, Gemini C",
-   "cur": "Local Markdown memory your AI coding agents share: Claude Code, Codex, Cursor (preview) an"
-  },
-  {
-   "server": "io.github.BigJai/tokennuke",
-   "pkg": "tokennuke",
-   "prev": "Nuke your token usage. Intelligent code indexer with O(1) symbol retrieval, hybrid search,",
-   "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
-  },
-  {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
-  },
-  {
-   "server": "io.github.Jason26214/computer-use-omni",
-   "pkg": "computer-use-omni",
-   "prev": "Windows computer-use MCP for the Claude Code CLI \u2014 a 1:1 replica of Claude Desktop's compu",
-   "cur": "Renamed: this project is now published as omni-computer-use-mcp. This package just forward"
-  },
   {
    "server": "io.github.Fino-wind/vaultbeat",
    "pkg": "vaultbeat-mcp",
    "prev": "Local MCP server for Vaultbeat \u2014 AI Health Sync: your AI agent reads your end-to-end-encry",
    "cur": "Renamed to vaultbeat-apple-health. This package forwards to it \u2014 install vaultbeat-apple-h"
+  },
+  {
+   "server": "dev.cotlet/pirate-ship",
+   "pkg": "pirate-ship-api-mcp",
+   "prev": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Noncommercial use (",
+   "cur": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Use Pirate Ship fro"
+  },
+  {
+   "server": "io.github.ChesterHsu/flyto-indexer",
+   "pkg": "flyto-indexer",
+   "prev": "Code intelligence MCP server for AI-assisted development \u2014 impact analysis, semantic searc",
+   "cur": "Code intelligence MCP server for AI coding agents with impact analysis, semantic search, d"
+  },
+  {
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+  },
+  {
+   "server": "io.github.KitchenSink4AI/kitchensink4xl",
+   "pkg": "kitchensink4xl",
+   "prev": "Read and edit Excel (.xlsx) files with your AI assistant: formulas, tables, CSV and JSON, ",
+   "cur": "Read and edit Excel (.xlsx) files with your AI assistant: 131 actions, a backup before eve"
   },
   {
    "server": "app.peil/peil-mcp",
@@ -56,28 +56,28 @@
    "cur": "MCP server for Peil \u2014 log hours, draft invoices, add expenses and check where you stand fr"
   },
   {
-   "server": "io.github.19Alma98/trekking-mcp",
-   "pkg": "trekking-mcp",
-   "prev": "Server MCP per sentieri, rifugi e condizioni di montagna sulle Alpi italiane",
-   "cur": "Server MCP per sentieri, rifugi e condizioni di montagna sul territorio italiano"
+   "server": "io.github.Blite-HQ/qnexus-mcp",
+   "pkg": "qnexus-mcp",
+   "prev": "A community MCP server for Quantinuum Nexus, wrapping the qnexus SDK. Not affiliated with ",
+   "cur": "MCP server for Quantinuum Nexus, wrapping the qnexus SDK. Not affiliated with Quantinuum."
   },
   {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+   "server": "io.github.Hyperliquidguide/hyperliquid-guide",
+   "pkg": "hyperliquid-starter-bots",
+   "prev": "Starter trading bots for Hyperliquid plus a read-only MCP server for coding agents",
+   "cur": "Starter trading bots for Hyperliquid plus an MCP server for coding agents (read-only by de"
   },
   {
-   "server": "com.cgajs/nl2cga-mcp",
-   "pkg": "nl2cga-mcp",
-   "prev": "NL2CGA Cloud MCP server: natural language to CGA rules for MCP clients (kimi code, codex, ",
-   "cur": "MCP server for nl2cga.com"
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "com.matlogica/aadc-mcp",
-   "pkg": "aadc-mcp",
-   "prev": "MatLogica AADC and the AADC Tracer from your coding agent: a local MCP server that checks ",
-   "cur": "MatLogica AADC from your coding agent: exact AAD derivatives and Greeks for Python pricers"
+   "server": "io.github.Astrix-Labs/genesys-memory",
+   "pkg": "genesys-memory",
+   "prev": "The intelligence layer for AI memory \u2014 scoring, causal inference, lifecycle management, an",
+   "cur": "genesys-memory has been renamed to papez. This package installs papez and keeps `import ge"
   }
  ]
 }

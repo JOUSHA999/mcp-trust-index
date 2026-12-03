@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-01T21:30:11Z",
- "universe_declared_github_repos": 13753,
- "universe_declared_npm_packages": 4466,
+ "generated_at": "2026-12-03T02:40:47Z",
+ "universe_declared_github_repos": 13704,
+ "universe_declared_npm_packages": 4430,
  "github_sample": {
   "n": 1200,
-  "dead": 165,
-  "dead_pct": 13.8,
+  "dead": 168,
+  "dead_pct": 14.0,
   "ci95": [
-   11.9,
-   15.8
+   12.2,
+   16.1
   ],
   "archived": 10,
-  "no_license": 125,
-  "stale_365d": 13,
+  "no_license": 123,
+  "stale_365d": 12,
   "extrapolated_dead": [
-   1637,
-   2173
+   1672,
+   2206
   ]
  },
  "npm_sample": {
@@ -28,92 +28,92 @@
    17.4,
    22.9
   ],
-  "description_drift": 217,
-  "drift_pct": 27.1,
-  "desc_mismatch_vs_registry": 740,
-  "mismatch_pct": 92.5,
+  "description_drift": 222,
+  "drift_pct": 27.8,
+  "desc_mismatch_vs_registry": 739,
+  "mismatch_pct": 92.4,
   "extrapolated_desync": [
-   777,
-   1023
+   771,
+   1014
   ]
  },
  "examples_dead_repo": [
-  "Ansvar-Systems/Qatari-law-mcp",
-  "Anurag6212/NexusMCP",
-  "clarid-ai/compliance-checker",
+  "OperatingSystem-1/website",
+  "AndrewVG23/vosters_rosters",
+  "AtlasDataDenmark/atlas-data-mcp",
   "ee324/a2awire",
-  "junter1989k-ai/latvia-payments-mcp",
-  "junter1989k-ai/cyprus-payments-mcp",
-  "BadRooBot/python_mcp",
-  "writerslogic/ai-agents",
-  "AI-Chili/OnlyChili",
-  "chibitek/mochii-mcp-server",
-  "ioai-labs/neo-capital-ai",
-  "agentdmai/agentdm",
-  "ReactionLabs/second-shift-mcp",
-  "Ansvar-Systems/norwegian-law-mcp",
-  "beycome/mcp.beycome.com"
+  "junter1989k-ai/indonesia-payments-mcp",
+  "junter1989k-ai/austria-payments-mcp",
+  "joeetdev/venture-estate",
+  "StoicEnso/dotverdict-mcp",
+  "CyberMax-tools/product-factory",
+  "FlowboardStudio/flowboard",
+  "applivery/docs-front",
+  "sanketpatel32/personal-portfolio",
+  "people-analyst/engineerpro-site",
+  "joeetdev/venture-estate",
+  "nistruct/cordering-whitelabel-mcp"
  ],
  "examples_drift": [
   {
-   "server": "dev.hotpad/mcp",
-   "pkg": "hotpad-mcp",
+   "server": "io.github.CloudCorpRecords/driveport",
+   "pkg": "@reneturcios/driveport",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Hotpad: lets AI coding agents start Metro for their git worktree, preview E"
+   "cur": "Work with Google Drive files from an MCP client: search and list files, read metadata and "
   },
   {
-   "server": "io.github.CloudCorpRecords/failshare",
-   "pkg": "@reneturcios/failshare",
+   "server": "io.github.CloudCorpRecords/datepoll",
+   "pkg": "@reneturcios/datepoll",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Shared failure knowledge for agents: check what the network knows about a tool failure bef"
+   "cur": "Create group date polls, read the votes, and close polls when decided, forwarded from the "
   },
   {
-   "server": "io.github.6mickswagger9/x402-scan-audit",
-   "pkg": "x402-scan-audit",
-   "prev": "Code audit MCP - dependency vulnerability audit via x402",
-   "cur": "Code audit MCP. Activate: npx x402-scan-audit --x402 https://scan-api-production-e73f.up.r"
+   "server": "io.github.CloudCorpRecords/hoteldata",
+   "pkg": "@reneturcios/hoteldata",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Google Hotels search as JSON from your agent: a local bridge to the hosted HasData Google "
   },
   {
-   "server": "io.github.CloudCorpRecords/dockertag",
-   "pkg": "@reneturcios/dockertag",
+   "server": "io.github.CloudCorpRecords/taskpilot",
+   "pkg": "@reneturcios/taskpilot",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Audit container image references and OCI labels from supplied data: tag pinning, lowercase"
+   "cur": "Task and project management for AI coding agents against a hosted workspace API: fetch and"
   },
   {
-   "server": "com.quasarui/mcp",
-   "pkg": "quasarui-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for QuasarUI: find Quasar (Vue) Components and paste their source from Claude C"
+   "server": "com.balmasai/balmas-mcp",
+   "pkg": "balmas-mcp",
+   "prev": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your",
+   "cur": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your"
   },
   {
-   "server": "io.github.CloudCorpRecords/lancontrol",
-   "pkg": "@reneturcios/lancontrol",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "UniFi controller read operations through a single action-router tool: clients, devices, WL"
+   "server": "io.github.Garl-Protocol/agent-trust",
+   "pkg": "@garl-protocol/mcp-server",
+   "prev": "GARL Protocol MCP Server \u2014 cryptographic verification for AI agent actions. 28 named tools",
+   "cur": "GARL Protocol MCP Server \u2014 cryptographic verification for AI agent actions. 29 named tools"
   },
   {
-   "server": "io.github.CloudCorpRecords/tubedata",
-   "pkg": "@reneturcios/tubedata",
+   "server": "io.github.CloudCorpRecords/channelchat",
+   "pkg": "@reneturcios/channelchat",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "YouTube data as JSON from your agent: a local bridge to the hosted HasData YouTube MCP ser"
+   "cur": "Work with Slack from an MCP client: list channels, post messages, reply in threads, add re"
   },
   {
-   "server": "co.youraitools/agentready",
-   "pkg": "@agentgate-builder/agentready",
+   "server": "co.youraitools/stackdetect",
+   "pkg": "@agentgate-builder/stackdetect",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Is this website ready for AI agents? MCP server + client for the AgentReady audit: robots."
+   "cur": "Website technology detection (tech stack lookup) for AI agents and MCP: CMS, frameworks, h"
   },
   {
-   "server": "io.getsales/outreach-mcp",
-   "pkg": "@getsales/outreach-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Connects a stdio MCP client to the hosted GetSales outreach MCP server. An AI agent works "
+   "server": "io.github.Godalo-ai/godalo",
+   "pkg": "godalo",
+   "prev": "Affiliate product search MCP server for AI agents. Merchant data, not web scraping. Two to",
+   "cur": "Affiliate product search MCP server for AI agents. Merchant data, not web scraping."
   },
   {
-   "server": "io.github.CloudCorpRecords/aidocs",
-   "pkg": "@reneturcios/aidocs",
+   "server": "com.agentgruvi/gruvi",
+   "pkg": "@agent-gruvi/gruvi-mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Read OpenAI documentation from an MCP client: search the docs and changelog, fetch pages a"
+   "cur": "Content distribution for agents: uploads, custom thumbnails, social publishing, scheduling"
   }
  ]
 }

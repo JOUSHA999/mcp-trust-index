@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-03T02:40:47Z",
- "universe_declared_github_repos": 13704,
- "universe_declared_npm_packages": 4430,
+ "generated_at": "2026-12-04T04:39:19Z",
+ "universe_declared_github_repos": 13558,
+ "universe_declared_npm_packages": 4363,
  "github_sample": {
   "n": 1200,
-  "dead": 168,
-  "dead_pct": 14.0,
+  "dead": 173,
+  "dead_pct": 14.4,
   "ci95": [
-   12.2,
-   16.1
+   12.5,
+   16.5
   ],
-  "archived": 10,
-  "no_license": 123,
-  "stale_365d": 12,
+  "archived": 11,
+  "no_license": 126,
+  "stale_365d": 9,
   "extrapolated_dead": [
-   1672,
-   2206
+   1695,
+   2237
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 160,
-  "desync_pct": 20.0,
+  "version_desync": 168,
+  "desync_pct": 21.0,
   "ci95": [
-   17.4,
-   22.9
+   18.3,
+   24.0
   ],
-  "description_drift": 222,
-  "drift_pct": 27.8,
-  "desc_mismatch_vs_registry": 739,
-  "mismatch_pct": 92.4,
+  "description_drift": 219,
+  "drift_pct": 27.4,
+  "desc_mismatch_vs_registry": 732,
+  "mismatch_pct": 91.5,
   "extrapolated_desync": [
-   771,
-   1014
+   798,
+   1047
   ]
  },
  "examples_dead_repo": [
-  "OperatingSystem-1/website",
-  "AndrewVG23/vosters_rosters",
-  "AtlasDataDenmark/atlas-data-mcp",
+  "Quriov/Quriov-AI-Video",
+  "Ageree/gateway-monitor",
+  "TeamTixxly/tixxly-v2",
+  "France-Care/france-care-sites",
+  "bookingtruth/bookingtruth-mcp",
   "ee324/a2awire",
-  "junter1989k-ai/indonesia-payments-mcp",
-  "junter1989k-ai/austria-payments-mcp",
-  "joeetdev/venture-estate",
-  "StoicEnso/dotverdict-mcp",
-  "CyberMax-tools/product-factory",
-  "FlowboardStudio/flowboard",
-  "applivery/docs-front",
-  "sanketpatel32/personal-portfolio",
-  "people-analyst/engineerpro-site",
-  "joeetdev/venture-estate",
-  "nistruct/cordering-whitelabel-mcp"
+  "junter1989k-ai/germany-payments-mcp",
+  "1923441/CREO",
+  "people-analyst/bicycle-guide",
+  "kevincolahan/roofing-directory",
+  "Smartling/smartling-mcp-server",
+  "Parsegl/parse",
+  "CognitiveCoreAI/the_remote_suite",
+  "Deaxu/archgraph-gateway",
+  "gradebg96/candidatehub"
  ],
  "examples_drift": [
   {
-   "server": "io.github.CloudCorpRecords/driveport",
-   "pkg": "@reneturcios/driveport",
+   "server": "io.github.Aethelgard-Systems/agent-postbox",
+   "pkg": "agent-postbox",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Work with Google Drive files from an MCP client: search and list files, read metadata and "
+   "cur": "Verifiable handoffs for MCP agents: AI coworkers collaborate through GitHub Issues and PRs"
   },
   {
-   "server": "io.github.CloudCorpRecords/datepoll",
-   "pkg": "@reneturcios/datepoll",
+   "server": "io.github.CloudCorpRecords/conflictfix",
+   "pkg": "@reneturcios/conflictfix",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Create group date polls, read the votes, and close polls when decided, forwarded from the "
+   "cur": "Triage a three-way merge conflict: classify each hunk as a safe mechanical resolution or r"
   },
   {
-   "server": "io.github.CloudCorpRecords/hoteldata",
-   "pkg": "@reneturcios/hoteldata",
+   "server": "io.github.CloudCorpRecords/grantpulse",
+   "pkg": "@reneturcios/grantpulse",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Google Hotels search as JSON from your agent: a local bridge to the hosted HasData Google "
+   "cur": "New NIH grants and clinical trials by institution, PI, sponsor, topic, plus funding-change"
   },
   {
-   "server": "io.github.CloudCorpRecords/taskpilot",
-   "pkg": "@reneturcios/taskpilot",
+   "server": "io.github.CloudCorpRecords/steppesales",
+   "pkg": "@reneturcios/steppesales",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Task and project management for AI coding agents against a hosted workspace API: fetch and"
+   "cur": "Forwarding client for the KZSalesHub knowledge base of B2B and IT sales, marketing, operat"
   },
   {
-   "server": "com.balmasai/balmas-mcp",
-   "pkg": "balmas-mcp",
-   "prev": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your",
-   "cur": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your"
-  },
-  {
-   "server": "io.github.Garl-Protocol/agent-trust",
-   "pkg": "@garl-protocol/mcp-server",
-   "prev": "GARL Protocol MCP Server \u2014 cryptographic verification for AI agent actions. 28 named tools",
-   "cur": "GARL Protocol MCP Server \u2014 cryptographic verification for AI agent actions. 29 named tools"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/channelchat",
-   "pkg": "@reneturcios/channelchat",
+   "server": "ai.quorumdb/quorum",
+   "pkg": "quorum-mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Work with Slack from an MCP client: list channels, post messages, reply in threads, add re"
+   "cur": "MCP server for Quorum: gives AI clients your Quorum connections, with read-only sessions, "
   },
   {
-   "server": "co.youraitools/stackdetect",
-   "pkg": "@agentgate-builder/stackdetect",
+   "server": "io.github.CloudCorpRecords/cachemiss",
+   "pkg": "@reneturcios/cachemiss",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Website technology detection (tech stack lookup) for AI agents and MCP: CMS, frameworks, h"
+   "cur": "CI cache-miss analysis: extracts the hashed inputs from a cache key template, classifies w"
   },
   {
-   "server": "io.github.Godalo-ai/godalo",
-   "pkg": "godalo",
-   "prev": "Affiliate product search MCP server for AI agents. Merchant data, not web scraping. Two to",
-   "cur": "Affiliate product search MCP server for AI agents. Merchant data, not web scraping."
-  },
-  {
-   "server": "com.agentgruvi/gruvi",
-   "pkg": "@agent-gruvi/gruvi-mcp-server",
+   "server": "io.github.CloudCorpRecords/visualdiff",
+   "pkg": "@reneturcios/visualdiff",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Content distribution for agents: uploads, custom thumbnails, social publishing, scheduling"
+   "cur": "SnapDiff visual testing from the terminal and MCP: verify UI changes against a baseline, c"
+  },
+  {
+   "server": "com.lodekeep/memory",
+   "pkg": "lodekeep",
+   "prev": "One-command installer + local MCP bridge for Lodekeep: persistent, curated memory for ever",
+   "cur": "Memory MCP server for Claude Code, Cursor and any MCP client. Corrections replace stale fa"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/draftpage",
+   "pkg": "@reneturcios/draftpage",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Forwarding client for the Landing en 24h service: generate a free single-file HTML landing"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/cloudinfra",
+   "pkg": "@reneturcios/cloudinfra",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "AWS infrastructure-as-code guidance from an MCP client: search Terraform Registry provider"
   }
  ]
 }

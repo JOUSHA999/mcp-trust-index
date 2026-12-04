@@ -1,53 +1,47 @@
 {
- "generated_at": "2026-12-03T02:40:57Z",
- "universe_declared_pypi": 1575,
+ "generated_at": "2026-12-04T04:39:31Z",
+ "universe_declared_pypi": 1475,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 77,
-  "desync_pct": 15.4,
+  "version_desync": 94,
+  "desync_pct": 18.8,
   "ci95": [
-   12.5,
-   18.8
+   15.6,
+   22.5
   ],
   "extrapolated_desync": [
-   197,
-   296
+   230,
+   332
   ],
-  "description_drift": 24,
-  "drift_pct": 4.8
+  "description_drift": 23,
+  "drift_pct": 4.6
  },
  "examples_drift": [
   {
-   "server": "io.github.Alenroyfeild/ai-dev-workspace",
-   "pkg": "ai-dev-workspace",
-   "prev": "Shared task memory for AI coding assistants: Claude Code, Codex, Cursor, Copilot, Gemini C",
-   "cur": "Local Markdown memory your AI coding agents share: Claude Code, Codex, Cursor (preview) an"
+   "server": "io.github.Buggy1111/wrapper-mcp",
+   "pkg": "wrapper-mcp",
+   "prev": "MCP server wrapping LINDAT NLP tools \u2014 production-grade anonymization, multilingual NER (3",
+   "cur": "DEPRECATED \u2014 renamed to anonymize-mcp. Run: pip install anonymize-mcp"
   },
   {
-   "server": "io.github.Damien829/aipaygen",
-   "pkg": "aipaygen-mcp",
-   "prev": "AIPayGen MCP server for stdio clients: paid_fetch reads pages that charge AI agents (x402)",
-   "cur": "AIPayGen MCP server for stdio clients: 100+ pay-per-call tools for web and company intelli"
+   "server": "io.github.92kareeem/sentinel-proof",
+   "pkg": "sentinel-proof-mcp",
+   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
+   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
   },
   {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+   "server": "io.github.Adeniyikayodee/ng-postcode",
+   "pkg": "ng-postcode-mcp",
+   "prev": "MCP server for Nigerian postcodes (Nigeria's NIPOST digital postcode, NDAPS): validate, lo",
+   "cur": "MCP server for Nigerian postcodes (postal codes), Nigeria's NIPOST digital postcode (NDAPS"
   },
   {
-   "server": "io.github.Fino-wind/vaultbeat",
-   "pkg": "vaultbeat-mcp",
-   "prev": "Local MCP server for Vaultbeat \u2014 AI Health Sync: your AI agent reads your end-to-end-encry",
-   "cur": "Renamed to vaultbeat-apple-health. This package forwards to it \u2014 install vaultbeat-apple-h"
-  },
-  {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+   "server": "io.github.GabMJ23/nyambot-mcp",
+   "pkg": "nyambot-mcp",
+   "prev": "L'administration fran\u00e7aise pour vos agents IA \u2014 serveur MCP (communes, g\u00e9ocodage, risques ",
+   "cur": "La couche d'intelligence qui rend la donn\u00e9e publique fran\u00e7aise exploitable par vos agents "
   },
   {
    "server": "app.peil/peil-mcp",
@@ -56,28 +50,34 @@
    "cur": "MCP server for Peil \u2014 log hours, draft invoices, add expenses and check where you stand fr"
   },
   {
-   "server": "io.github.Astrix-Labs/genesys-memory",
-   "pkg": "genesys-memory",
-   "prev": "The intelligence layer for AI memory \u2014 scoring, causal inference, lifecycle management, an",
-   "cur": "genesys-memory has been renamed to papez. This package installs papez and keeps `import ge"
+   "server": "io.github.Arun-kc/schemabrain",
+   "pkg": "schemabrain",
+   "prev": "The SQL firewall between AI agents and your production database.",
+   "cur": "The trust and intelligence layer between AI agents and your database."
   },
   {
-   "server": "com.nanxor/luftfly-mcp",
-   "pkg": "luftfly-mcp",
-   "prev": "MCP server for the LuftFly Data API: airports, weather, forecasts, climate, US flight perf",
-   "cur": "MCP server for the LuftFly Data API: airports, weather, forecasts, climate, fuel prices, E"
+   "server": "io.github.GoogleCloudPlatform/cxidk",
+   "pkg": "cxidk",
+   "prev": "A high-level API for Google's CX Insights.",
+   "cur": "AI-native Python toolkit, MCP server, and ADK toolset for Google Cloud Conversational Insi"
   },
   {
-   "server": "io.github.CSOAI-ORG/councilof_mcp",
-   "pkg": "councilof_mcp",
-   "prev": "CouncilOf.AI MCP \u2014 the UK sovereign defence BFT council orchestrator. UK MOD + AUKUS Pilla",
-   "cur": "Deprecated. Superseded by the Council of AI GSPC MCP server (remote: https://councilof.ai/"
+   "server": "io.github.CSOAI-ORG/c2pa-watermark-mcp",
+   "pkg": "c2pa-watermark-mcp",
+   "prev": "C2PA Content Credentials MCP server for EU AI Act Article 50 compliance.",
+   "cur": "C2PA Watermark & Provenance MCP server. Built with c2pa-python."
   },
   {
-   "server": "io.github.BigJai/codemunch-pro",
-   "pkg": "codemunch-pro",
-   "prev": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve",
-   "cur": "DEPRECATED: renamed to tokennuke. Run: pip install tokennuke"
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
+  },
+  {
+   "server": "com.getsingularis/singularis",
+   "pkg": "singularis-mcp",
+   "prev": "Singularis is unlimited computation. Bring us your hardest problems. Free tryout, credits ",
+   "cur": "Bring us your hardest problems. Free tryout, credits up front; sharing results is requeste"
   }
  ]
 }

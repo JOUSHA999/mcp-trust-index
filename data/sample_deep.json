@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-04T04:39:19Z",
- "universe_declared_github_repos": 13558,
- "universe_declared_npm_packages": 4363,
+ "generated_at": "2026-12-05T12:19:41Z",
+ "universe_declared_github_repos": 13505,
+ "universe_declared_npm_packages": 4290,
  "github_sample": {
   "n": 1200,
-  "dead": 173,
-  "dead_pct": 14.4,
+  "dead": 205,
+  "dead_pct": 17.1,
   "ci95": [
-   12.5,
-   16.5
+   15.1,
+   19.3
   ],
-  "archived": 11,
-  "no_license": 126,
-  "stale_365d": 9,
+  "archived": 8,
+  "no_license": 112,
+  "stale_365d": 12,
   "extrapolated_dead": [
-   1695,
-   2237
+   2039,
+   2606
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 168,
-  "desync_pct": 21.0,
+  "version_desync": 164,
+  "desync_pct": 20.5,
   "ci95": [
-   18.3,
-   24.0
+   17.8,
+   23.4
   ],
-  "description_drift": 219,
-  "drift_pct": 27.4,
-  "desc_mismatch_vs_registry": 732,
-  "mismatch_pct": 91.5,
+  "description_drift": 206,
+  "drift_pct": 25.8,
+  "desc_mismatch_vs_registry": 728,
+  "mismatch_pct": 91.0,
   "extrapolated_desync": [
-   798,
-   1047
+   764,
+   1004
   ]
  },
  "examples_dead_repo": [
-  "Quriov/Quriov-AI-Video",
-  "Ageree/gateway-monitor",
-  "TeamTixxly/tixxly-v2",
-  "France-Care/france-care-sites",
-  "bookingtruth/bookingtruth-mcp",
+  "sonal-sithara/knowa",
+  "junter1989k-ai/belgium-payments-mcp",
   "ee324/a2awire",
-  "junter1989k-ai/germany-payments-mcp",
-  "1923441/CREO",
-  "people-analyst/bicycle-guide",
-  "kevincolahan/roofing-directory",
-  "Smartling/smartling-mcp-server",
-  "Parsegl/parse",
-  "CognitiveCoreAI/the_remote_suite",
-  "Deaxu/archgraph-gateway",
-  "gradebg96/candidatehub"
+  "trendsmcp-ai/news-sentiment-mcp",
+  "joeetdev/venture-estate",
+  "trendsmcp-ai/amazon-trends-mcp",
+  "einvoice-dev1/einvoice",
+  "harshul1404/ilook",
+  "Fengrru/honestcode",
+  "dimelords/fontmarket",
+  "joeetdev/venture-estate",
+  "slepp/azimuth-arena",
+  "jellypod-inc/frontend-website-v2",
+  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-roll-mcp",
+  "writerslogic/ai-agents"
  ],
  "examples_drift": [
   {
-   "server": "io.github.Aethelgard-Systems/agent-postbox",
-   "pkg": "agent-postbox",
+   "server": "io.github.CloudCorpRecords/fiscocheck",
+   "pkg": "@reneturcios/fiscocheck",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Verifiable handoffs for MCP agents: AI coworkers collaborate through GitHub Issues and PRs"
+   "cur": "Italian tax tools from your agent: a local bridge to the hosted imperioutils fisco-it MCP "
   },
   {
-   "server": "io.github.CloudCorpRecords/conflictfix",
-   "pkg": "@reneturcios/conflictfix",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Triage a three-way merge conflict: classify each hunk as a safe mechanical resolution or r"
+   "server": "io.github.Fabio662/yieldagentx402",
+   "pkg": "agentx402-mcp-server",
+   "prev": "Policy-gated, receipt-backed x402 execution for AI agents \u2014 ShadeGuard before settlement, ",
+   "cur": "The execution layer for AI agent commerce. 100+ DeFi adapters across 20+ chains (BTC, EVM,"
   },
   {
-   "server": "io.github.CloudCorpRecords/grantpulse",
-   "pkg": "@reneturcios/grantpulse",
+   "server": "io.github.CloudCorpRecords/awarddelta",
+   "pkg": "@reneturcios/awarddelta",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "New NIH grants and clinical trials by institution, PI, sponsor, topic, plus funding-change"
+   "cur": "Federal contract delta feed, forwarded from the hosted GovCon feed service: what changed s"
   },
   {
-   "server": "io.github.CloudCorpRecords/steppesales",
-   "pkg": "@reneturcios/steppesales",
+   "server": "io.github.CloudCorpRecords/treeman",
+   "pkg": "@reneturcios/treeman",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Forwarding client for the KZSalesHub knowledge base of B2B and IT sales, marketing, operat"
+   "cur": "Plan parallel-agent git worktrees from caller-supplied worktree facts only: who owns each "
   },
   {
-   "server": "ai.quorumdb/quorum",
-   "pkg": "quorum-mcp-server",
+   "server": "io.github.CloudCorpRecords/descentguide",
+   "pkg": "@reneturcios/descentguide",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Quorum: gives AI clients your Quorum connections, with read-only sessions, "
+   "cur": "Portuguese citizenship-by-descent route guide: the Which Portuguese descent route decision"
   },
   {
-   "server": "io.github.CloudCorpRecords/cachemiss",
-   "pkg": "@reneturcios/cachemiss",
+   "server": "io.github.CloudCorpRecords/calriskquote",
+   "pkg": "@reneturcios/calriskquote",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "CI cache-miss analysis: extracts the hashed inputs from a cache key template, classifies w"
+   "cur": "CalRisk Insurance Center profile, appetite checks and online quote links, forwarded from t"
   },
   {
-   "server": "io.github.CloudCorpRecords/visualdiff",
-   "pkg": "@reneturcios/visualdiff",
+   "server": "io.github.CloudCorpRecords/restockradar",
+   "pkg": "@reneturcios/restockradar",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "SnapDiff visual testing from the terminal and MCP: verify UI changes against a baseline, c"
+   "cur": "Collectible restock radar, forwarded from the hosted Drop Index service: the niches it cov"
   },
   {
-   "server": "com.lodekeep/memory",
-   "pkg": "lodekeep",
-   "prev": "One-command installer + local MCP bridge for Lodekeep: persistent, curated memory for ever",
-   "cur": "Memory MCP server for Claude Code, Cursor and any MCP client. Corrections replace stale fa"
+   "server": "io.github.CloudCorpRecords/courseatlas",
+   "pkg": "@reneturcios/courseatlas",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Search and read the free AI School curriculum \u2014 lesson search, course tracks and full less"
   },
   {
-   "server": "io.github.CloudCorpRecords/draftpage",
-   "pkg": "@reneturcios/draftpage",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Forwarding client for the Landing en 24h service: generate a free single-file HTML landing"
+   "server": "com.uibeats/mcp",
+   "pkg": "@uibeats/mcp",
+   "prev": "MCP server for UI Beats \u2014 let your coding agent search, read and install animated React co",
+   "cur": "MCP server for UI Beats. Let your coding agent search, read and install animated React com"
   },
   {
-   "server": "io.github.CloudCorpRecords/cloudinfra",
-   "pkg": "@reneturcios/cloudinfra",
+   "server": "io.github.CloudCorpRecords/pushnote",
+   "pkg": "@reneturcios/pushnote",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "AWS infrastructure-as-code guidance from an MCP client: search Terraform Registry provider"
+   "cur": "Gotify push notifications over MCP and CLI: send notifications, read messages, and manage "
   }
  ]
 }

@@ -1,24 +1,54 @@
 {
- "generated_at": "2026-12-04T04:39:31Z",
- "universe_declared_pypi": 1475,
+ "generated_at": "2026-12-05T12:19:51Z",
+ "universe_declared_pypi": 1432,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 94,
-  "desync_pct": 18.8,
+  "version_desync": 92,
+  "desync_pct": 18.4,
   "ci95": [
-   15.6,
-   22.5
+   15.2,
+   22.0
   ],
   "extrapolated_desync": [
-   230,
-   332
+   218,
+   315
   ],
-  "description_drift": 23,
-  "drift_pct": 4.6
+  "description_drift": 32,
+  "drift_pct": 6.4
  },
  "examples_drift": [
+  {
+   "server": "io.github.Bortlesboat/bitcoin-mcp",
+   "pkg": "bitcoin-mcp",
+   "prev": "MCP server for Bitcoin \u2014 49 tools for AI agents to save money on fees. Zero config, works ",
+   "cur": "MCP server for Bitcoin \u2014 50 tools for AI agents using Bitcoin Core or a compatible API."
+  },
+  {
+   "server": "ai.lbrain/lbrain",
+   "pkg": "lbrain-coding-agents",
+   "prev": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start.",
+   "cur": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start."
+  },
+  {
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+  },
+  {
+   "server": "com.86hc/hongkong-company",
+   "pkg": "hongkong-company-mcp",
+   "prev": "Hong Kong Company MCP Server (com.86hc/hongkong-company) - Search 3.9M+ HK companies (CR N",
+   "cur": "Hong Kong Company MCP Server (com.86hc/hongkong-company) - Search 3.94M+ HK companies (CR "
+  },
+  {
+   "server": "io.github.CSOAI-ORG/self-healing-infrastructure-mcp",
+   "pkg": "self-healing-infrastructure-mcp",
+   "prev": "AI-powered self healing infrastructure MCP server for agents. Supports node health check, ",
+   "cur": "The only self-healing infrastructure MCP with cryptographic governance. Ed25519 sigil, BFT"
+  },
   {
    "server": "io.github.Buggy1111/wrapper-mcp",
    "pkg": "wrapper-mcp",
@@ -26,58 +56,28 @@
    "cur": "DEPRECATED \u2014 renamed to anonymize-mcp. Run: pip install anonymize-mcp"
   },
   {
-   "server": "io.github.92kareeem/sentinel-proof",
-   "pkg": "sentinel-proof-mcp",
-   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
-   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
+   "server": "co.apillow/zillow",
+   "pkg": "apillow-mcp",
+   "prev": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric",
+   "cur": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric"
   },
   {
-   "server": "io.github.Adeniyikayodee/ng-postcode",
-   "pkg": "ng-postcode-mcp",
-   "prev": "MCP server for Nigerian postcodes (Nigeria's NIPOST digital postcode, NDAPS): validate, lo",
-   "cur": "MCP server for Nigerian postcodes (postal codes), Nigeria's NIPOST digital postcode (NDAPS"
+   "server": "dev.cotlet/peopleperhour",
+   "pkg": "peopleperhour-api-mcp",
+   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
+   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
   },
   {
-   "server": "io.github.GabMJ23/nyambot-mcp",
-   "pkg": "nyambot-mcp",
-   "prev": "L'administration fran\u00e7aise pour vos agents IA \u2014 serveur MCP (communes, g\u00e9ocodage, risques ",
-   "cur": "La couche d'intelligence qui rend la donn\u00e9e publique fran\u00e7aise exploitable par vos agents "
+   "server": "com.matlogica/aadc-mcp",
+   "pkg": "aadc-mcp",
+   "prev": "MatLogica AADC and the AADC Tracer from your coding agent: a local MCP server that checks ",
+   "cur": "MatLogica AADC from your coding agent: exact AAD derivatives and Greeks for Python pricers"
   },
   {
-   "server": "app.peil/peil-mcp",
-   "pkg": "peil-mcp",
-   "prev": "MCP server for Peil \u2014 log hours, draft invoices and check where you stand from an AI assis",
-   "cur": "MCP server for Peil \u2014 log hours, draft invoices, add expenses and check where you stand fr"
-  },
-  {
-   "server": "io.github.Arun-kc/schemabrain",
-   "pkg": "schemabrain",
-   "prev": "The SQL firewall between AI agents and your production database.",
-   "cur": "The trust and intelligence layer between AI agents and your database."
-  },
-  {
-   "server": "io.github.GoogleCloudPlatform/cxidk",
-   "pkg": "cxidk",
-   "prev": "A high-level API for Google's CX Insights.",
-   "cur": "AI-native Python toolkit, MCP server, and ADK toolset for Google Cloud Conversational Insi"
-  },
-  {
-   "server": "io.github.CSOAI-ORG/c2pa-watermark-mcp",
-   "pkg": "c2pa-watermark-mcp",
-   "prev": "C2PA Content Credentials MCP server for EU AI Act Article 50 compliance.",
-   "cur": "C2PA Watermark & Provenance MCP server. Built with c2pa-python."
-  },
-  {
-   "server": "com.aiinfradecoded/mcp-anvil",
-   "pkg": "mcp-anvil",
-   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
-   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
-  },
-  {
-   "server": "com.getsingularis/singularis",
-   "pkg": "singularis-mcp",
-   "prev": "Singularis is unlimited computation. Bring us your hardest problems. Free tryout, credits ",
-   "cur": "Bring us your hardest problems. Free tryout, credits up front; sharing results is requeste"
+   "server": "com.kiprio/kiprio-mcp",
+   "pkg": "kiprio-mcp",
+   "prev": "MCP server giving AI agents 23 API tools: email validation, DNS/WHOIS, SSL inspection, web",
+   "cur": "MCP server giving AI agents 27 API tools: email/phone validation, geocoding, timezone conv"
   }
  ]
 }

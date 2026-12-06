@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-05T12:19:41Z",
- "universe_declared_github_repos": 13505,
- "universe_declared_npm_packages": 4290,
+ "generated_at": "2026-12-06T12:12:43Z",
+ "universe_declared_github_repos": 13496,
+ "universe_declared_npm_packages": 4296,
  "github_sample": {
   "n": 1200,
-  "dead": 205,
-  "dead_pct": 17.1,
+  "dead": 199,
+  "dead_pct": 16.6,
   "ci95": [
-   15.1,
-   19.3
+   14.6,
+   18.8
   ],
-  "archived": 8,
-  "no_license": 112,
+  "archived": 15,
+  "no_license": 123,
   "stale_365d": 12,
   "extrapolated_dead": [
-   2039,
-   2606
+   1970,
+   2537
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 164,
-  "desync_pct": 20.5,
+  "version_desync": 158,
+  "desync_pct": 19.8,
   "ci95": [
-   17.8,
-   23.4
+   17.1,
+   22.7
   ],
-  "description_drift": 206,
-  "drift_pct": 25.8,
-  "desc_mismatch_vs_registry": 728,
-  "mismatch_pct": 91.0,
+  "description_drift": 229,
+  "drift_pct": 28.6,
+  "desc_mismatch_vs_registry": 739,
+  "mismatch_pct": 92.4,
   "extrapolated_desync": [
-   764,
-   1004
+   735,
+   975
   ]
  },
  "examples_dead_repo": [
-  "sonal-sithara/knowa",
-  "junter1989k-ai/belgium-payments-mcp",
+  "pepitahq/pepita-mcp",
+  "findmetool/findmetool",
+  "beycome/mcp.beycome.com",
+  "KekwanuLabs/syncline",
+  "junter1989k-ai/argentina-payments-mcp",
+  "AntMesh/deeppane-mcp-server",
   "ee324/a2awire",
-  "trendsmcp-ai/news-sentiment-mcp",
-  "joeetdev/venture-estate",
-  "trendsmcp-ai/amazon-trends-mcp",
-  "einvoice-dev1/einvoice",
-  "harshul1404/ilook",
-  "Fengrru/honestcode",
-  "dimelords/fontmarket",
-  "joeetdev/venture-estate",
-  "slepp/azimuth-arena",
-  "jellypod-inc/frontend-website-v2",
-  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-roll-mcp",
-  "writerslogic/ai-agents"
+  "trendsmcp-ai/Trends-MCP",
+  "iamalvisng/career-os-multifaceted",
+  "trendsapi-ai/trends-mcp",
+  "hananzlot/move-studios",
+  "fasuizu-br/brainiall-tts-mcp",
+  "muratcanyalin/kktc-ozel-egitim",
+  "Wildcard-Official/deepcontext",
+  "ridedeskapp/ridedesk"
  ],
  "examples_drift": [
   {
-   "server": "io.github.CloudCorpRecords/fiscocheck",
-   "pkg": "@reneturcios/fiscocheck",
+   "server": "ai.spiderbrain/spiderbrain",
+   "pkg": "spiderbrain",
+   "prev": "A committed understanding layer for your repo: give it one (create) and read it (blast rad",
+   "cur": "A deterministic context layer for your repo, committed beside the code: blast radius, keys"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/econmath",
+   "pkg": "@reneturcios/econmath",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Italian tax tools from your agent: a local bridge to the hosted imperioutils fisco-it MCP "
+   "cur": "Finance calculators \u2014 position sizing, pivots, margin, FIRE, RMD, I-bond, CPI and ECB FX r"
   },
   {
-   "server": "io.github.Fabio662/yieldagentx402",
-   "pkg": "agentx402-mcp-server",
-   "prev": "Policy-gated, receipt-backed x402 execution for AI agents \u2014 ShadeGuard before settlement, ",
-   "cur": "The execution layer for AI agent commerce. 100+ DeFi adapters across 20+ chains (BTC, EVM,"
+   "server": "com.utilsforagents/utilsforagents-mcp",
+   "pkg": "utilsforagents-mcp",
+   "prev": "MCP server for AI agents \u2014 JSON diff, HTML\u2192Markdown, EXIF extraction, metadata scrubbing, ",
+   "cur": "MCP server for UtilsForAgents with eight paid x402 utility tools plus one free feedback to"
   },
   {
-   "server": "io.github.CloudCorpRecords/awarddelta",
-   "pkg": "@reneturcios/awarddelta",
+   "server": "io.github.CloudCorpRecords/queueboard",
+   "pkg": "@reneturcios/queueboard",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Federal contract delta feed, forwarded from the hosted GovCon feed service: what changed s"
+   "cur": "Feedback boards for product teams, forwarded to the hosted FeatureJet MCP server: boards, "
   },
   {
-   "server": "io.github.CloudCorpRecords/treeman",
-   "pkg": "@reneturcios/treeman",
+   "server": "io.alion/alion",
+   "pkg": "@alion-io/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Plan parallel-agent git worktrees from caller-supplied worktree facts only: who owns each "
+   "cur": "The Alion MCP server as a local command (stdio) for Claude Desktop, Cursor, VS Code, Winds"
   },
   {
-   "server": "io.github.CloudCorpRecords/descentguide",
-   "pkg": "@reneturcios/descentguide",
+   "server": "io.github.Braynexservices/nigeria-grid3-boundaries",
+   "pkg": "@braynexservices/nigeria-mcp-grid3-boundaries",
+   "prev": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b",
+   "cur": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/agenttrace",
+   "pkg": "@reneturcios/agenttrace",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Portuguese citizenship-by-descent route guide: the Which Portuguese descent route decision"
+   "cur": "Summarize a supplied agent tool-call trace: per-tool call, error, duration, and token stat"
   },
   {
-   "server": "io.github.CloudCorpRecords/calriskquote",
-   "pkg": "@reneturcios/calriskquote",
+   "server": "io.github.CloudCorpRecords/skillcheck",
+   "pkg": "@reneturcios/skillcheck",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "CalRisk Insurance Center profile, appetite checks and online quote links, forwarded from t"
+   "cur": "SKILL.md validator: frontmatter presence and shape, name matching the directory, descripti"
   },
   {
-   "server": "io.github.CloudCorpRecords/restockradar",
-   "pkg": "@reneturcios/restockradar",
+   "server": "io.github.CloudCorpRecords/containerport",
+   "pkg": "@reneturcios/containerport",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Collectible restock radar, forwarded from the hosted Drop Index service: the niches it cov"
+   "cur": "Run everyday Docker operations: list, run, inspect, start, stop and remove containers, rea"
   },
   {
-   "server": "io.github.CloudCorpRecords/courseatlas",
-   "pkg": "@reneturcios/courseatlas",
+   "server": "io.github.CloudCorpRecords/benchbook",
+   "pkg": "@reneturcios/benchbook",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Search and read the free AI School curriculum \u2014 lesson search, course tracks and full less"
-  },
-  {
-   "server": "com.uibeats/mcp",
-   "pkg": "@uibeats/mcp",
-   "prev": "MCP server for UI Beats \u2014 let your coding agent search, read and install animated React co",
-   "cur": "MCP server for UI Beats. Let your coding agent search, read and install animated React com"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/pushnote",
-   "pkg": "@reneturcios/pushnote",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Gotify push notifications over MCP and CLI: send notifications, read messages, and manage "
+   "cur": "Published US judge and court directory: profiles, practice rules and outcome data. Forward"
   }
  ]
 }

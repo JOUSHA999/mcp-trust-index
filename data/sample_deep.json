@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T12:12:43Z",
- "universe_declared_github_repos": 13496,
- "universe_declared_npm_packages": 4296,
+ "generated_at": "2026-12-07T13:53:10Z",
+ "universe_declared_github_repos": 13569,
+ "universe_declared_npm_packages": 4308,
  "github_sample": {
   "n": 1200,
   "dead": 199,
@@ -10,110 +10,110 @@
    14.6,
    18.8
   ],
-  "archived": 15,
-  "no_license": 123,
-  "stale_365d": 12,
+  "archived": 8,
+  "no_license": 111,
+  "stale_365d": 11,
   "extrapolated_dead": [
-   1970,
-   2537
+   1981,
+   2551
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 158,
-  "desync_pct": 19.8,
+  "version_desync": 147,
+  "desync_pct": 18.4,
   "ci95": [
-   17.1,
-   22.7
+   15.8,
+   21.2
   ],
-  "description_drift": 229,
-  "drift_pct": 28.6,
-  "desc_mismatch_vs_registry": 739,
-  "mismatch_pct": 92.4,
+  "description_drift": 251,
+  "drift_pct": 31.4,
+  "desc_mismatch_vs_registry": 709,
+  "mismatch_pct": 88.6,
   "extrapolated_desync": [
-   735,
-   975
+   681,
+   913
   ]
  },
  "examples_dead_repo": [
-  "pepitahq/pepita-mcp",
-  "findmetool/findmetool",
-  "beycome/mcp.beycome.com",
-  "KekwanuLabs/syncline",
-  "junter1989k-ai/argentina-payments-mcp",
-  "AntMesh/deeppane-mcp-server",
+  "Tixdorm/tixdorm",
   "ee324/a2awire",
-  "trendsmcp-ai/Trends-MCP",
-  "iamalvisng/career-os-multifaceted",
+  "trendsapi-ai/youtube-trends-api",
+  "CinianStudios/chain-receipt",
   "trendsapi-ai/trends-mcp",
-  "hananzlot/move-studios",
-  "fasuizu-br/brainiall-tts-mcp",
-  "muratcanyalin/kktc-ozel-egitim",
-  "Wildcard-Official/deepcontext",
-  "ridedeskapp/ridedesk"
+  "autonomous-computer/omni-datastream",
+  "digitalpromptmarket-beep/docqa-mcp",
+  "people-analyst/bicycle-guide",
+  "toddwilkens/postassembly-app",
+  "scopeblind/ScopeBlindD2",
+  "KekwanuLabs/syncline",
+  "ee324/a2awire",
+  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/agent-wallet-mcp",
+  "VagishKapila/construction-ai-billing",
+  "belexgo/lexgo"
  ],
  "examples_drift": [
   {
-   "server": "ai.spiderbrain/spiderbrain",
-   "pkg": "spiderbrain",
-   "prev": "A committed understanding layer for your repo: give it one (create) and read it (blast rad",
-   "cur": "A deterministic context layer for your repo, committed beside the code: blast radius, keys"
+   "server": "io.github.AJSMonty/adobe-mcp",
+   "pkg": "@ajsmonty/adobe-mcp",
+   "prev": "MCP server for After Effects, Photoshop, Illustrator, Premiere Pro, Character Animator, Bl",
+   "cur": "MCP server for After Effects, Photoshop, Illustrator, InDesign, Premiere Pro, Media Encode"
   },
   {
-   "server": "io.github.CloudCorpRecords/econmath",
-   "pkg": "@reneturcios/econmath",
+   "server": "io.github.CloudCorpRecords/awardsignal",
+   "pkg": "@reneturcios/awardsignal",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Finance calculators \u2014 position sizing, pivots, margin, FIRE, RMD, I-bond, CPI and ECB FX r"
+   "cur": "Federal contractor signal reads, forwarded from the hosted GovCon contractor-signals servi"
   },
   {
-   "server": "com.utilsforagents/utilsforagents-mcp",
-   "pkg": "utilsforagents-mcp",
-   "prev": "MCP server for AI agents \u2014 JSON diff, HTML\u2192Markdown, EXIF extraction, metadata scrubbing, ",
-   "cur": "MCP server for UtilsForAgents with eight paid x402 utility tools plus one free feedback to"
+   "server": "ai.specstream/specstream",
+   "pkg": "@specstream/mcp",
+   "prev": "SpecStream MCP server, the live web data engine: Search API ($1/1,000 fast, Google CSE 202",
+   "cur": "SpecStream MCP server, the live web data engine: Search API ($1/1,000 fast, Google CSE 202"
   },
   {
-   "server": "io.github.CloudCorpRecords/queueboard",
-   "pkg": "@reneturcios/queueboard",
+   "server": "io.github.CloudCorpRecords/diceport",
+   "pkg": "@reneturcios/diceport",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Feedback boards for product teams, forwarded to the hosted FeatureJet MCP server: boards, "
+   "cur": "Dice rolls in NdM notation, coin flips, and bounded random integers, with an optional seed"
   },
   {
-   "server": "io.alion/alion",
-   "pkg": "@alion-io/mcp",
+   "server": "com.influensea/mcp",
+   "pkg": "@influensea/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "The Alion MCP server as a local command (stdio) for Claude Desktop, Cursor, VS Code, Winds"
+   "cur": "Influensea MCP server: let Claude, Cursor or any MCP client write in your voice, save draf"
   },
   {
-   "server": "io.github.Braynexservices/nigeria-grid3-boundaries",
-   "pkg": "@braynexservices/nigeria-mcp-grid3-boundaries",
-   "prev": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b",
-   "cur": "Nigeria administrative boundaries (state / LGA / ward) as MCP tools \u2014 centroid, bounding b"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/agenttrace",
-   "pkg": "@reneturcios/agenttrace",
+   "server": "io.github.CloudCorpRecords/notifyfan",
+   "pkg": "@reneturcios/notifyfan",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Summarize a supplied agent tool-call trace: per-tool call, error, duration, and token stat"
+   "cur": "Apprise notification fan-out through one action-router tool: check upstream health and sta"
   },
   {
-   "server": "io.github.CloudCorpRecords/skillcheck",
-   "pkg": "@reneturcios/skillcheck",
+   "server": "in.getandora/andora",
+   "pkg": "andora-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "SKILL.md validator: frontmatter presence and shape, name matching the directory, descripti"
+   "cur": "Use your Android phones from AI assistants through the Andora desktop app (Windows)."
   },
   {
-   "server": "io.github.CloudCorpRecords/containerport",
-   "pkg": "@reneturcios/containerport",
+   "server": "io.github.CloudCorpRecords/psotable",
+   "pkg": "@reneturcios/psotable",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Run everyday Docker operations: list, run, inspect, start, stop and remove containers, rea"
+   "cur": "Enpso dataset reads: columns, search, row lookup, compare, stats, top rows and provenance."
   },
   {
-   "server": "io.github.CloudCorpRecords/benchbook",
-   "pkg": "@reneturcios/benchbook",
+   "server": "io.github.CloudCorpRecords/chatdata",
+   "pkg": "@reneturcios/chatdata",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Published US judge and court directory: profiles, practice rules and outcome data. Forward"
+   "cur": "Ask ChatGPT anonymously from your agent: a local bridge to the hosted HasData ChatGPT MCP "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/apisurface",
+   "pkg": "@reneturcios/apisurface",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Public API surface diff between two versions: compares the exports of a before and an afte"
   }
  ]
 }

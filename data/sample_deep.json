@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-07T13:53:10Z",
- "universe_declared_github_repos": 13569,
- "universe_declared_npm_packages": 4308,
+ "generated_at": "2026-12-08T14:44:53Z",
+ "universe_declared_github_repos": 13410,
+ "universe_declared_npm_packages": 4240,
  "github_sample": {
   "n": 1200,
-  "dead": 199,
-  "dead_pct": 16.6,
+  "dead": 187,
+  "dead_pct": 15.6,
   "ci95": [
-   14.6,
-   18.8
+   13.6,
+   17.7
   ],
-  "archived": 8,
-  "no_license": 111,
-  "stale_365d": 11,
+  "archived": 9,
+  "no_license": 114,
+  "stale_365d": 8,
   "extrapolated_dead": [
-   1981,
-   2551
+   1824,
+   2374
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 147,
-  "desync_pct": 18.4,
+  "version_desync": 154,
+  "desync_pct": 19.2,
   "ci95": [
-   15.8,
-   21.2
+   16.7,
+   22.1
   ],
-  "description_drift": 251,
-  "drift_pct": 31.4,
-  "desc_mismatch_vs_registry": 709,
-  "mismatch_pct": 88.6,
+  "description_drift": 241,
+  "drift_pct": 30.1,
+  "desc_mismatch_vs_registry": 729,
+  "mismatch_pct": 91.1,
   "extrapolated_desync": [
-   681,
-   913
+   708,
+   937
   ]
  },
  "examples_dead_repo": [
-  "Tixdorm/tixdorm",
+  "21-million-wall/twentyone-million",
+  "rchtjn2-gif/indiarestros-mcp-server",
   "ee324/a2awire",
-  "trendsapi-ai/youtube-trends-api",
-  "CinianStudios/chain-receipt",
-  "trendsapi-ai/trends-mcp",
-  "autonomous-computer/omni-datastream",
-  "digitalpromptmarket-beep/docqa-mcp",
-  "people-analyst/bicycle-guide",
-  "toddwilkens/postassembly-app",
-  "scopeblind/ScopeBlindD2",
-  "KekwanuLabs/syncline",
+  "trendsapi-ai/news-sentiment-api",
+  "miaomiaocity/miaomiaocity-web",
+  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-safelist-mcp",
+  "trendsapi-ai/amazon-trends-api",
+  "hanshs474/saymaker-mcp",
+  "SemanticaAI/semantica",
+  "VibeMirror-coder/humanmirror",
+  "people-analyst/peopleanalyst-site",
   "ee324/a2awire",
-  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/agent-wallet-mcp",
-  "VagishKapila/construction-ai-billing",
-  "belexgo/lexgo"
+  "scamverifyai/scamverify-ai",
+  "CSOAI-ORG/meek-consolidation-absorption-mcp",
+  "upstoryteam/sphere"
  ],
  "examples_drift": [
   {
-   "server": "io.github.AJSMonty/adobe-mcp",
-   "pkg": "@ajsmonty/adobe-mcp",
-   "prev": "MCP server for After Effects, Photoshop, Illustrator, Premiere Pro, Character Animator, Bl",
-   "cur": "MCP server for After Effects, Photoshop, Illustrator, InDesign, Premiere Pro, Media Encode"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/awardsignal",
-   "pkg": "@reneturcios/awardsignal",
+   "server": "com.huntapi/mcp",
+   "pkg": "@huntapi/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Federal contractor signal reads, forwarded from the hosted GovCon contractor-signals servi"
+   "cur": "HuntAPI MCP server: Download video and audio from public media URLs, or extract their meta"
   },
   {
-   "server": "ai.specstream/specstream",
-   "pkg": "@specstream/mcp",
-   "prev": "SpecStream MCP server, the live web data engine: Search API ($1/1,000 fast, Google CSE 202",
-   "cur": "SpecStream MCP server, the live web data engine: Search API ($1/1,000 fast, Google CSE 202"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/diceport",
-   "pkg": "@reneturcios/diceport",
+   "server": "io.github.CloudCorpRecords/linkscribe",
+   "pkg": "@reneturcios/linkscribe",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Dice rolls in NdM notation, coin flips, and bounded random integers, with an optional seed"
+   "cur": "Transcribe links with a txscribe account: create transcriptions from recording links, read"
   },
   {
-   "server": "com.influensea/mcp",
-   "pkg": "@influensea/mcp",
+   "server": "io.github.CloudCorpRecords/workfinds",
+   "pkg": "@reneturcios/workfinds",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Influensea MCP server: let Claude, Cursor or any MCP client write in your voice, save draf"
+   "cur": "Search live job openings worldwide and read full job ads, with salary and take-home pay es"
   },
   {
-   "server": "io.github.CloudCorpRecords/notifyfan",
-   "pkg": "@reneturcios/notifyfan",
+   "server": "io.github.CloudCorpRecords/pdfporter",
+   "pkg": "@reneturcios/pdfporter",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Apprise notification fan-out through one action-router tool: check upstream health and sta"
+   "cur": "Convert documents, images and web pages to PDF and work with PDFs (merge, split, extract, "
   },
   {
-   "server": "in.getandora/andora",
-   "pkg": "andora-mcp",
+   "server": "io.github.CloudCorpRecords/bodymeasure",
+   "pkg": "@reneturcios/bodymeasure",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Use your Android phones from AI assistants through the Andora desktop app (Windows)."
+   "cur": "Anthropometric predictions and percentile lookups via the Humanform API: forward percentil"
   },
   {
-   "server": "io.github.CloudCorpRecords/psotable",
-   "pkg": "@reneturcios/psotable",
+   "server": "io.github.CloudCorpRecords/korealaw",
+   "pkg": "@reneturcios/korealaw",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Enpso dataset reads: columns, search, row lookup, compare, stats, top rows and provenance."
+   "cur": "Forwarding client for the Koreanics Korean law service: search South Korean Acts and enfor"
   },
   {
-   "server": "io.github.CloudCorpRecords/chatdata",
-   "pkg": "@reneturcios/chatdata",
+   "server": "io.github.CloudCorpRecords/artifactbloat",
+   "pkg": "@reneturcios/artifactbloat",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Ask ChatGPT anonymously from your agent: a local bridge to the hosted HasData ChatGPT MCP "
+   "cur": "Actions artifact size tracker over time, per workflow: groups dated artifact snapshots by "
   },
   {
-   "server": "io.github.CloudCorpRecords/apisurface",
-   "pkg": "@reneturcios/apisurface",
+   "server": "io.github.DeadSno/agent-steward",
+   "pkg": "agent-steward",
+   "prev": "Local-first agent orchestration framework with an MCP stdio server and an OpenCode V1/V2 p",
+   "cur": "Local-first agent orchestration framework and OpenCode scheduler: cron, one-shot, DAG, mat"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/indexsearch",
+   "pkg": "@reneturcios/indexsearch",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Public API surface diff between two versions: compares the exports of a before and an afte"
+   "cur": "Query Elasticsearch from the command line or as a stdio MCP server: list indices, inspect "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/swissreg",
+   "pkg": "@reneturcios/swissreg",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Swiss company data from public open-data sources: commercial-register lookups and search, "
   }
  ]
 }

@@ -1,65 +1,71 @@
 {
- "generated_at": "2026-12-07T13:53:20Z",
- "universe_declared_pypi": 1383,
+ "generated_at": "2026-12-08T14:45:02Z",
+ "universe_declared_pypi": 1349,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 93,
-  "desync_pct": 18.6,
+  "version_desync": 80,
+  "desync_pct": 16.0,
   "ci95": [
-   15.4,
-   22.2
+   13.0,
+   19.5
   ],
   "extrapolated_desync": [
-   213,
-   307
+   175,
+   263
   ],
-  "description_drift": 33,
-  "drift_pct": 6.6
+  "description_drift": 25,
+  "drift_pct": 5.0
  },
  "examples_drift": [
   {
-   "server": "io.github.Codeturion/codesurface",
-   "pkg": "codesurface",
-   "prev": "MCP server that indexes a codebase's public API at startup and serves it via compact tool ",
-   "cur": "MCP server that indexes a codebase's public API at startup and serves it via compact tool "
+   "server": "com.memgraph/mcp-memgraph",
+   "pkg": "mcp-memgraph",
+   "prev": "MCP integration and utilities for Memgraph MCP server",
+   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
   },
   {
-   "server": "ai.lbrain/lbrain",
-   "pkg": "lbrain-coding-agents",
-   "prev": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start.",
-   "cur": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start."
+   "server": "io.github.ArkNill/feedkit",
+   "pkg": "feedkit",
+   "prev": "RSS/Atom feed collection with 449 curated feeds. Python MCP server included.",
+   "cur": "RSS/Atom feed collection with 444 curated feeds. Python MCP server included."
   },
   {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+   "server": "com.facts402/facts402-mcp",
+   "pkg": "facts402-mcp",
+   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
+   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
   },
   {
-   "server": "io.github.CSOAI-ORG/pdf-document-mcp",
-   "pkg": "pdf-document-mcp",
-   "prev": "AI-powered pdf document MCP server for agents. Supports extract text from pdf, convert pdf",
-   "cur": "Pdf Document Mcp: extract text from pdf (Extract text content from a PDF file. Optionally "
+   "server": "io.github.Applied-Artificial-Intelligence-Eurecat/epanet-mcp-server",
+   "pkg": "epanet-mcp-server",
+   "prev": "MCP server for EPANET water distribution network simulation via ePyT",
+   "cur": "MCP server for EPANET water distribution network simulation via ePyT. Developed and mainta"
   },
   {
-   "server": "com.86hc/hongkong-company",
-   "pkg": "hongkong-company-mcp",
-   "prev": "Hong Kong Company MCP Server (com.86hc/hongkong-company) - Search 3.9M+ HK companies (CR N",
-   "cur": "Hong Kong Company MCP Server (com.86hc/hongkong-company) - Search 3.94M+ HK companies (CR "
+   "server": "com.scento/perfume-api",
+   "pkg": "scento-perfume-api",
+   "prev": "Scento Perfume API: a free perfume and fragrance API and MCP server over Scento's verified",
+   "cur": "Free perfume API and perfume MCP server: 1,500+ perfumes, 160+ houses, 400+ raw materials "
   },
   {
-   "server": "co.apillow/zillow",
-   "pkg": "apillow-mcp",
-   "prev": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric",
-   "cur": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric"
+   "server": "io.github.BigJai/tokennuke",
+   "pkg": "tokennuke",
+   "prev": "Nuke your token usage. Intelligent code indexer with O(1) symbol retrieval, hybrid search,",
+   "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
   },
   {
-   "server": "com.kiprio/kiprio-mcp",
-   "pkg": "kiprio-mcp",
-   "prev": "MCP server giving AI agents 23 API tools: email validation, DNS/WHOIS, SSL inspection, web",
-   "cur": "MCP server giving AI agents 27 API tools: email/phone validation, geocoding, timezone conv"
+   "server": "ai.greyridgesignals/tech-risk",
+   "pkg": "greyridge-x402-tools",
+   "prev": "x402 safe-fetch: free preflight before paying + dual-RPC on-chain receipt proof (fails clo",
+   "cur": "Live decision-tagged DeFi & trading market data for AI agents, keyless x402 pay-per-call o"
+  },
+  {
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
    "server": "io.github.Elmoaid/tempograph",
@@ -68,16 +74,10 @@
    "cur": "Your AI agent finds the right files. Code graph context engine with 24 MCP tools, 170+ lan"
   },
   {
-   "server": "io.github.Astrix-Labs/genesys-memory",
-   "pkg": "genesys-memory",
-   "prev": "The intelligence layer for AI memory \u2014 scoring, causal inference, lifecycle management, an",
-   "cur": "genesys-memory has been renamed to papez. This package installs papez and keeps `import ge"
-  },
-  {
-   "server": "io.github.CSOAI-ORG/dora-compliance-mcp",
-   "pkg": "dora-compliance-mcp",
-   "prev": "DORA (EU Digital Operational Resilience Act) compliance for AI agents. 5-pillar audit, inc",
-   "cur": "DORA measurement for AI agents. 5-pillar audit, incident classification, Article 28 Regist"
+   "server": "io.github.CSOAI-ORG/quiz-generator-ai-mcp",
+   "pkg": "quiz-generator-ai-mcp",
+   "prev": "AI-powered quiz generator ai MCP server for agents. Supports generate quiz, validate answe",
+   "cur": "Quiz Generator Ai Mcp: generate quiz (Generate a quiz from provided content text.); valida"
   }
  ]
 }

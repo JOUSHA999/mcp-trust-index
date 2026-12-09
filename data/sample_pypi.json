@@ -1,47 +1,35 @@
 {
- "generated_at": "2026-12-08T14:45:02Z",
- "universe_declared_pypi": 1349,
+ "generated_at": "2026-12-09T17:06:53Z",
+ "universe_declared_pypi": 1319,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 80,
-  "desync_pct": 16.0,
+  "version_desync": 72,
+  "desync_pct": 14.4,
   "ci95": [
-   13.0,
-   19.5
+   11.6,
+   17.7
   ],
   "extrapolated_desync": [
-   175,
-   263
+   153,
+   233
   ],
-  "description_drift": 25,
-  "drift_pct": 5.0
+  "description_drift": 27,
+  "drift_pct": 5.4
  },
  "examples_drift": [
   {
-   "server": "com.memgraph/mcp-memgraph",
-   "pkg": "mcp-memgraph",
-   "prev": "MCP integration and utilities for Memgraph MCP server",
-   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "io.github.ArkNill/feedkit",
-   "pkg": "feedkit",
-   "prev": "RSS/Atom feed collection with 449 curated feeds. Python MCP server included.",
-   "cur": "RSS/Atom feed collection with 444 curated feeds. Python MCP server included."
-  },
-  {
-   "server": "com.facts402/facts402-mcp",
-   "pkg": "facts402-mcp",
-   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
-   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
-  },
-  {
-   "server": "io.github.Applied-Artificial-Intelligence-Eurecat/epanet-mcp-server",
-   "pkg": "epanet-mcp-server",
-   "prev": "MCP server for EPANET water distribution network simulation via ePyT",
-   "cur": "MCP server for EPANET water distribution network simulation via ePyT. Developed and mainta"
+   "server": "io.github.Benjamin-V-Chan/onet-match",
+   "pkg": "onet-match",
+   "prev": "Map free text (job titles, resume lines, projects, interests, skills) to O*NET occupations",
+   "cur": "Occupation classifier: free text to ranked O*NET-SOC codes with tasks, skills and RIASEC. "
   },
   {
    "server": "com.scento/perfume-api",
@@ -50,34 +38,46 @@
    "cur": "Free perfume API and perfume MCP server: 1,500+ perfumes, 160+ houses, 400+ raw materials "
   },
   {
-   "server": "io.github.BigJai/tokennuke",
-   "pkg": "tokennuke",
-   "prev": "Nuke your token usage. Intelligent code indexer with O(1) symbol retrieval, hybrid search,",
-   "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
+   "server": "io.github.Buggy1111/wrapper-mcp",
+   "pkg": "wrapper-mcp",
+   "prev": "MCP server wrapping LINDAT NLP tools \u2014 production-grade anonymization, multilingual NER (3",
+   "cur": "DEPRECATED \u2014 renamed to anonymize-mcp. Run: pip install anonymize-mcp"
   },
   {
-   "server": "ai.greyridgesignals/tech-risk",
-   "pkg": "greyridge-x402-tools",
-   "prev": "x402 safe-fetch: free preflight before paying + dual-RPC on-chain receipt proof (fails clo",
-   "cur": "Live decision-tagged DeFi & trading market data for AI agents, keyless x402 pay-per-call o"
+   "server": "io.github.5uper0/parley",
+   "pkg": "parley-consensus",
+   "prev": "Consensus among personal AI agents that faithfully represent owners with conflicting priva",
+   "cur": "Consensus among personal AI agents that faithfully represent owners with conflicting priva"
   },
   {
-   "server": "com.aiinfradecoded/mcp-anvil",
-   "pkg": "mcp-anvil",
-   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
-   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
+   "server": "io.github.Codeturion/codesurface",
+   "pkg": "codesurface",
+   "prev": "MCP server that indexes a codebase's public API at startup and serves it via compact tool ",
+   "cur": "MCP server that indexes a codebase's public API at startup and serves it via compact tool "
   },
   {
-   "server": "io.github.Elmoaid/tempograph",
-   "pkg": "tempograph",
-   "prev": "Code graph context engine for AI coding agents \u2014 structural dependency graph with adaptive",
-   "cur": "Your AI agent finds the right files. Code graph context engine with 24 MCP tools, 170+ lan"
+   "server": "io.github.Arun-kc/schemabrain",
+   "pkg": "schemabrain",
+   "prev": "The SQL firewall between AI agents and your production database.",
+   "cur": "The trust and intelligence layer between AI agents and your database."
   },
   {
-   "server": "io.github.CSOAI-ORG/quiz-generator-ai-mcp",
-   "pkg": "quiz-generator-ai-mcp",
-   "prev": "AI-powered quiz generator ai MCP server for agents. Supports generate quiz, validate answe",
-   "cur": "Quiz Generator Ai Mcp: generate quiz (Generate a quiz from provided content text.); valida"
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+  },
+  {
+   "server": "io.github.Aitherium/aither-adk",
+   "pkg": "aither-adk",
+   "prev": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: fr",
+   "cur": "Deprecated alias for awdk - installs awdk, which provides the same `adk` commands."
+  },
+  {
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
   }
  ]
 }

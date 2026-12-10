@@ -1,83 +1,83 @@
 {
- "generated_at": "2026-12-09T17:06:53Z",
- "universe_declared_pypi": 1319,
+ "generated_at": "2026-12-10T18:37:07Z",
+ "universe_declared_pypi": 1262,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 72,
-  "desync_pct": 14.4,
+  "version_desync": 87,
+  "desync_pct": 17.4,
   "ci95": [
-   11.6,
-   17.7
+   14.3,
+   21.0
   ],
   "extrapolated_desync": [
-   153,
-   233
+   180,
+   265
   ],
-  "description_drift": 27,
-  "drift_pct": 5.4
+  "description_drift": 23,
+  "drift_pct": 4.6
  },
  "examples_drift": [
   {
-   "server": "com.aiinfradecoded/mcp-anvil",
-   "pkg": "mcp-anvil",
-   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
-   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
+   "server": "gg.batru/batru-mcp",
+   "pkg": "batru-mcp",
+   "prev": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock win-rate predictio",
+   "cur": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock / Marvel Rivals wi"
   },
   {
-   "server": "io.github.Benjamin-V-Chan/onet-match",
-   "pkg": "onet-match",
-   "prev": "Map free text (job titles, resume lines, projects, interests, skills) to O*NET occupations",
-   "cur": "Occupation classifier: free text to ranked O*NET-SOC codes with tasks, skills and RIASEC. "
+   "server": "io.github.92kareeem/sentinel-proof",
+   "pkg": "sentinel-proof-mcp",
+   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
+   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
   },
   {
-   "server": "com.scento/perfume-api",
-   "pkg": "scento-perfume-api",
-   "prev": "Scento Perfume API: a free perfume and fragrance API and MCP server over Scento's verified",
-   "cur": "Free perfume API and perfume MCP server: 1,500+ perfumes, 160+ houses, 400+ raw materials "
+   "server": "dev.cotlet/pirate-ship",
+   "pkg": "pirate-ship-api-mcp",
+   "prev": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Noncommercial use (",
+   "cur": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Use Pirate Ship fro"
   },
   {
-   "server": "io.github.Buggy1111/wrapper-mcp",
-   "pkg": "wrapper-mcp",
-   "prev": "MCP server wrapping LINDAT NLP tools \u2014 production-grade anonymization, multilingual NER (3",
-   "cur": "DEPRECATED \u2014 renamed to anonymize-mcp. Run: pip install anonymize-mcp"
+   "server": "io.github.AnnasMazhar/pyspark-mcp",
+   "pkg": "pyspark-tools",
+   "prev": "MCP server for SQL migration, AWS Glue job generation, and PySpark optimization",
+   "cur": "Not the live-Spark pyspark-mcp package \u2014 this is SQL\u2192PySpark/Glue codegen. MCP server for "
   },
   {
-   "server": "io.github.5uper0/parley",
-   "pkg": "parley-consensus",
-   "prev": "Consensus among personal AI agents that faithfully represent owners with conflicting priva",
-   "cur": "Consensus among personal AI agents that faithfully represent owners with conflicting priva"
+   "server": "com.coinrailz/mcp",
+   "pkg": "coinrailz-mcp",
+   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
+   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
   },
   {
-   "server": "io.github.Codeturion/codesurface",
-   "pkg": "codesurface",
-   "prev": "MCP server that indexes a codebase's public API at startup and serves it via compact tool ",
-   "cur": "MCP server that indexes a codebase's public API at startup and serves it via compact tool "
+   "server": "io.github.CSOAI-ORG/dora-compliance-mcp",
+   "pkg": "dora-compliance-mcp",
+   "prev": "DORA (EU Digital Operational Resilience Act) compliance for AI agents. 5-pillar audit, inc",
+   "cur": "DORA measurement for AI agents. 5-pillar audit, incident classification, Article 28 Regist"
   },
   {
-   "server": "io.github.Arun-kc/schemabrain",
-   "pkg": "schemabrain",
-   "prev": "The SQL firewall between AI agents and your production database.",
-   "cur": "The trust and intelligence layer between AI agents and your database."
+   "server": "io.arcaeon/adapter",
+   "pkg": "arcaeon-adapter",
+   "prev": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta",
+   "cur": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta"
   },
   {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+   "server": "com.hasdata/facebook",
+   "pkg": "hasdata-facebook-mcp",
+   "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
+   "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
   },
   {
-   "server": "io.github.Aitherium/aither-adk",
-   "pkg": "aither-adk",
-   "prev": "Build AI agents with real memory + faculties on any backend, local or cloud. Open-core: fr",
-   "cur": "Deprecated alias for awdk - installs awdk, which provides the same `adk` commands."
+   "server": "io.github.AddyCuber/ybe-check",
+   "pkg": "ybe-check",
+   "prev": "Production-readiness gatekeeper for vibe-coded apps. Scans repos for secrets, prompt injec",
+   "cur": "Production-readiness security gatekeeper for vibe-coded apps \u2014 16 scan modules, AI remedia"
   },
   {
-   "server": "com.undercurrentholdings/aegis",
-   "pkg": "aegis-governance",
-   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
-   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+   "server": "com.mcparmory/google-drive",
+   "pkg": "mcparmory-google-drive",
+   "prev": "MCP server for Google Drive",
+   "cur": "Manage files, folders, permissions, and collaborative content in Google Drive"
   }
  ]
 }

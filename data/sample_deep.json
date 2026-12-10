@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-09T17:06:42Z",
- "universe_declared_github_repos": 13432,
- "universe_declared_npm_packages": 4246,
+ "generated_at": "2026-12-10T18:36:57Z",
+ "universe_declared_github_repos": 13333,
+ "universe_declared_npm_packages": 4128,
  "github_sample": {
   "n": 1200,
-  "dead": 181,
-  "dead_pct": 15.1,
+  "dead": 198,
+  "dead_pct": 16.5,
   "ci95": [
-   13.2,
-   17.2
+   14.5,
+   18.7
   ],
-  "archived": 6,
-  "no_license": 121,
-  "stale_365d": 8,
+  "archived": 11,
+  "no_license": 134,
+  "stale_365d": 11,
   "extrapolated_dead": [
-   1773,
-   2310
+   1933,
+   2493
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 163,
-  "desync_pct": 20.4,
+  "version_desync": 150,
+  "desync_pct": 18.8,
   "ci95": [
-   17.7,
-   23.3
+   16.2,
+   21.6
   ],
-  "description_drift": 242,
-  "drift_pct": 30.2,
-  "desc_mismatch_vs_registry": 691,
-  "mismatch_pct": 86.4,
+  "description_drift": 267,
+  "drift_pct": 33.4,
+  "desc_mismatch_vs_registry": 686,
+  "mismatch_pct": 85.8,
   "extrapolated_desync": [
-   752,
-   989
+   669,
+   892
   ]
  },
  "examples_dead_repo": [
-  "highlydubious/edgebook-mcp",
-  "atest5050/regbot-landing-page",
-  "Bitcomethub/zipir",
-  "MarketcheckHub/marketcheck-mcp-client",
-  "Ansvar-Systems/Serbian-law-mcp",
-  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-skillseal-mcp",
-  "beel-es/beel-mcp",
+  "hiddenswap/hiddenswap-mcp",
+  "people-analyst/bicycle-guide",
+  "raisonnai/raisonnai",
+  "deepsearch-hq/deepsearch-x402",
+  "abisaieg/Waspy",
+  "shansabnani/setupmd",
   "ee324/a2awire",
-  "chrispronovadesigns/pronova-mcp-apps",
-  "Carbonmark/carbon.fyi-new",
-  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-voiceprint-mcp",
-  "kevincolahan/roofing-directory",
-  "support502/unstuckapi",
   "ee324/a2awire",
-  "robertoyanguas-ops/assay"
+  "tgaeta/nullpath",
+  "borissedov/pp-static-edge",
+  "BeyondFolder/beyondfolder-landing-page",
+  "lisn0/rewindmap",
+  "people-analyst/bicycle-guide",
+  "junter1989k-ai/egypt-payments-mcp",
+  "CSOAI-ORG/meek-4vf-data-transport-mcp"
  ],
  "examples_drift": [
   {
-   "server": "io.github.CloudCorpRecords/holidayatlas",
-   "pkg": "@reneturcios/holidayatlas",
+   "server": "io.github.ComplyEdge/complyedge",
+   "pkg": "@complyedge/mcp",
+   "prev": "Offline MCP server that checks prompts and answers against AI laws, with the citation when",
+   "cur": "Offline MCP server that checks prompts and answers against AI laws, with the citation when"
+  },
+  {
+   "server": "io.github.AlbertBalestrini/power-strip-security",
+   "pkg": "power-strip-security-mcp",
+   "prev": "MCP server for Power Strip Security: read web pages and scan content for prompt injection,",
+   "cur": "MCP server for Power Strip Security: read web pages, scan content for prompt injection, an"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/scoreguide",
+   "pkg": "@reneturcios/scoreguide",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Public holidays by country and year, plus the next upcoming holidays for any country. Forw"
+   "cur": "Read the published life-score rulebook, input schema, methodology and feedback guide \u2014 for"
   },
   {
-   "server": "com.argosor/mcp",
-   "pkg": "argosor-mcp",
+   "server": "com.parcelgps/catastro-gps",
+   "pkg": "catastro-gps-mcp",
+   "prev": "MCP server for cadastral parcels from 29 European countries (including the Basque Country ",
+   "cur": "MCP server for cadastral parcels from the full official cadastre of 27 European countries "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/journeyatlas",
+   "pkg": "@reneturcios/journeyatlas",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Official Model Context Protocol (MCP) Server, CLI & TypeScript SDK for Argosor \u2014 Unified 1"
+   "cur": "Read travel journeys, FAQs and company facts, and estimate trip budgets. Nothing is booked"
   },
   {
-   "server": "io.github.BamaCharanChhandogi/blogcaster-mcp",
-   "pkg": "blogcaster-mcp",
-   "prev": "Cloud-hosted MCP server that lets you **publish, list, and delete posts across multiple bl",
-   "cur": "An MCP server for the BlogCaster project - publish, list, and delete posts across multiple"
+   "server": "com.familiarvtt/familiar",
+   "pkg": "familiar-vtt",
+   "prev": "Your AI co-pilot for Foundry VTT. 230 tools across 26 domains: characters, combat, scenes,",
+   "cur": "Your AI co-pilot for Foundry VTT. 200+ tools across 27 domains: characters, combat, scenes"
   },
   {
-   "server": "io.github.Crypto-Goatz/rocket-plus-mcp",
-   "pkg": "rocket-plus-mcp",
-   "prev": "AI-powered CRM automation with 56+ tools. Natural language control for contacts, courses, ",
-   "cur": "Rocket+ MCP Server - 50+ AI automation tools for CRM, content, workflows, and more"
+   "server": "io.github.Bumblebiber/hmem-mcp",
+   "pkg": "hmem-mcp",
+   "prev": "Persistent memory and agent lifecycle for Claude Code \u2014 because sessions shouldn't start f",
+   "cur": "hmem \u2014 persistent, hierarchical, humanlike memory for AI agents (MCP). Because sessions sh"
   },
   {
-   "server": "io.github.CloudCorpRecords/spainlaw",
-   "pkg": "@reneturcios/spainlaw",
+   "server": "io.github.CloudCorpRecords/fileport",
+   "pkg": "@reneturcios/fileport",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Spain legal guidance over published Legal Fournier material: article search and fetch, pai"
+   "cur": "Sandboxed filesystem access for agents: read, write, edit, list, search and inspect files "
   },
   {
-   "server": "io.github.CloudCorpRecords/lignescore",
-   "pkg": "@reneturcios/lignescore",
+   "server": "io.github.Company-Gibraltar/company-gibraltar",
+   "pkg": "company-gibraltar-mcp",
+   "prev": "Gibraltar company tools for AI agents. Calculate corporate tax payments, check compliance ",
+   "cur": "Gibraltar company tools for AI agents. Calculate corporate tax payments, check compliance "
+  },
+  {
+   "server": "io.github.CloudCorpRecords/exitcheck",
+   "pkg": "@reneturcios/exitcheck",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Published AI-readiness scores, sector rankings and deposited price-list quotes for French "
-  },
-  {
-   "server": "com.ismalicious/mcp-server",
-   "pkg": "@ismalicious/mcp-server",
-   "prev": "MCP server for isMalicious threat intelligence \u2014 reputation verdicts for IPs, domains, URL",
-   "cur": "MCP server for isMalicious threat intelligence \u2014 reputation verdicts for IPs, domains, URL"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/answersearch",
-   "pkg": "@reneturcios/answersearch",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Ask questions, search the web, reason, and run deep research through the Perplexity API. O"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/geopin",
-   "pkg": "@reneturcios/geopin",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Address to coordinates and back, worldwide, from OpenStreetMap data. Forwarded from the ho"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/abandoncheck",
-   "pkg": "@reneturcios/abandoncheck",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Judge whether one dependency is maintained, from caller-supplied factual signals only: arc"
+   "cur": "Exit-tax decision guide for leaving the US, plus the enquiry questions and consent wording"
   }
  ]
 }

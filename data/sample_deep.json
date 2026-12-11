@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-10T18:36:57Z",
- "universe_declared_github_repos": 13333,
- "universe_declared_npm_packages": 4128,
+ "generated_at": "2026-12-11T19:56:50Z",
+ "universe_declared_github_repos": 13222,
+ "universe_declared_npm_packages": 4053,
  "github_sample": {
   "n": 1200,
-  "dead": 198,
-  "dead_pct": 16.5,
+  "dead": 187,
+  "dead_pct": 15.6,
   "ci95": [
-   14.5,
-   18.7
+   13.6,
+   17.7
   ],
-  "archived": 11,
-  "no_license": 134,
-  "stale_365d": 11,
+  "archived": 6,
+  "no_license": 128,
+  "stale_365d": 10,
   "extrapolated_dead": [
-   1933,
-   2493
+   1798,
+   2340
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 150,
-  "desync_pct": 18.8,
+  "version_desync": 145,
+  "desync_pct": 18.1,
   "ci95": [
-   16.2,
-   21.6
+   15.6,
+   20.9
   ],
-  "description_drift": 267,
-  "drift_pct": 33.4,
-  "desc_mismatch_vs_registry": 686,
-  "mismatch_pct": 85.8,
+  "description_drift": 275,
+  "drift_pct": 34.4,
+  "desc_mismatch_vs_registry": 670,
+  "mismatch_pct": 83.8,
   "extrapolated_desync": [
-   669,
-   892
+   632,
+   847
   ]
  },
  "examples_dead_repo": [
-  "hiddenswap/hiddenswap-mcp",
+  "dhawalc/squawkflow",
+  "VibeMirror-coder/humanmirror",
   "people-analyst/bicycle-guide",
-  "raisonnai/raisonnai",
-  "deepsearch-hq/deepsearch-x402",
-  "abisaieg/Waspy",
-  "shansabnani/setupmd",
   "ee324/a2awire",
   "ee324/a2awire",
-  "tgaeta/nullpath",
-  "borissedov/pp-static-edge",
-  "BeyondFolder/beyondfolder-landing-page",
-  "lisn0/rewindmap",
-  "people-analyst/bicycle-guide",
-  "junter1989k-ai/egypt-payments-mcp",
-  "CSOAI-ORG/meek-4vf-data-transport-mcp"
+  "rwkaspar/dealmonitor",
+  "RCOLKITT/AccountingQB-MCP",
+  "remisharoon/nri-swadesh-desk",
+  "tomcatyang/mysc-kit",
+  "DoanThu/accuracite",
+  "joeetdev/venture-estate",
+  "ee324/a2awire",
+  "talltimbersgroup/VolunteerReminder",
+  "xekor/made-mcp",
+  "ClaudioGodoyB/ponlo-ai"
  ],
  "examples_drift": [
   {
-   "server": "io.github.ComplyEdge/complyedge",
-   "pkg": "@complyedge/mcp",
-   "prev": "Offline MCP server that checks prompts and answers against AI laws, with the citation when",
-   "cur": "Offline MCP server that checks prompts and answers against AI laws, with the citation when"
-  },
-  {
-   "server": "io.github.AlbertBalestrini/power-strip-security",
-   "pkg": "power-strip-security-mcp",
-   "prev": "MCP server for Power Strip Security: read web pages and scan content for prompt injection,",
-   "cur": "MCP server for Power Strip Security: read web pages, scan content for prompt injection, an"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/scoreguide",
-   "pkg": "@reneturcios/scoreguide",
+   "server": "io.github.CloudCorpRecords/flatbook",
+   "pkg": "@reneturcios/flatbook",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Read the published life-score rulebook, input schema, methodology and feedback guide \u2014 for"
+   "cur": "FlatRateBook dataset reads: columns, search, row lookup, compare, stats, top and provenanc"
   },
   {
-   "server": "com.parcelgps/catastro-gps",
-   "pkg": "catastro-gps-mcp",
-   "prev": "MCP server for cadastral parcels from 29 European countries (including the Basque Country ",
-   "cur": "MCP server for cadastral parcels from the full official cadastre of 27 European countries "
-  },
-  {
-   "server": "io.github.CloudCorpRecords/journeyatlas",
-   "pkg": "@reneturcios/journeyatlas",
+   "server": "io.github.CloudCorpRecords/frontdesklab",
+   "pkg": "@reneturcios/frontdesklab",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Read travel journeys, FAQs and company facts, and estimate trip budgets. Nothing is booked"
+   "cur": "A forwarding client for the LobbyVoices receptionist toolkit \u2014 phone scripts, IVR menus, v"
   },
   {
-   "server": "com.familiarvtt/familiar",
-   "pkg": "familiar-vtt",
-   "prev": "Your AI co-pilot for Foundry VTT. 230 tools across 26 domains: characters, combat, scenes,",
-   "cur": "Your AI co-pilot for Foundry VTT. 200+ tools across 27 domains: characters, combat, scenes"
-  },
-  {
-   "server": "io.github.Bumblebiber/hmem-mcp",
-   "pkg": "hmem-mcp",
-   "prev": "Persistent memory and agent lifecycle for Claude Code \u2014 because sessions shouldn't start f",
-   "cur": "hmem \u2014 persistent, hierarchical, humanlike memory for AI agents (MCP). Because sessions sh"
-  },
-  {
-   "server": "io.github.CloudCorpRecords/fileport",
-   "pkg": "@reneturcios/fileport",
+   "server": "co.indexmachine/mcp",
+   "pkg": "indexmachine-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Sandboxed filesystem access for agents: read, write, edit, list, search and inspect files "
+   "cur": "Check your own sites' pages on Google and request indexing, plus IndexNow, from your AI as"
   },
   {
-   "server": "io.github.Company-Gibraltar/company-gibraltar",
-   "pkg": "company-gibraltar-mcp",
-   "prev": "Gibraltar company tools for AI agents. Calculate corporate tax payments, check compliance ",
-   "cur": "Gibraltar company tools for AI agents. Calculate corporate tax payments, check compliance "
-  },
-  {
-   "server": "io.github.CloudCorpRecords/exitcheck",
-   "pkg": "@reneturcios/exitcheck",
+   "server": "io.github.CloudCorpRecords/agentsfile",
+   "pkg": "@reneturcios/agentsfile",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Exit-tax decision guide for leaving the US, plus the enquiry questions and consent wording"
+   "cur": "Validate AGENTS.md and CLAUDE.md against repo reality: referenced paths, package.json scri"
+  },
+  {
+   "server": "io.github.CharlieJamesGwapo/ph-data-mcp-server",
+   "pkg": "ph-data-mcp-server",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for Philippine scholarships, holidays, regions, schools, peso rates and weather"
+  },
+  {
+   "server": "dev.hearthbyte/ensemble",
+   "pkg": "@hearthbyte/ensemble-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for Ensemble - AI-ready design toolkit. Generate color palettes, typography, sp"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/gemcalc",
+   "pkg": "@reneturcios/gemcalc",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Jewellery calculators: carat and mm, GIA scales, ISO ring sizes, necklace lengths. Forward"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/fmledger",
+   "pkg": "@reneturcios/fmledger",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "HardFM dataset: search, compare, statistics and provenance. Forwarded from the hosted upst"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/freelookup",
+   "pkg": "@reneturcios/freelookup",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Free lookups: password breach check, domain RDAP, DNS, Wayback, VIN decode and ECB FX rate"
+  },
+  {
+   "server": "io.github.CloudCorpRecords/domainguide",
+   "pkg": "@reneturcios/domainguide",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Domain price/availability checks, AI name suggestions, and restricted-TLD eligibility requ"
   }
  ]
 }

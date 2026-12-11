@@ -1,29 +1,41 @@
 {
- "generated_at": "2026-12-10T18:37:07Z",
- "universe_declared_pypi": 1262,
+ "generated_at": "2026-12-11T19:56:56Z",
+ "universe_declared_pypi": 1225,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 87,
-  "desync_pct": 17.4,
+  "version_desync": 89,
+  "desync_pct": 17.8,
   "ci95": [
-   14.3,
-   21.0
+   14.7,
+   21.4
   ],
   "extrapolated_desync": [
    180,
-   265
+   262
   ],
-  "description_drift": 23,
-  "drift_pct": 4.6
+  "description_drift": 32,
+  "drift_pct": 6.4
  },
  "examples_drift": [
   {
-   "server": "gg.batru/batru-mcp",
-   "pkg": "batru-mcp",
-   "prev": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock win-rate predictio",
-   "cur": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock / Marvel Rivals wi"
+   "server": "com.docfig/docfig",
+   "pkg": "docfig",
+   "prev": "Free offline bank statement reconciliation check (CSV/Excel), plus the DocFig API client: ",
+   "cur": "Free offline bank statement reconciliation check (CSV/Excel), the DocFig API client (state"
+  },
+  {
+   "server": "dev.cotlet/milanote",
+   "pkg": "milanote-api-mcp",
+   "prev": "Self-hosted Milanote API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Milanote API and MCP server on your own Chrome session. Use Milanote from Clau"
+  },
+  {
+   "server": "com.recursive-settlement/arc-values",
+   "pkg": "arc-integrations",
+   "prev": "ARC inside the frameworks agents are built with: Failure Hook adapters and take_value tool",
+   "cur": "ARC inside the frameworks agents are built with: Failure Hook adapters and take_value tool"
   },
   {
    "server": "io.github.92kareeem/sentinel-proof",
@@ -32,52 +44,40 @@
    "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
   },
   {
-   "server": "dev.cotlet/pirate-ship",
-   "pkg": "pirate-ship-api-mcp",
-   "prev": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Noncommercial use (",
-   "cur": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Use Pirate Ship fro"
+   "server": "com.kiprio/kiprio-mcp",
+   "pkg": "kiprio-mcp",
+   "prev": "MCP server giving AI agents 23 API tools: email validation, DNS/WHOIS, SSL inspection, web",
+   "cur": "MCP server giving AI agents 27 API tools: email/phone validation, geocoding, timezone conv"
   },
   {
-   "server": "io.github.AnnasMazhar/pyspark-mcp",
-   "pkg": "pyspark-tools",
-   "prev": "MCP server for SQL migration, AWS Glue job generation, and PySpark optimization",
-   "cur": "Not the live-Spark pyspark-mcp package \u2014 this is SQL\u2192PySpark/Glue codegen. MCP server for "
+   "server": "io.github.CSOAI-ORG/councilof_mcp",
+   "pkg": "councilof_mcp",
+   "prev": "CouncilOf.AI MCP \u2014 the UK sovereign defence BFT council orchestrator. UK MOD + AUKUS Pilla",
+   "cur": "Deprecated. Superseded by the Council of AI GSPC MCP server (remote: https://councilof.ai/"
   },
   {
-   "server": "com.coinrailz/mcp",
-   "pkg": "coinrailz-mcp",
-   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
-   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
+   "server": "io.github.CSOAI-ORG/quiz-generator-ai-mcp",
+   "pkg": "quiz-generator-ai-mcp",
+   "prev": "AI-powered quiz generator ai MCP server for agents. Supports generate quiz, validate answe",
+   "cur": "Quiz Generator Ai Mcp: generate quiz (Generate a quiz from provided content text.); valida"
   },
   {
-   "server": "io.github.CSOAI-ORG/dora-compliance-mcp",
-   "pkg": "dora-compliance-mcp",
-   "prev": "DORA (EU Digital Operational Resilience Act) compliance for AI agents. 5-pillar audit, inc",
-   "cur": "DORA measurement for AI agents. 5-pillar audit, incident classification, Article 28 Regist"
+   "server": "com.facts402/facts402-mcp",
+   "pkg": "facts402-mcp",
+   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
+   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
   },
   {
-   "server": "io.arcaeon/adapter",
-   "pkg": "arcaeon-adapter",
-   "prev": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta",
-   "cur": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta"
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
   },
   {
-   "server": "com.hasdata/facebook",
-   "pkg": "hasdata-facebook-mcp",
-   "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
-   "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
-  },
-  {
-   "server": "io.github.AddyCuber/ybe-check",
-   "pkg": "ybe-check",
-   "prev": "Production-readiness gatekeeper for vibe-coded apps. Scans repos for secrets, prompt injec",
-   "cur": "Production-readiness security gatekeeper for vibe-coded apps \u2014 16 scan modules, AI remedia"
-  },
-  {
-   "server": "com.mcparmory/google-drive",
-   "pkg": "mcparmory-google-drive",
-   "prev": "MCP server for Google Drive",
-   "cur": "Manage files, folders, permissions, and collaborative content in Google Drive"
+   "server": "io.github.Alenroyfeild/ai-dev-workspace",
+   "pkg": "ai-dev-workspace",
+   "prev": "Shared task memory for AI coding assistants: Claude Code, Codex, Cursor, Copilot, Gemini C",
+   "cur": "Local Markdown memory your AI coding agents share: Claude Code, Codex, Cursor (preview) an"
   }
  ]
 }

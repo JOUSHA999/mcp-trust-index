@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-11T19:56:50Z",
- "universe_declared_github_repos": 13222,
- "universe_declared_npm_packages": 4053,
+ "generated_at": "2026-12-12T18:35:10Z",
+ "universe_declared_github_repos": 12462,
+ "universe_declared_npm_packages": 3193,
  "github_sample": {
   "n": 1200,
-  "dead": 187,
-  "dead_pct": 15.6,
+  "dead": 210,
+  "dead_pct": 17.5,
   "ci95": [
-   13.6,
-   17.7
+   15.5,
+   19.8
   ],
-  "archived": 6,
-  "no_license": 128,
-  "stale_365d": 10,
+  "archived": 7,
+  "no_license": 135,
+  "stale_365d": 7,
   "extrapolated_dead": [
-   1798,
-   2340
+   1932,
+   2467
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 145,
-  "desync_pct": 18.1,
+  "version_desync": 177,
+  "desync_pct": 22.1,
   "ci95": [
-   15.6,
-   20.9
+   19.4,
+   25.1
   ],
-  "description_drift": 275,
-  "drift_pct": 34.4,
-  "desc_mismatch_vs_registry": 670,
-  "mismatch_pct": 83.8,
+  "description_drift": 147,
+  "drift_pct": 18.4,
+  "desc_mismatch_vs_registry": 740,
+  "mismatch_pct": 92.5,
   "extrapolated_desync": [
-   632,
-   847
+   619,
+   801
   ]
  },
  "examples_dead_repo": [
-  "dhawalc/squawkflow",
-  "VibeMirror-coder/humanmirror",
-  "people-analyst/bicycle-guide",
+  "welseyclawbot/fairway",
+  "harshul1404/ilook",
+  "AnshumanAtrey/job-boards-search",
+  "theluckystrike/mcp-servers",
   "ee324/a2awire",
+  "andrewjgaber-commits/empire-distribution",
   "ee324/a2awire",
-  "rwkaspar/dealmonitor",
-  "RCOLKITT/AccountingQB-MCP",
-  "remisharoon/nri-swadesh-desk",
-  "tomcatyang/mysc-kit",
-  "DoanThu/accuracite",
-  "joeetdev/venture-estate",
+  "TheNightProject/tnp.web.mailjunky.ai",
+  "CYAN-ECLIPSE-TECHNOLOGIES-LLC/eclipse-adproof-mcp",
+  "adiIspas/videototext",
   "ee324/a2awire",
-  "talltimbersgroup/VolunteerReminder",
-  "xekor/made-mcp",
-  "ClaudioGodoyB/ponlo-ai"
+  "Real-Estate-OS/openhouseboss-backend",
+  "Ansvar-Systems/paraguayan-law-mcp",
+  "BAS-More/Total-Recall",
+  "ee324/a2awire"
  ],
  "examples_drift": [
   {
-   "server": "io.github.CloudCorpRecords/flatbook",
-   "pkg": "@reneturcios/flatbook",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "FlatRateBook dataset reads: columns, search, row lookup, compare, stats, top and provenanc"
+   "server": "au.com.byronwebstudio.hypelens/agent-rail",
+   "pkg": "@hypelens/hypelens-agent-rail",
+   "prev": "MCP server for Hyperliquid perps: free real liquidation data (walls, cascades, pre-trade c",
+   "cur": "MCP server for Hyperliquid perps: live market data, free real liquidation data (walls, cas"
   },
   {
-   "server": "io.github.CloudCorpRecords/frontdesklab",
-   "pkg": "@reneturcios/frontdesklab",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "A forwarding client for the LobbyVoices receptionist toolkit \u2014 phone scripts, IVR menus, v"
+   "server": "com.screenshotscout/mcp",
+   "pkg": "@screenshotscout/mcp",
+   "prev": "Capture webpages as images or PDFs, or get them as Markdown, with Screenshot Scout through",
+   "cur": "Capture webpages or HTML as images or PDFs, or get webpages as Markdown, with Screenshot S"
   },
   {
-   "server": "co.indexmachine/mcp",
-   "pkg": "indexmachine-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Check your own sites' pages on Google and request indexing, plus IndexNow, from your AI as"
+   "server": "io.github.BitePro/chrome-debugger-mcp",
+   "pkg": "chrome-debugger-mcp",
+   "prev": "MCP server for Chrome breakpoint debugging \u2013 set breakpoints, inspect scope variables, ste",
+   "cur": "Chrome breakpoint debugging MCP server for inspecting runtime values and stepping through "
   },
   {
-   "server": "io.github.CloudCorpRecords/agentsfile",
-   "pkg": "@reneturcios/agentsfile",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Validate AGENTS.md and CLAUDE.md against repo reality: referenced paths, package.json scri"
+   "server": "com.mailbuttons/mcp-server",
+   "pkg": "@mailbuttons/mcp-server",
+   "prev": "Mailbuttons MCP stdio server + Claude Code skill for the governed Agent Mail API (sandbox-",
+   "cur": "Mailbuttons MCP server for AI agents: a governed email inbox your agent can read and send "
   },
   {
-   "server": "io.github.CharlieJamesGwapo/ph-data-mcp-server",
-   "pkg": "ph-data-mcp-server",
+   "server": "com.evascrape/evascrape",
+   "pkg": "@evascrape/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Philippine scholarships, holidays, regions, schools, peso rates and weather"
+   "cur": "MCP server for Evascrape: find business leads with email addresses from Google Maps, Apoll"
   },
   {
-   "server": "dev.hearthbyte/ensemble",
-   "pkg": "@hearthbyte/ensemble-mcp",
+   "server": "com.babylonjs/gui",
+   "pkg": "@babylonjs/gui-mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Ensemble - AI-ready design toolkit. Generate color palettes, typography, sp"
+   "cur": "MCP server for AI-driven Babylon.js GUI layout and design"
   },
   {
-   "server": "io.github.CloudCorpRecords/gemcalc",
-   "pkg": "@reneturcios/gemcalc",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Jewellery calculators: carat and mm, GIA scales, ISO ring sizes, necklace lengths. Forward"
+   "server": "app.datatoll/ats-job-boards",
+   "pkg": "ats-job-boards-mcp",
+   "prev": "Zero-key MCP server for live ATS job postings, salary ranges, locations, and direct apply ",
+   "cur": "Zero-key MCP server for live ATS job postings, salary ranges, locations, and direct apply "
   },
   {
-   "server": "io.github.CloudCorpRecords/fmledger",
-   "pkg": "@reneturcios/fmledger",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "HardFM dataset: search, compare, statistics and provenance. Forwarded from the hosted upst"
+   "server": "com.crustapi/search",
+   "pkg": "crustapi-mcp",
+   "prev": "MCP server for CrustAPI. Lets AI agents pull live Google data (Search, Maps, News, Shoppin",
+   "cur": "Google Maps and public LinkedIn data for AI agents. Pay only for results."
   },
   {
-   "server": "io.github.CloudCorpRecords/freelookup",
-   "pkg": "@reneturcios/freelookup",
+   "server": "io.github.A-BenLi06/visual-studio-2015-mcp",
+   "pkg": "@benli06/visual-studio-2015-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Free lookups: password breach check, domain RDAP, DNS, Wayback, VIN decode and ECB FX rate"
+   "cur": "MCP server for Visual Studio 2015, MSBuild 14, UWP, and Windows Phone emulator automation."
   },
   {
-   "server": "io.github.CloudCorpRecords/domainguide",
-   "pkg": "@reneturcios/domainguide",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Domain price/availability checks, AI name suggestions, and restricted-TLD eligibility requ"
+   "server": "dev.brandpilot/brandpilot-mcp",
+   "pkg": "brandpilot-mcp",
+   "prev": "MCP server for BrandPilot: with a workspace API key it proxies the hosted BrandPilot MCP (",
+   "cur": "MCP server for BrandPilot: with a workspace API key it proxies the hosted BrandPilot MCP ("
   }
  ]
 }

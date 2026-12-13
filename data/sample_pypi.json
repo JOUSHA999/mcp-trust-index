@@ -1,83 +1,83 @@
 {
- "generated_at": "2026-12-12T18:35:19Z",
- "universe_declared_pypi": 1225,
+ "generated_at": "2026-12-13T18:08:31Z",
+ "universe_declared_pypi": 1024,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 84,
-  "desync_pct": 16.8,
+  "version_desync": 102,
+  "desync_pct": 20.4,
   "ci95": [
-   13.8,
-   20.3
+   17.1,
+   24.2
   ],
   "extrapolated_desync": [
-   169,
-   249
+   175,
+   248
   ],
-  "description_drift": 31,
-  "drift_pct": 6.2
+  "description_drift": 36,
+  "drift_pct": 7.2
  },
  "examples_drift": [
   {
-   "server": "com.docfig/docfig",
-   "pkg": "docfig",
-   "prev": "Free offline bank statement reconciliation check (CSV/Excel), plus the DocFig API client: ",
-   "cur": "Free offline bank statement reconciliation check (CSV/Excel), the DocFig API client (state"
+   "server": "ai.nexustoken/nexustoken-sdk",
+   "pkg": "nexustoken-sdk",
+   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
+   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
   },
   {
-   "server": "io.github.CSOAI-ORG/self-healing-infrastructure-mcp",
-   "pkg": "self-healing-infrastructure-mcp",
-   "prev": "AI-powered self healing infrastructure MCP server for agents. Supports node health check, ",
-   "cur": "The only self-healing infrastructure MCP with cryptographic governance. Ed25519 sigil, BFT"
+   "server": "ai.sugra/api-mcp",
+   "pkg": "sugra-api-mcp",
+   "prev": "Connect AI agents to primary sources - markets, macro, entities, news, network, earth and ",
+   "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
   },
   {
-   "server": "io.github.CSOAI-ORG/c2pa-watermark-mcp",
-   "pkg": "c2pa-watermark-mcp",
-   "prev": "C2PA Content Credentials MCP server for EU AI Act Article 50 compliance.",
-   "cur": "C2PA Watermark & Provenance MCP server. Built with c2pa-python."
+   "server": "io.github.92kareeem/sentinel-proof",
+   "pkg": "sentinel-proof-mcp",
+   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
+   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
   },
   {
-   "server": "io.github.ArkNill/feedkit",
-   "pkg": "feedkit",
-   "prev": "RSS/Atom feed collection with 449 curated feeds. Python MCP server included.",
-   "cur": "RSS/Atom feed collection with 444 curated feeds. Python MCP server included."
+   "server": "com.macaroonnetwork/mcp-server",
+   "pkg": "macaroonnetwork-mcp",
+   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
+   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
   },
   {
-   "server": "com.scento/perfume-api",
-   "pkg": "scento-perfume-api",
-   "prev": "Scento Perfume API: a free perfume and fragrance API and MCP server over Scento's verified",
-   "cur": "Free perfume API and perfume MCP server: 1,500+ perfumes, 160+ houses, 400+ raw materials "
+   "server": "io.github.Benjamin-V-Chan/onet-match",
+   "pkg": "onet-match",
+   "prev": "Map free text (job titles, resume lines, projects, interests, skills) to O*NET occupations",
+   "cur": "Occupation classifier: free text to ranked O*NET-SOC codes with tasks, skills and RIASEC. "
   },
   {
-   "server": "io.github.CSOAI-ORG/pdf-document-mcp",
-   "pkg": "pdf-document-mcp",
-   "prev": "AI-powered pdf document MCP server for agents. Supports extract text from pdf, convert pdf",
-   "cur": "Pdf Document Mcp: extract text from pdf (Extract text content from a PDF file. Optionally "
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
   },
   {
-   "server": "com.engineeringcorpus/engineering-corpus",
-   "pkg": "engineering-corpus",
-   "prev": "Placeholder for engineering-corpus; version 0.1 is not out yet.",
-   "cur": "Research agents that study how open-source projects solved your problem and cite every sou"
+   "server": "io.github.AddyCuber/ybe-check",
+   "pkg": "ybe-check",
+   "prev": "Production-readiness gatekeeper for vibe-coded apps. Scans repos for secrets, prompt injec",
+   "cur": "Production-readiness security gatekeeper for vibe-coded apps \u2014 16 scan modules, AI remedia"
   },
   {
-   "server": "com.recursive-settlement/arc-values",
-   "pkg": "arc-integrations",
-   "prev": "ARC inside the frameworks agents are built with: Failure Hook adapters and take_value tool",
-   "cur": "ARC inside the frameworks agents are built with: Failure Hook adapters and take_value tool"
+   "server": "io.github.AnnasMazhar/pyspark-mcp",
+   "pkg": "pyspark-tools",
+   "prev": "MCP server for SQL migration, AWS Glue job generation, and PySpark optimization",
+   "cur": "Not the live-Spark pyspark-mcp package \u2014 this is SQL\u2192PySpark/Glue codegen. MCP server for "
   },
   {
-   "server": "com.hasdata/facebook",
-   "pkg": "hasdata-facebook-mcp",
-   "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
-   "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
+   "server": "io.github.CSOAI-ORG/dora-compliance-mcp",
+   "pkg": "dora-compliance-mcp",
+   "prev": "DORA (EU Digital Operational Resilience Act) compliance for AI agents. 5-pillar audit, inc",
+   "cur": "DORA measurement for AI agents. 5-pillar audit, incident classification, Article 28 Regist"
   },
   {
-   "server": "io.github.Arun-kc/schemabrain",
-   "pkg": "schemabrain",
-   "prev": "The SQL firewall between AI agents and your production database.",
-   "cur": "The trust and intelligence layer between AI agents and your database."
+   "server": "io.github.Buggy1111/wrapper-mcp",
+   "pkg": "wrapper-mcp",
+   "prev": "MCP server wrapping LINDAT NLP tools \u2014 production-grade anonymization, multilingual NER (3",
+   "cur": "DEPRECATED \u2014 renamed to anonymize-mcp. Run: pip install anonymize-mcp"
   }
  ]
 }

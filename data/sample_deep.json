@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-13T18:08:21Z",
- "universe_declared_github_repos": 12181,
- "universe_declared_npm_packages": 3173,
+ "generated_at": "2026-12-14T19:44:00Z",
+ "universe_declared_github_repos": 11886,
+ "universe_declared_npm_packages": 3160,
  "github_sample": {
   "n": 1200,
-  "dead": 183,
-  "dead_pct": 15.2,
+  "dead": 190,
+  "dead_pct": 15.8,
   "ci95": [
-   13.3,
-   17.4
+   13.9,
+   18.0
   ],
-  "archived": 10,
-  "no_license": 135,
-  "stale_365d": 11,
+  "archived": 7,
+  "no_license": 126,
+  "stale_365d": 3,
   "extrapolated_dead": [
-   1620,
-   2119
+   1652,
+   2139
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 187,
-  "desync_pct": 23.4,
+  "version_desync": 164,
+  "desync_pct": 20.5,
   "ci95": [
-   20.6,
-   26.4
+   17.8,
+   23.4
   ],
-  "description_drift": 146,
-  "drift_pct": 18.2,
-  "desc_mismatch_vs_registry": 742,
-  "mismatch_pct": 92.8,
+  "description_drift": 157,
+  "drift_pct": 19.6,
+  "desc_mismatch_vs_registry": 739,
+  "mismatch_pct": 92.4,
   "extrapolated_desync": [
-   654,
-   838
+   562,
+   739
   ]
  },
  "examples_dead_repo": [
-  "danielarnaizcuesta/proceres",
-  "Ansvar-Systems/Saudi-law-mcp",
-  "Nudgen-Marketing/mermail",
-  "AndreaBarghigiani/career-crafting",
-  "proxyllm-ai/proxyllm-mcp",
-  "jimbursch/memotrader-mcp",
-  "marcy326/tabibuddy",
-  "frani/turnosx",
+  "xekor/made-mcp",
+  "bildow/kodiak",
+  "Surveygent/surveygent-core",
+  "CNR-Consulting/local-cut-guide",
+  "naso/ui.fabio.cv",
+  "RethinkLedgers/rcs-templates",
   "ee324/a2awire",
+  "alexandreCyber/bofip",
+  "support502/unstuckapi",
   "ee324/a2awire",
-  "people-analyst/engineerpro-site",
-  "govbase-inc/govbase",
-  "ee324/a2awire",
-  "cetinkol/whichli",
-  "somoscooper/cooper-webapp"
+  "toddwilkens/postassembly-app",
+  "trendsmcp-ai/Trends-MCP",
+  "oneandroid-max/contextguard-mcp",
+  "muammar-yacoob/ViralCat",
+  "schreyerpeter/crucible"
  ],
  "examples_drift": [
   {
-   "server": "ai.foura/mcp",
-   "pkg": "@fouradata/mcp",
-   "prev": "Web access for AI agents - smart HTTP, rotating proxy, and full-browser tools plus six rea",
-   "cur": "Live web data for AI agents: read any public page through smart HTTP, rotating proxies or "
-  },
-  {
-   "server": "com.allratestoday/central-bank-mcp",
-   "pkg": "@allratestoday/central-bank-mcp",
-   "prev": "MCP server for official central-bank and tax-authority exchange rates \u2014 let AI tools (Clau",
-   "cur": "MCP server for official central-bank and tax-authority exchange rates \u2014 let AI tools (Clau"
-  },
-  {
-   "server": "com.simvito/esim",
-   "pkg": "simvito-mcp",
+   "server": "com.leaperdata/mcp-server",
+   "pkg": "@leaperdata/mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Simvito eSIM MCP server: compare travel eSIM data plans and local 4G/5G networks, check ph"
+   "cur": "Leaper MCP server. Inspect Shopify CSV headers offline, or connect a staff token to run im"
   },
   {
-   "server": "com.hasdata/skyscanner",
-   "pkg": "@hasdata/skyscanner-mcp",
+   "server": "com.screenshotor/screenshot",
+   "pkg": "screenshotor-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Skyscanner through HasData's hosted API: search flights and hotels, open th"
+   "cur": "MCP server for Screenshotor: let Claude, Cursor and other AI agents take website screensho"
   },
   {
-   "server": "eu.redactic/mcp",
-   "pkg": "@redactic/mcp",
+   "server": "br.com.divz/mcp",
+   "pkg": "@divz/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Redactic (redactic.eu): mask, restore and black out personal data in text a"
+   "cur": "MCP server for DIVZ, the managed serverless PostgreSQL from Brazil: create databases, run "
   },
   {
-   "server": "io.github.Agent360dk/browser-mcp",
-   "pkg": "@agent360/browser-mcp",
-   "prev": "Browser MCP - the browser tool that can stop and ask you. A 2FA code, a CAPTCHA, a choice ",
-   "cur": "Browser MCP - the browser tool that can stop and ask you. A 2FA code, a CAPTCHA, a choice "
+   "server": "io.github.Banjo-Ventures/lodestar-stamp",
+   "pkg": "lodestar-stamp-mcp",
+   "prev": "Dated, source-linked receipts before an agent recommends or books. Lodestar does not appro",
+   "cur": "Lodestar issues signed, dated business records. Reads are free."
   },
   {
-   "server": "io.github.AIModelFold/modelfold-mcp",
-   "pkg": "modelfold-mcp",
+   "server": "io.github.Ajinkya710/markproof",
+   "pkg": "markproof-mcp",
+   "prev": "MCP server for Markproof \u2014 lets AI agents watermark and C2PA-sign the images and audio the",
+   "cur": "MCP server for Markproof \u2014 lets AI agents watermark and C2PA-sign the images and audio the"
+  },
+  {
+   "server": "com.homecoverhq/rates-index",
+   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
+   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
+   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
+  },
+  {
+   "server": "dev.partspec/partspec",
+   "pkg": "partspec-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "ModelFold MCP server for model discovery, chat, image generation and account balances"
+   "cur": "Stdio MCP proxy for PartSpec \u2014 free CAD STEP models, semantic part.json datums, and parame"
   },
   {
-   "server": "io.github.BetaNYC/nyc-budget-mcp",
-   "pkg": "@betanyc/nyc-budget-mcp",
-   "prev": "MCP server for BetaNYC's New York City Budget data, built only from structured sources: th",
-   "cur": "MCP server for BetaNYC's New York City Budget data: the NYC Council's expense funding disc"
-  },
-  {
-   "server": "com.pantherahive/pantherahive-business-profile-mcp",
-   "pkg": "pantherahive-business-profile-mcp",
+   "server": "io.github.AliReza99/pressit",
+   "pkg": "pressit-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP connector for PantheraHive Business Profile measurement"
+   "cur": "MCP server that compresses, resizes and converts images (JPG, PNG, WebP, GIF) on your comp"
   },
   {
-   "server": "com.imbawallet/agent-docs",
-   "pkg": "@imba_wallet/agent-mcp-docs",
-   "prev": "Read-only MCP for IMBA prepaid Agent API docs and policy. No deposit, buy, or withdraw. Co",
-   "cur": "Read-only MCP for IMBA prepaid Agent API: Visa prepaid, eSIM, gift-card, and KYT playbooks"
+   "server": "app.3dstreet/3dstreet",
+   "pkg": "3dstreet-mcp",
+   "prev": "Model Context Protocol server for 3DStreet \u2014 drive an open 3DStreet tab from Claude Deskto",
+   "cur": "Fallback MCP relay for 3DStreet: drive an open 3DStreet tab from clients without WebMCP (C"
+  },
+  {
+   "server": "io.github.3121n/kartverket-mcp",
+   "pkg": "@nor-data/kartverket-mcp",
+   "prev": "MCP server for Norwegian map and cadastre data from Kartverket (Geonorge): address search/",
+   "cur": "MCP server for Norwegian map and cadastre data from Kartverket (Geonorge): address search/"
   }
  ]
 }

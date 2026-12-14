@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-13T18:08:31Z",
- "universe_declared_pypi": 1024,
+ "generated_at": "2026-12-14T19:44:07Z",
+ "universe_declared_pypi": 823,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 102,
-  "desync_pct": 20.4,
+  "version_desync": 111,
+  "desync_pct": 22.2,
   "ci95": [
-   17.1,
-   24.2
+   18.8,
+   26.0
   ],
   "extrapolated_desync": [
-   175,
-   248
+   155,
+   214
   ],
-  "description_drift": 36,
-  "drift_pct": 7.2
+  "description_drift": 35,
+  "drift_pct": 7.0
  },
  "examples_drift": [
   {
@@ -32,52 +32,52 @@
    "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
   },
   {
-   "server": "io.github.92kareeem/sentinel-proof",
-   "pkg": "sentinel-proof-mcp",
-   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
-   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
+   "server": "com.feedmcp/mcp",
+   "pkg": "feedmcp-mcp",
+   "prev": "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf, and u",
+   "cur": "FeedMCP 4-tool OAuth 2.1 & stdio MCP bridge for Claude, Cursor, Windsurf, Cline, Cherry St"
   },
   {
-   "server": "com.macaroonnetwork/mcp-server",
-   "pkg": "macaroonnetwork-mcp",
-   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
-   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
+   "server": "io.github.Applied-Artificial-Intelligence-Eurecat/epanet-mcp-server",
+   "pkg": "epanet-mcp-server",
+   "prev": "MCP server for EPANET water distribution network simulation via ePyT",
+   "cur": "MCP server for EPANET water distribution network simulation via ePyT. Developed and mainta"
   },
   {
-   "server": "io.github.Benjamin-V-Chan/onet-match",
-   "pkg": "onet-match",
-   "prev": "Map free text (job titles, resume lines, projects, interests, skills) to O*NET occupations",
-   "cur": "Occupation classifier: free text to ranked O*NET-SOC codes with tasks, skills and RIASEC. "
+   "server": "dev.ithz/ithz-mcp",
+   "pkg": "ithz-mcp",
+   "prev": "Local-first deterministic project memory for AI coding agents and MCP workflows.",
+   "cur": "Local project memory for MCP clients with versioned receipts, evidence retrieval and revie"
   },
   {
-   "server": "com.undercurrentholdings/aegis",
-   "pkg": "aegis-governance",
-   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
-   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+   "server": "com.coinrailz/mcp",
+   "pkg": "coinrailz-mcp",
+   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
+   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
   },
   {
-   "server": "io.github.AddyCuber/ybe-check",
-   "pkg": "ybe-check",
-   "prev": "Production-readiness gatekeeper for vibe-coded apps. Scans repos for secrets, prompt injec",
-   "cur": "Production-readiness security gatekeeper for vibe-coded apps \u2014 16 scan modules, AI remedia"
+   "server": "com.facts402/facts402-mcp",
+   "pkg": "facts402-mcp",
+   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
+   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
   },
   {
-   "server": "io.github.AnnasMazhar/pyspark-mcp",
-   "pkg": "pyspark-tools",
-   "prev": "MCP server for SQL migration, AWS Glue job generation, and PySpark optimization",
-   "cur": "Not the live-Spark pyspark-mcp package \u2014 this is SQL\u2192PySpark/Glue codegen. MCP server for "
+   "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
+   "pkg": "crypto-swap-no-kyc-mcp",
+   "prev": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std",
+   "cur": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std"
   },
   {
-   "server": "io.github.CSOAI-ORG/dora-compliance-mcp",
-   "pkg": "dora-compliance-mcp",
-   "prev": "DORA (EU Digital Operational Resilience Act) compliance for AI agents. 5-pillar audit, inc",
-   "cur": "DORA measurement for AI agents. 5-pillar audit, incident classification, Article 28 Regist"
+   "server": "io.github.BigJai/tokennuke",
+   "pkg": "tokennuke",
+   "prev": "Nuke your token usage. Intelligent code indexer with O(1) symbol retrieval, hybrid search,",
+   "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
   },
   {
-   "server": "io.github.Buggy1111/wrapper-mcp",
-   "pkg": "wrapper-mcp",
-   "prev": "MCP server wrapping LINDAT NLP tools \u2014 production-grade anonymization, multilingual NER (3",
-   "cur": "DEPRECATED \u2014 renamed to anonymize-mcp. Run: pip install anonymize-mcp"
+   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
+   "pkg": "veles-finance-mcp",
+   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
+   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
   }
  ]
 }

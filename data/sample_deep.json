@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-14T19:44:00Z",
- "universe_declared_github_repos": 11886,
- "universe_declared_npm_packages": 3160,
+ "generated_at": "2026-12-15T23:28:00Z",
+ "universe_declared_github_repos": 12109,
+ "universe_declared_npm_packages": 3029,
  "github_sample": {
   "n": 1200,
-  "dead": 190,
-  "dead_pct": 15.8,
+  "dead": 198,
+  "dead_pct": 16.5,
   "ci95": [
-   13.9,
-   18.0
+   14.5,
+   18.7
   ],
-  "archived": 7,
-  "no_license": 126,
-  "stale_365d": 3,
+  "archived": 6,
+  "no_license": 134,
+  "stale_365d": 8,
   "extrapolated_dead": [
-   1652,
-   2139
+   1756,
+   2264
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 164,
-  "desync_pct": 20.5,
+  "version_desync": 167,
+  "desync_pct": 20.9,
   "ci95": [
-   17.8,
-   23.4
+   18.2,
+   23.8
   ],
-  "description_drift": 157,
-  "drift_pct": 19.6,
-  "desc_mismatch_vs_registry": 739,
-  "mismatch_pct": 92.4,
+  "description_drift": 149,
+  "drift_pct": 18.6,
+  "desc_mismatch_vs_registry": 724,
+  "mismatch_pct": 90.5,
   "extrapolated_desync": [
-   562,
-   739
+   551,
+   721
   ]
  },
  "examples_dead_repo": [
-  "xekor/made-mcp",
-  "bildow/kodiak",
-  "Surveygent/surveygent-core",
-  "CNR-Consulting/local-cut-guide",
-  "naso/ui.fabio.cv",
-  "RethinkLedgers/rcs-templates",
+  "dotlink-ops/nexus-core",
   "ee324/a2awire",
-  "alexandreCyber/bofip",
-  "support502/unstuckapi",
+  "bwalvoord/gumball",
+  "junter1989k-ai/zambia-payments-mcp",
+  "Youismw/quickcoderhub-web",
+  "mrrobey/sit-atlas",
+  "AIAll-TARS/nAIm",
+  "bap-microsoft/MCP-Platform",
+  "trendsapi-ai/steam-trends-api",
+  "AIBOLLINGMO/eustore",
+  "dhawalc/squawkflow",
+  "eventhorizonfuture/soberwestvirginia",
+  "trendsapi-ai/trends-mcp",
   "ee324/a2awire",
-  "toddwilkens/postassembly-app",
-  "trendsmcp-ai/Trends-MCP",
-  "oneandroid-max/contextguard-mcp",
-  "muammar-yacoob/ViralCat",
-  "schreyerpeter/crucible"
+  "6mickswagger9/x402-code-mcp"
  ],
  "examples_drift": [
   {
-   "server": "com.leaperdata/mcp-server",
-   "pkg": "@leaperdata/mcp-server",
+   "server": "com.balmasai/balmas-mcp",
+   "pkg": "balmas-mcp",
+   "prev": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your",
+   "cur": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your"
+  },
+  {
+   "server": "com.scadaminer/nem-explorer",
+   "pkg": "nem-explorer-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Leaper MCP server. Inspect Shopify CSV headers offline, or connect a staff token to run im"
+   "cur": "AEMO MCP server for Australia's National Electricity Market (NEM): prices, generation, FCA"
   },
   {
-   "server": "com.screenshotor/screenshot",
-   "pkg": "screenshotor-mcp",
+   "server": "io.github.AlexZai007/safari-background-mcp",
+   "pkg": "safari-background-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Screenshotor: let Claude, Cursor and other AI agents take website screensho"
+   "cur": "MCP server that drives your real Safari (with your logins) entirely in the background: nev"
   },
   {
-   "server": "br.com.divz/mcp",
-   "pkg": "@divz/mcp",
+   "server": "io.github.6mickswagger9/x402-image-mcp",
+   "pkg": "x402-image-mcp",
+   "prev": "MCP server for x402 image processing API: resize, format convert, compress, crop, and wate",
+   "cur": "Image processing MCP. Activate: npx x402-image-mcp --x402 https://remarkable-light-product"
+  },
+  {
+   "server": "app.snipping/snipping",
+   "pkg": "snipping-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for DIVZ, the managed serverless PostgreSQL from Brazil: create databases, run "
+   "cur": "MCP server for programmatic screenshots and video tutorials with auto blur, auto callouts "
   },
   {
-   "server": "io.github.Banjo-Ventures/lodestar-stamp",
-   "pkg": "lodestar-stamp-mcp",
-   "prev": "Dated, source-linked receipts before an agent recommends or books. Lodestar does not appro",
-   "cur": "Lodestar issues signed, dated business records. Reads are free."
-  },
-  {
-   "server": "io.github.Ajinkya710/markproof",
-   "pkg": "markproof-mcp",
-   "prev": "MCP server for Markproof \u2014 lets AI agents watermark and C2PA-sign the images and audio the",
-   "cur": "MCP server for Markproof \u2014 lets AI agents watermark and C2PA-sign the images and audio the"
-  },
-  {
-   "server": "com.homecoverhq/rates-index",
-   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
-   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
-   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
-  },
-  {
-   "server": "dev.partspec/partspec",
-   "pkg": "partspec-mcp",
+   "server": "com.newsmesis/news",
+   "pkg": "newsmesis-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Stdio MCP proxy for PartSpec \u2014 free CAD STEP models, semantic part.json datums, and parame"
+   "cur": "Local stdio MCP server for Newsmesis: search, list and read verified Silicon Valley tech n"
   },
   {
-   "server": "io.github.AliReza99/pressit",
-   "pkg": "pressit-mcp",
+   "server": "com.getrecited/read-api",
+   "pkg": "getrecited-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server that compresses, resizes and converts images (JPG, PNG, WebP, GIF) on your comp"
+   "cur": "GetRecited MCP server for stdio clients: AI visibility of your brands, scans, cited source"
   },
   {
-   "server": "app.3dstreet/3dstreet",
-   "pkg": "3dstreet-mcp",
-   "prev": "Model Context Protocol server for 3DStreet \u2014 drive an open 3DStreet tab from Claude Deskto",
-   "cur": "Fallback MCP relay for 3DStreet: drive an open 3DStreet tab from clients without WebMCP (C"
+   "server": "com.kotecharts/charts",
+   "pkg": "kotecharts-mcp",
+   "prev": "Bitcoin on-chain analytics MCP server (stdio) \u2014 MVRV, NUPL, SOPR, exchange flows, whales",
+   "cur": "Bitcoin on-chain analytics MCP server (stdio), new data every block \u2014 MVRV, SOPR, exchange"
   },
   {
-   "server": "io.github.3121n/kartverket-mcp",
-   "pkg": "@nor-data/kartverket-mcp",
-   "prev": "MCP server for Norwegian map and cadastre data from Kartverket (Geonorge): address search/",
-   "cur": "MCP server for Norwegian map and cadastre data from Kartverket (Geonorge): address search/"
+   "server": "fun.bootr/mcp",
+   "pkg": "@bootrfun/mcp",
+   "prev": "MCP server for Bootr: read coins and agents, prepare launches and fee claims as unsigned t",
+   "cur": "MCP server for Bootr: read coins and agents, prepare launches, fee claims and trades as un"
+  },
+  {
+   "server": "dev.mako-code.somnus/ui",
+   "pkg": "@mako-code/somnus-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "SomnusUI component source, typed APIs, design tokens and Tauri starter projects for MCP cl"
   }
  ]
 }

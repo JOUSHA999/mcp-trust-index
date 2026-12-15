@@ -1,30 +1,24 @@
 {
- "generated_at": "2026-12-14T19:44:07Z",
- "universe_declared_pypi": 823,
+ "generated_at": "2026-12-15T23:28:06Z",
+ "universe_declared_pypi": 758,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 111,
-  "desync_pct": 22.2,
+  "version_desync": 114,
+  "desync_pct": 22.8,
   "ci95": [
-   18.8,
-   26.0
+   19.3,
+   26.7
   ],
   "extrapolated_desync": [
-   155,
-   214
+   146,
+   202
   ],
-  "description_drift": 35,
-  "drift_pct": 7.0
+  "description_drift": 39,
+  "drift_pct": 7.8
  },
  "examples_drift": [
-  {
-   "server": "ai.nexustoken/nexustoken-sdk",
-   "pkg": "nexustoken-sdk",
-   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
-   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
-  },
   {
    "server": "ai.sugra/api-mcp",
    "pkg": "sugra-api-mcp",
@@ -32,52 +26,58 @@
    "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
   },
   {
-   "server": "com.feedmcp/mcp",
-   "pkg": "feedmcp-mcp",
-   "prev": "FeedMCP stdio MCP bridge for Claude Desktop, Cursor, Cherry Studio, Cline, Windsurf, and u",
-   "cur": "FeedMCP 4-tool OAuth 2.1 & stdio MCP bridge for Claude, Cursor, Windsurf, Cline, Cherry St"
+   "server": "com.hasdata/facebook",
+   "pkg": "hasdata-facebook-mcp",
+   "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
+   "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
   },
   {
-   "server": "io.github.Applied-Artificial-Intelligence-Eurecat/epanet-mcp-server",
-   "pkg": "epanet-mcp-server",
-   "prev": "MCP server for EPANET water distribution network simulation via ePyT",
-   "cur": "MCP server for EPANET water distribution network simulation via ePyT. Developed and mainta"
+   "server": "ai.nexustoken/nexustoken-sdk",
+   "pkg": "nexustoken-sdk",
+   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
+   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
   },
   {
-   "server": "dev.ithz/ithz-mcp",
-   "pkg": "ithz-mcp",
-   "prev": "Local-first deterministic project memory for AI coding agents and MCP workflows.",
-   "cur": "Local project memory for MCP clients with versioned receipts, evidence retrieval and revie"
+   "server": "io.github.92kareeem/sentinel-proof",
+   "pkg": "sentinel-proof-mcp",
+   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
+   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
   },
   {
-   "server": "com.coinrailz/mcp",
-   "pkg": "coinrailz-mcp",
-   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
-   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
   },
   {
-   "server": "com.facts402/facts402-mcp",
-   "pkg": "facts402-mcp",
-   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
-   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
-   "pkg": "crypto-swap-no-kyc-mcp",
-   "prev": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std",
-   "cur": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std"
+   "server": "io.github.0xzr/freellmpool",
+   "pkg": "freellmpool",
+   "prev": "Free LLM gateway: 22 LLM providers, 178 enabled chat routes, 431 cataloged chat models; ke",
+   "cur": "Free LLM gateway: 23 LLM providers, 115 enabled chat routes, 463 cataloged chat models; ke"
   },
   {
-   "server": "io.github.BigJai/tokennuke",
-   "pkg": "tokennuke",
-   "prev": "Nuke your token usage. Intelligent code indexer with O(1) symbol retrieval, hybrid search,",
-   "cur": "Intelligent code indexing MCP server. Tree-sitter AST extraction, hybrid search (FTS5 + ve"
+   "server": "io.github.Alchemical-3D/apprentice",
+   "pkg": "apprentice-mcp",
+   "prev": "0-GPU CPU sieve & <1 ms disk-grounded local GPU MCP sidecar for cloud AI harnesses",
+   "cur": "Stretch Your Cloud AI Quota \u2014 Local File Filtering, Verified Code Reviews & Boilerplate Dr"
   },
   {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+  },
+  {
+   "server": "ai.memegician/memegician",
+   "pkg": "memegician-mcp",
+   "prev": "Memegician MCP server for Claude, ChatGPT, Cursor and any MCP client: search 400+ meme tem",
+   "cur": "Memegician MCP server for Claude, ChatGPT, Cursor and any MCP client: search 400+ meme tem"
   }
  ]
 }

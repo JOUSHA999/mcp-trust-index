@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-15T23:28:00Z",
- "universe_declared_github_repos": 12109,
- "universe_declared_npm_packages": 3029,
+ "generated_at": "2026-12-16T14:42:11Z",
+ "universe_declared_github_repos": 12053,
+ "universe_declared_npm_packages": 3007,
  "github_sample": {
   "n": 1200,
-  "dead": 198,
-  "dead_pct": 16.5,
+  "dead": 190,
+  "dead_pct": 15.8,
   "ci95": [
-   14.5,
-   18.7
+   13.9,
+   18.0
   ],
-  "archived": 6,
-  "no_license": 134,
+  "archived": 4,
+  "no_license": 131,
   "stale_365d": 8,
   "extrapolated_dead": [
-   1756,
-   2264
+   1675,
+   2170
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 167,
-  "desync_pct": 20.9,
+  "version_desync": 178,
+  "desync_pct": 22.2,
   "ci95": [
-   18.2,
-   23.8
+   19.5,
+   25.3
   ],
-  "description_drift": 149,
-  "drift_pct": 18.6,
-  "desc_mismatch_vs_registry": 724,
-  "mismatch_pct": 90.5,
+  "description_drift": 145,
+  "drift_pct": 18.1,
+  "desc_mismatch_vs_registry": 737,
+  "mismatch_pct": 92.1,
   "extrapolated_desync": [
-   551,
-   721
+   586,
+   761
   ]
  },
  "examples_dead_repo": [
-  "dotlink-ops/nexus-core",
+  "HaayanchandravatSr/jeeva-jyotish",
+  "MichaelLJessop/SensorAnalytics",
+  "logn10/CurrencyCore",
   "ee324/a2awire",
-  "bwalvoord/gumball",
-  "junter1989k-ai/zambia-payments-mcp",
-  "Youismw/quickcoderhub-web",
-  "mrrobey/sit-atlas",
-  "AIAll-TARS/nAIm",
-  "bap-microsoft/MCP-Platform",
-  "trendsapi-ai/steam-trends-api",
-  "AIBOLLINGMO/eustore",
-  "dhawalc/squawkflow",
-  "eventhorizonfuture/soberwestvirginia",
-  "trendsapi-ai/trends-mcp",
-  "ee324/a2awire",
-  "6mickswagger9/x402-code-mcp"
+  "joeetdev/venture-estate",
+  "cderinbogaz/runnerhut",
+  "UnicornLabNailSupply/unicornlab-mcp",
+  "junter1989k-ai/uae-payments-mcp",
+  "All-The-New/trustadd",
+  "tonnooooo/kleo-mcp",
+  "johnaio281/farsi-tools",
+  "lockwood-launch/lockwood-protocol",
+  "trendsapi-ai/reddit-trends-api",
+  "SkinWinKing/agent-tollgate-engine",
+  "SchedNestCEO/agent-utility-network"
  ],
  "examples_drift": [
   {
-   "server": "com.balmasai/balmas-mcp",
-   "pkg": "balmas-mcp",
-   "prev": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your",
-   "cur": "BALMAS anonymization gateway for AI agents (MCP server): agents get cleaned copies of your"
+   "server": "com.hedwigai/hedwigai",
+   "pkg": "hedwigai",
+   "prev": "Serverless Data Stack for Frontend Developers",
+   "cur": "The hedwigai MCP server for clients that run servers as local commands: workbooks (spreads"
   },
   {
-   "server": "com.scadaminer/nem-explorer",
-   "pkg": "nem-explorer-mcp",
+   "server": "com.weeklymoat/weeklymoat",
+   "pkg": "weeklymoat-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "AEMO MCP server for Australia's National Electricity Market (NEM): prices, generation, FCA"
+   "cur": "MCP server for the WeeklyMoat API: weekly value-investing buy signals, watchlist and full "
   },
   {
-   "server": "io.github.AlexZai007/safari-background-mcp",
-   "pkg": "safari-background-mcp",
+   "server": "com.influensea/mcp",
+   "pkg": "@influensea/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server that drives your real Safari (with your logins) entirely in the background: nev"
+   "cur": "Influensea MCP server: let Claude, Cursor or any MCP client write in your voice, save draf"
   },
   {
-   "server": "io.github.6mickswagger9/x402-image-mcp",
-   "pkg": "x402-image-mcp",
-   "prev": "MCP server for x402 image processing API: resize, format convert, compress, crop, and wate",
-   "cur": "Image processing MCP. Activate: npx x402-image-mcp --x402 https://remarkable-light-product"
-  },
-  {
-   "server": "app.snipping/snipping",
-   "pkg": "snipping-mcp",
+   "server": "io.github.AlterAIDev/hubspot-mcp",
+   "pkg": "@alter-ai/hubspot-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for programmatic screenshots and video tutorials with auto blur, auto callouts "
+   "cur": "Multi-user HubSpot CRM MCP server where the server never holds a HubSpot token: search and"
   },
   {
-   "server": "com.newsmesis/news",
-   "pkg": "newsmesis-mcp",
+   "server": "io.github.Alessandro114/scala-ai-os",
+   "pkg": "scala-mcp-server",
+   "prev": "MCP server for S.C.A.L.A. AI OS \u2014 run your entire business from Claude. CRM, invoicing, bo",
+   "cur": "MCP server for S.C.A.L.A. AI OS \u2014 run your entire business from Claude. CRM, invoicing, bo"
+  },
+  {
+   "server": "com.growwer/growwer",
+   "pkg": "@growwer/mcp",
+   "prev": "Placeholder that created the package for trusted publishing. Install @growwer/mcp@latest.",
+   "cur": "Stdio bridge to the hosted Growwer MCP server for the sponsored article marketplace."
+  },
+  {
+   "server": "io.github.AIModelFold/modelfold-mcp",
+   "pkg": "modelfold-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Local stdio MCP server for Newsmesis: search, list and read verified Silicon Valley tech n"
+   "cur": "ModelFold MCP server for model discovery, chat, image generation and account balances"
   },
   {
-   "server": "com.getrecited/read-api",
-   "pkg": "getrecited-mcp",
+   "server": "app.smally/mcp",
+   "pkg": "@stianlarsen/smally-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "GetRecited MCP server for stdio clients: AI visibility of your brands, scans, cited source"
+   "cur": "MCP server for the Smally image API: compress, resize, crop, and convert images from ChatG"
   },
   {
-   "server": "com.kotecharts/charts",
-   "pkg": "kotecharts-mcp",
-   "prev": "Bitcoin on-chain analytics MCP server (stdio) \u2014 MVRV, NUPL, SOPR, exchange flows, whales",
-   "cur": "Bitcoin on-chain analytics MCP server (stdio), new data every block \u2014 MVRV, SOPR, exchange"
-  },
-  {
-   "server": "fun.bootr/mcp",
-   "pkg": "@bootrfun/mcp",
-   "prev": "MCP server for Bootr: read coins and agents, prepare launches and fee claims as unsigned t",
-   "cur": "MCP server for Bootr: read coins and agents, prepare launches, fee claims and trades as un"
-  },
-  {
-   "server": "dev.mako-code.somnus/ui",
-   "pkg": "@mako-code/somnus-mcp",
+   "server": "com.knovalabs/mapreceipt",
+   "pkg": "mapreceipt",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "SomnusUI component source, typed APIs, design tokens and Tauri starter projects for MCP cl"
+   "cur": "Agent-first advertised-price (MAP) evidence CLI for MAPReceipt"
+  },
+  {
+   "server": "au.com.byronwebstudio.hypelens/agent-rail",
+   "pkg": "@hypelens/hypelens-agent-rail",
+   "prev": "MCP server for Hyperliquid perps: free real liquidation data (walls, cascades, pre-trade c",
+   "cur": "MCP server for Hyperliquid perps: live market data, free real liquidation data (walls, cas"
   }
  ]
 }

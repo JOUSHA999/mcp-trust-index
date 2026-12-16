@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-15T23:28:06Z",
- "universe_declared_pypi": 758,
+ "generated_at": "2026-12-16T14:42:20Z",
+ "universe_declared_pypi": 731,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 114,
-  "desync_pct": 22.8,
+  "version_desync": 107,
+  "desync_pct": 21.4,
   "ci95": [
-   19.3,
-   26.7
+   18.0,
+   25.2
   ],
   "extrapolated_desync": [
-   146,
-   202
+   132,
+   184
   ],
-  "description_drift": 39,
-  "drift_pct": 7.8
+  "description_drift": 44,
+  "drift_pct": 8.8
  },
  "examples_drift": [
   {
@@ -32,22 +32,34 @@
    "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
   },
   {
+   "server": "io.github.Alchemical-3D/apprentice",
+   "pkg": "apprentice-mcp",
+   "prev": "0-GPU CPU sieve & <1 ms disk-grounded local GPU MCP sidecar for cloud AI harnesses",
+   "cur": "Stretch Your Cloud AI Quota \u2014 Local File Filtering, Verified Code Reviews & Boilerplate Dr"
+  },
+  {
    "server": "ai.nexustoken/nexustoken-sdk",
    "pkg": "nexustoken-sdk",
    "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
    "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
   },
   {
-   "server": "io.github.92kareeem/sentinel-proof",
-   "pkg": "sentinel-proof-mcp",
-   "prev": "MCP server that fact-checks an LLM answer against its source passages before the user sees",
-   "cur": "Renamed to citebound-mcp. This is the final sentinel-proof-mcp release: it installs citebo"
+   "server": "com.thetribunl/tribunl",
+   "pkg": "tribunl-mcp",
+   "prev": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-",
+   "cur": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-"
   },
   {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+   "server": "io.arcaeon/adapter",
+   "pkg": "arcaeon-adapter",
+   "prev": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta",
+   "cur": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta"
+  },
+  {
+   "server": "dev.cotlet/peopleperhour",
+   "pkg": "peopleperhour-api-mcp",
+   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
+   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
   },
   {
    "server": "com.aiinfradecoded/mcp-anvil",
@@ -56,28 +68,16 @@
    "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "io.github.0xzr/freellmpool",
-   "pkg": "freellmpool",
-   "prev": "Free LLM gateway: 22 LLM providers, 178 enabled chat routes, 431 cataloged chat models; ke",
-   "cur": "Free LLM gateway: 23 LLM providers, 115 enabled chat routes, 463 cataloged chat models; ke"
-  },
-  {
-   "server": "io.github.Alchemical-3D/apprentice",
-   "pkg": "apprentice-mcp",
-   "prev": "0-GPU CPU sieve & <1 ms disk-grounded local GPU MCP sidecar for cloud AI harnesses",
-   "cur": "Stretch Your Cloud AI Quota \u2014 Local File Filtering, Verified Code Reviews & Boilerplate Dr"
-  },
-  {
-   "server": "com.undercurrentholdings/aegis",
-   "pkg": "aegis-governance",
-   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
-   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
-  },
-  {
    "server": "ai.memegician/memegician",
    "pkg": "memegician-mcp",
    "prev": "Memegician MCP server for Claude, ChatGPT, Cursor and any MCP client: search 400+ meme tem",
    "cur": "Memegician MCP server for Claude, ChatGPT, Cursor and any MCP client: search 400+ meme tem"
+  },
+  {
+   "server": "com.memgraph/mcp-memgraph",
+   "pkg": "mcp-memgraph",
+   "prev": "MCP integration and utilities for Memgraph MCP server",
+   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
   }
  ]
 }

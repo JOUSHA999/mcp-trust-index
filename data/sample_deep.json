@@ -1,66 +1,60 @@
 {
- "generated_at": "2026-12-16T14:42:11Z",
- "universe_declared_github_repos": 12053,
- "universe_declared_npm_packages": 3007,
+ "generated_at": "2026-12-17T10:09:17Z",
+ "universe_declared_github_repos": 11994,
+ "universe_declared_npm_packages": 2914,
  "github_sample": {
   "n": 1200,
-  "dead": 190,
-  "dead_pct": 15.8,
+  "dead": 178,
+  "dead_pct": 14.8,
   "ci95": [
-   13.9,
-   18.0
+   12.9,
+   17.0
   ],
-  "archived": 4,
-  "no_license": 131,
-  "stale_365d": 8,
+  "archived": 7,
+  "no_license": 135,
+  "stale_365d": 7,
   "extrapolated_dead": [
-   1675,
-   2170
+   1547,
+   2039
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 178,
-  "desync_pct": 22.2,
+  "version_desync": 180,
+  "desync_pct": 22.5,
   "ci95": [
-   19.5,
-   25.3
+   19.7,
+   25.5
   ],
-  "description_drift": 145,
-  "drift_pct": 18.1,
+  "description_drift": 156,
+  "drift_pct": 19.5,
   "desc_mismatch_vs_registry": 737,
   "mismatch_pct": 92.1,
   "extrapolated_desync": [
-   586,
-   761
+   574,
+   743
   ]
  },
  "examples_dead_repo": [
-  "HaayanchandravatSr/jeeva-jyotish",
-  "MichaelLJessop/SensorAnalytics",
-  "logn10/CurrencyCore",
+  "david025445/ankusi-wheel-fitment-data",
   "ee324/a2awire",
-  "joeetdev/venture-estate",
-  "cderinbogaz/runnerhut",
-  "UnicornLabNailSupply/unicornlab-mcp",
-  "junter1989k-ai/uae-payments-mcp",
-  "All-The-New/trustadd",
-  "tonnooooo/kleo-mcp",
-  "johnaio281/farsi-tools",
-  "lockwood-launch/lockwood-protocol",
-  "trendsapi-ai/reddit-trends-api",
-  "SkinWinKing/agent-tollgate-engine",
-  "SchedNestCEO/agent-utility-network"
+  "raisonnai/raisonnai",
+  "junter1989k-ai/uk-payments-mcp",
+  "junter1989k-ai/japan-logistics-mcp",
+  "upwork-corp/upwork-mcp",
+  "shekhawat2407/Quant_Framework",
+  "belovdigital/listnsfwai-mcp",
+  "shipofficial/together-mcp",
+  "unreasonable/flow",
+  "trendsapi-ai/trends-mcp",
+  "espisangijo/omni",
+  "atest5050/regbot-landing-page",
+  "junter1989k-ai/egypt-payments-mcp",
+  "ee324/a2awire"
  ],
  "examples_drift": [
-  {
-   "server": "com.hedwigai/hedwigai",
-   "pkg": "hedwigai",
-   "prev": "Serverless Data Stack for Frontend Developers",
-   "cur": "The hedwigai MCP server for clients that run servers as local commands: workbooks (spreads"
-  },
   {
    "server": "com.weeklymoat/weeklymoat",
    "pkg": "weeklymoat-mcp",
@@ -68,52 +62,58 @@
    "cur": "MCP server for the WeeklyMoat API: weekly value-investing buy signals, watchlist and full "
   },
   {
-   "server": "com.influensea/mcp",
-   "pkg": "@influensea/mcp",
+   "server": "com.myrmigo/myrmigo",
+   "pkg": "myrmigo-mcp",
+   "prev": "Myrmigo: shared, verified guides that help AI agents do tasks people are allowed to do on ",
+   "cur": "Myrmigo over stdio for MCP hosts: a proxy to the hosted Myrmigo server (travel and rental "
+  },
+  {
+   "server": "com.getmcpads/meta-ads",
+   "pkg": "@getmcpads/meta-ads-mcp-server",
+   "prev": "Meta Ads MCP server: 42 read tools, 24 opt-in preview-first writes.",
+   "cur": "Meta Ads MCP server: 60 read tools, 56 opt-in preview-first writes."
+  },
+  {
+   "server": "com.renzojohnson/bigquery-mcp",
+   "pkg": "@renzo.johnson/bigquery-mcp",
+   "prev": "BigQuery MCP server for Claude Code, Cursor, Copilot and five more AI agents.",
+   "cur": "BigQuery MCP server for Claude Code, Cursor, Copilot and five more AI agents. mcprush.com-"
+  },
+  {
+   "server": "cn.mackorn/mackorn-cone-crusher",
+   "pkg": "mackorn-cone-crusher",
+   "prev": "MACKORN \u7f8e\u77ff\u6db2\u538b\u5706\u9525\u7834\uff08NH/NS\uff09\u4e0e\u7834\u788e\u7b5b\u5206\u751f\u4ea7\u7ebf\u9009\u578b\uff1a21 \u4e2a\u5de5\u5177\u8986\u76d6\u5ba2\u6237\u9700\u6c42\u8868\u5f55\u5165\u3001\u673a\u578b/\u8154\u578b/CSS \u9009\u578b\u3001\u6574\u7ebf\u914d\u7f6e\u3001\u7c92\u5ea6\u66f2\u7ebf\u4eff\u771f\uff08Whiten 1972\uff09\u3001\u5b9e\u6d4b\u6570",
+   "cur": "MACKORN \u7f8e\u77ff\u6db2\u538b\u5706\u9525\u7834\uff08NH/NS\uff09\u4e0e\u7834\u788e\u7b5b\u5206\u751f\u4ea7\u7ebf\u9009\u578b\uff1a22 \u4e2a\u5de5\u5177\u8986\u76d6\u5ba2\u6237\u9700\u6c42\u8868\u5f55\u5165\u3001\u673a\u578b/\u8154\u578b/CSS \u9009\u578b\u3001\u6574\u7ebf\u914d\u7f6e\u3001\u7c92\u5ea6\u66f2\u7ebf\u4eff\u771f\uff08Whiten 1972\uff09\u3001\u5b9e\u6d4b\u6570"
+  },
+  {
+   "server": "com.homecoverhq/rates-index",
+   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
+   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
+   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
+  },
+  {
+   "server": "ai.overwing/mcp",
+   "pkg": "overwing-mcp",
+   "prev": "Overwing MCP server: Radar, swarm defense for shared infrastructure, detects coordination ",
+   "cur": "Overwing MCP server: Harrier, agent swarm defense for shared infrastructure, detects coord"
+  },
+  {
+   "server": "co.youraitools/stackdetect",
+   "pkg": "@agentgate-builder/stackdetect",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Influensea MCP server: let Claude, Cursor or any MCP client write in your voice, save draf"
+   "cur": "Website technology detection (tech stack lookup) for AI agents and MCP: CMS, frameworks, h"
   },
   {
-   "server": "io.github.AlterAIDev/hubspot-mcp",
-   "pkg": "@alter-ai/hubspot-mcp",
+   "server": "ai.maxwellinternational/data",
+   "pkg": "@maxwellintl/x402-mcp",
+   "prev": "MCP server for Maxwell International's pay-per-call x402 data API: ski and travel, public ",
+   "cur": "Maxwell Directory (x402 + MCP): local providers worldwide, plus travel and public data. Fr"
+  },
+  {
+   "server": "com.tileio/tileio",
+   "pkg": "tileio-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Multi-user HubSpot CRM MCP server where the server never holds a HubSpot token: search and"
-  },
-  {
-   "server": "io.github.Alessandro114/scala-ai-os",
-   "pkg": "scala-mcp-server",
-   "prev": "MCP server for S.C.A.L.A. AI OS \u2014 run your entire business from Claude. CRM, invoicing, bo",
-   "cur": "MCP server for S.C.A.L.A. AI OS \u2014 run your entire business from Claude. CRM, invoicing, bo"
-  },
-  {
-   "server": "com.growwer/growwer",
-   "pkg": "@growwer/mcp",
-   "prev": "Placeholder that created the package for trusted publishing. Install @growwer/mcp@latest.",
-   "cur": "Stdio bridge to the hosted Growwer MCP server for the sponsored article marketplace."
-  },
-  {
-   "server": "io.github.AIModelFold/modelfold-mcp",
-   "pkg": "modelfold-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "ModelFold MCP server for model discovery, chat, image generation and account balances"
-  },
-  {
-   "server": "app.smally/mcp",
-   "pkg": "@stianlarsen/smally-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for the Smally image API: compress, resize, crop, and convert images from ChatG"
-  },
-  {
-   "server": "com.knovalabs/mapreceipt",
-   "pkg": "mapreceipt",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Agent-first advertised-price (MAP) evidence CLI for MAPReceipt"
-  },
-  {
-   "server": "au.com.byronwebstudio.hypelens/agent-rail",
-   "pkg": "@hypelens/hypelens-agent-rail",
-   "prev": "MCP server for Hyperliquid perps: free real liquidation data (walls, cascades, pre-trade c",
-   "cur": "MCP server for Hyperliquid perps: live market data, free real liquidation data (walls, cas"
+   "cur": "The Tileio MCP server over stdio: search 700+ design layers and fetch build prompts for yo"
   }
  ]
 }

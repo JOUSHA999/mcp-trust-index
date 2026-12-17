@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-16T14:42:20Z",
- "universe_declared_pypi": 731,
+ "generated_at": "2026-12-17T10:09:26Z",
+ "universe_declared_pypi": 677,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 107,
-  "desync_pct": 21.4,
+  "version_desync": 109,
+  "desync_pct": 21.8,
   "ci95": [
-   18.0,
-   25.2
+   18.4,
+   25.6
   ],
   "extrapolated_desync": [
-   132,
-   184
+   125,
+   173
   ],
-  "description_drift": 44,
-  "drift_pct": 8.8
+  "description_drift": 49,
+  "drift_pct": 9.8
  },
  "examples_drift": [
   {
@@ -30,18 +30,6 @@
    "pkg": "hasdata-facebook-mcp",
    "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
    "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
-  },
-  {
-   "server": "io.github.Alchemical-3D/apprentice",
-   "pkg": "apprentice-mcp",
-   "prev": "0-GPU CPU sieve & <1 ms disk-grounded local GPU MCP sidecar for cloud AI harnesses",
-   "cur": "Stretch Your Cloud AI Quota \u2014 Local File Filtering, Verified Code Reviews & Boilerplate Dr"
-  },
-  {
-   "server": "ai.nexustoken/nexustoken-sdk",
-   "pkg": "nexustoken-sdk",
-   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
-   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
   },
   {
    "server": "com.thetribunl/tribunl",
@@ -78,6 +66,18 @@
    "pkg": "mcp-memgraph",
    "prev": "MCP integration and utilities for Memgraph MCP server",
    "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
+  },
+  {
+   "server": "com.tidybytetools/link-check-lite",
+   "pkg": "link-check-lite",
+   "prev": "Check a file of links for status codes, redirects and response times. Has a CLI and an MCP",
+   "cur": "Check a file of links for status codes, redirects and response times. Has a CLI and an opt"
+  },
+  {
+   "server": "com.facts402/facts402-mcp",
+   "pkg": "facts402-mcp",
+   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
+   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
   }
  ]
 }

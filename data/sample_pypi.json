@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-17T10:09:26Z",
- "universe_declared_pypi": 677,
+ "generated_at": "2026-12-18T09:55:43Z",
+ "universe_declared_pypi": 652,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 109,
-  "desync_pct": 21.8,
+  "version_desync": 112,
+  "desync_pct": 22.4,
   "ci95": [
-   18.4,
-   25.6
+   19.0,
+   26.3
   ],
   "extrapolated_desync": [
-   125,
-   173
+   124,
+   171
   ],
-  "description_drift": 49,
-  "drift_pct": 9.8
+  "description_drift": 45,
+  "drift_pct": 9.0
  },
  "examples_drift": [
   {
@@ -32,22 +32,22 @@
    "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
   },
   {
-   "server": "com.thetribunl/tribunl",
-   "pkg": "tribunl-mcp",
-   "prev": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-",
-   "cur": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-"
+   "server": "gg.batru/batru-mcp",
+   "pkg": "batru-mcp",
+   "prev": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock win-rate predictio",
+   "cur": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock / Marvel Rivals wi"
   },
   {
-   "server": "io.arcaeon/adapter",
-   "pkg": "arcaeon-adapter",
-   "prev": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta",
-   "cur": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta"
+   "server": "io.arcaeon/ledger",
+   "pkg": "arcaeon-ledger",
+   "prev": "Compatibility shim: arcaeon-ledger is now part of arcaeon (arcaeon.record.ledger). Install",
+   "cur": "Compatibility shim: arcaeon-ledger is now part of arcaeon (arcaeon.record.ledger). Install"
   },
   {
-   "server": "dev.cotlet/peopleperhour",
-   "pkg": "peopleperhour-api-mcp",
-   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
-   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
   },
   {
    "server": "com.aiinfradecoded/mcp-anvil",
@@ -56,28 +56,28 @@
    "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "ai.memegician/memegician",
-   "pkg": "memegician-mcp",
-   "prev": "Memegician MCP server for Claude, ChatGPT, Cursor and any MCP client: search 400+ meme tem",
-   "cur": "Memegician MCP server for Claude, ChatGPT, Cursor and any MCP client: search 400+ meme tem"
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
   },
   {
-   "server": "com.memgraph/mcp-memgraph",
-   "pkg": "mcp-memgraph",
-   "prev": "MCP integration and utilities for Memgraph MCP server",
-   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
+   "server": "ai.nexustoken/nexustoken-sdk",
+   "pkg": "nexustoken-sdk",
+   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
+   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
   },
   {
-   "server": "com.tidybytetools/link-check-lite",
-   "pkg": "link-check-lite",
-   "prev": "Check a file of links for status codes, redirects and response times. Has a CLI and an MCP",
-   "cur": "Check a file of links for status codes, redirects and response times. Has a CLI and an opt"
+   "server": "com.thetribunl/tribunl",
+   "pkg": "tribunl-mcp",
+   "prev": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-",
+   "cur": "MCP server for Tribunl: check AI work in a hardware-attested TEE before you pay or merge, "
   },
   {
-   "server": "com.facts402/facts402-mcp",
-   "pkg": "facts402-mcp",
-   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
-   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
+   "server": "com.tidybytetools/md-chunk-lite",
+   "pkg": "md-chunk-lite",
+   "prev": "Split Markdown into chunks by heading. Each chunk keeps its heading path and line numbers.",
+   "cur": "Split Markdown into chunks by heading. Each chunk keeps its heading path and line numbers."
   }
  ]
 }

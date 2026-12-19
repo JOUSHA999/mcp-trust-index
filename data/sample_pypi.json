@@ -1,24 +1,42 @@
 {
- "generated_at": "2026-12-18T09:55:43Z",
- "universe_declared_pypi": 652,
+ "generated_at": "2026-12-19T09:30:50Z",
+ "universe_declared_pypi": 613,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 112,
-  "desync_pct": 22.4,
+  "version_desync": 119,
+  "desync_pct": 23.8,
   "ci95": [
-   19.0,
-   26.3
+   20.3,
+   27.7
   ],
   "extrapolated_desync": [
    124,
-   171
+   170
   ],
-  "description_drift": 45,
-  "drift_pct": 9.0
+  "description_drift": 57,
+  "drift_pct": 11.4
  },
  "examples_drift": [
+  {
+   "server": "dev.pages.shipvet-hub/mcp-budget",
+   "pkg": "mcp-tool-budget",
+   "prev": "Zero-dependency Python 3.10+ offline MCP server tool schema token-budget, context-bloat & ",
+   "cur": "Zero-dependency Python 3.10+ offline MCP tool schema token-budget, context-bloat CI gate &"
+  },
+  {
+   "server": "io.github.AIops-tools/ot-aiops",
+   "pkg": "ot-aiops",
+   "prev": "Governed, vendor-neutral OT data tap + intelligent troubleshooting for AI agents (OPC-UA /",
+   "cur": "Governed, vendor-neutral OT data tap + intelligent troubleshooting for AI agents (OPC-UA /"
+  },
+  {
+   "server": "ai.nace/mcp",
+   "pkg": "nace-mcp",
+   "prev": "MCP server for the Drex API: calibrated decisions and document jobs for coding agents",
+   "cur": "MCP server for Claude Code, Cursor and Codex: scanned PDFs and Office files to Markdown wi"
+  },
   {
    "server": "ai.sugra/api-mcp",
    "pkg": "sugra-api-mcp",
@@ -32,22 +50,10 @@
    "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
   },
   {
-   "server": "gg.batru/batru-mcp",
-   "pkg": "batru-mcp",
-   "prev": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock win-rate predictio",
-   "cur": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock / Marvel Rivals wi"
-  },
-  {
-   "server": "io.arcaeon/ledger",
-   "pkg": "arcaeon-ledger",
-   "prev": "Compatibility shim: arcaeon-ledger is now part of arcaeon (arcaeon.record.ledger). Install",
-   "cur": "Compatibility shim: arcaeon-ledger is now part of arcaeon (arcaeon.record.ledger). Install"
-  },
-  {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
+   "pkg": "veles-finance-mcp",
+   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
+   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
   },
   {
    "server": "com.aiinfradecoded/mcp-anvil",
@@ -56,28 +62,22 @@
    "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "com.undercurrentholdings/aegis",
-   "pkg": "aegis-governance",
-   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
-   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+   "server": "dev.pages.shipvet-hub/context-pack",
+   "pkg": "ai-context-pack",
+   "prev": "Zero-dependency Python 3.10+ offline LLM codebase context packer, native MCP stdio server,",
+   "cur": "Zero-dependency Python 3.10+ offline LLM codebase context packer, CI context budget & secr"
   },
   {
-   "server": "ai.nexustoken/nexustoken-sdk",
-   "pkg": "nexustoken-sdk",
-   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
-   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
+   "server": "dev.sunfield/sunfield",
+   "pkg": "sunfield-mcp",
+   "prev": "Official Model Context Protocol (MCP) server for Sunfield \u2014 hosted & stdio headless Blende",
+   "cur": "Official Model Context Protocol (MCP) server for Sunfield \u2014 hosted & stdio headless Blende"
   },
   {
-   "server": "com.thetribunl/tribunl",
-   "pkg": "tribunl-mcp",
-   "prev": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-",
-   "cur": "MCP server for Tribunl: check AI work in a hardware-attested TEE before you pay or merge, "
-  },
-  {
-   "server": "com.tidybytetools/md-chunk-lite",
-   "pkg": "md-chunk-lite",
-   "prev": "Split Markdown into chunks by heading. Each chunk keeps its heading path and line numbers.",
-   "cur": "Split Markdown into chunks by heading. Each chunk keeps its heading path and line numbers."
+   "server": "com.kashrock/kashrock-mcp",
+   "pkg": "kashrock-mcp",
+   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
+   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
   }
  ]
 }

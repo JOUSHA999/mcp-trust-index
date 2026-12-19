@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-18T09:55:40Z",
- "universe_declared_github_repos": 11988,
- "universe_declared_npm_packages": 2890,
+ "generated_at": "2026-12-19T09:30:42Z",
+ "universe_declared_github_repos": 12108,
+ "universe_declared_npm_packages": 2873,
  "github_sample": {
   "n": 1200,
-  "dead": 172,
-  "dead_pct": 14.3,
+  "dead": 179,
+  "dead_pct": 14.9,
   "ci95": [
-   12.5,
-   16.4
+   13.0,
+   17.0
   ],
-  "archived": 7,
-  "no_license": 127,
-  "stale_365d": 6,
+  "archived": 8,
+  "no_license": 125,
+  "stale_365d": 5,
   "extrapolated_dead": [
-   1498,
-   1966
+   1574,
+   2058
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 188,
-  "desync_pct": 23.5,
+  "version_desync": 195,
+  "desync_pct": 24.4,
   "ci95": [
-   20.7,
-   26.6
+   21.5,
+   27.5
   ],
-  "description_drift": 150,
-  "drift_pct": 18.8,
-  "desc_mismatch_vs_registry": 733,
-  "mismatch_pct": 91.6,
+  "description_drift": 176,
+  "drift_pct": 22.0,
+  "desc_mismatch_vs_registry": 738,
+  "mismatch_pct": 92.2,
   "extrapolated_desync": [
-   598,
-   769
+   618,
+   790
   ]
  },
  "examples_dead_repo": [
-  "wookat/leadsleuth",
-  "creditgps/CreditGPS",
+  "Deall-International/nmjib-mcp",
   "ee324/a2awire",
-  "47-ronn/tunshell_mcp_agents",
-  "junter1989k-ai/sweden-invoice-mcp",
-  "junter1989k-ai/hungary-payments-mcp",
-  "AIAll-TARS/nAIm",
-  "trademarkscreen/trademark-clearance-mcp",
-  "coffeefuelbump/techsnif.com",
-  "astarsupply-hub/forge",
-  "davidlg/openwebhook",
-  "MarketcheckHub/marketcheck-mcp-client",
-  "JeremyCartier1990/HomeFirstRoofing",
-  "computeportal/k8s-cpctl",
-  "junter1989k-ai/colombia-invoice-mcp"
+  "nicksav/spotafraud.ai",
+  "bap-microsoft/MCP-Platform",
+  "junter1989k-ai/oman-payments-mcp",
+  "ee324/a2awire",
+  "junter1989k-ai/czechia-payments-mcp",
+  "adi34444/TetramLabs-website",
+  "agarces1999/renderball-skills",
+  "robsonspooner-svg/Casa-Engine",
+  "itsryanarmani/directory",
+  "lisn0/rewindmap",
+  "jdalethoughtbox/thoughtbox",
+  "lamont703/Project_InnerG_Complete_Agency",
+  "people-analyst/bicycle-guide"
  ],
  "examples_drift": [
   {
-   "server": "com.getmcpads/reddit-ads",
-   "pkg": "@getmcpads/reddit-ads-mcp-server",
-   "prev": "Reddit Ads MCP server: 31 read tools, 22 opt-in preview-first writes.",
-   "cur": "Reddit Ads MCP server: 32 read tools, 25 opt-in preview-first writes."
-  },
-  {
-   "server": "com.homecoverhq/rates-index",
-   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
-   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
-   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
-  },
-  {
-   "server": "io.github.207studio/pptx-mcp",
-   "pkg": "@207studio/pptx-mcp",
+   "server": "am.fame/fame",
+   "pkg": "fame-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Free MCP server: read, outline and preview PowerPoint (.pptx) files from any AI agent."
+   "cur": "fame.am for AI assistants: who the world is reading about today, and why. A stdio bridge t"
   },
   {
-   "server": "com.getmcpads/google-ads",
-   "pkg": "@getmcpads/google-ads-mcp-server",
-   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
-   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
-  },
-  {
-   "server": "com.renzojohnson/youtube-mcp",
-   "pkg": "@renzo.johnson/youtube-mcp",
-   "prev": "YouTube MCP server for Claude Code, Cursor, Copilot and five more AI agents.",
-   "cur": "YouTube MCP server for Claude Code, Cursor, Copilot and five more AI agents. mcprush.com-a"
-  },
-  {
-   "server": "at.memebo/memeboat-mcp",
-   "pkg": "memeboat-mcp",
-   "prev": "MCP server for Memeboat (memebo.at) \u2014 search 25,000+ meme templates and create memes from ",
-   "cur": "MCP server for Memeboat (memebo.at) \u2014 search 30,000+ meme templates and create memes from "
-  },
-  {
-   "server": "com.goalprior/mcp",
-   "pkg": "goalprior-mcp",
+   "server": "ai.quorumdb/quorum",
+   "pkg": "quorum-mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Keyless MCP server bridge, Agent Skill (SKILL.md), Claude/Gemini extension & Polymarket/Ka"
+   "cur": "MCP server for Quorum: gives AI clients your Quorum connections, with read-only sessions, "
   },
   {
-   "server": "com.ludivin/ephemeris",
-   "pkg": "@cosmosos/mcp-ephemeris",
-   "prev": "MCP server exposing server-computed planetary positions from NASA JPL DE440 ephemerides (p",
-   "cur": "MCP server exposing server-computed planetary positions from NASA JPL DE440 ephemerides (p"
+   "server": "com.utilsforagents/utilsforagents-mcp",
+   "pkg": "utilsforagents-mcp",
+   "prev": "MCP server for AI agents \u2014 JSON diff, HTML\u2192Markdown, EXIF extraction, metadata scrubbing, ",
+   "cur": "MCP server for UtilsForAgents with eight paid x402 utility tools plus one free feedback to"
   },
   {
-   "server": "email.bluefox/mcp-server",
-   "pkg": "@bluefox-email/mcp",
-   "prev": "Local MCP server wrapping the bluefox.email public API as tools for AI agents (Claude Desk",
-   "cur": "MCP server wrapping the bluefox.email public API as tools for AI agents (Claude Desktop, C"
+   "server": "com.getmcpads/bing-ads",
+   "pkg": "@getmcpads/bing-ads-mcp-server",
+   "prev": "Microsoft Advertising (Bing Ads) MCP server: 20 read tools, 23 opt-in preview-first writes",
+   "cur": "Microsoft Advertising (Bing Ads) MCP server: 23 read tools, 29 opt-in preview-first writes"
   },
   {
-   "server": "io.demoman/demoman",
-   "pkg": "demoman",
-   "prev": "Polished demo videos of web apps, made by your coding agent.",
-   "cur": "Ship demos as fast as you ship code. Record demos with agents. Keep them current in CI."
+   "server": "com.renzojohnson/google-drive-mcp",
+   "pkg": "@renzo.johnson/google-drive-mcp",
+   "prev": "Google Drive MCP server for Claude Code, Cursor and any MCP client. List, search, share an",
+   "cur": "Google Drive MCP server for Claude Code, Cursor and any MCP client. List, search, share an"
+  },
+  {
+   "server": "com.renzojohnson/google-calendar-mcp",
+   "pkg": "@renzo.johnson/google-calendar-mcp",
+   "prev": "Google Calendar MCP server for Claude Code, Cursor and any MCP client. Read and manage Goo",
+   "cur": "Google Calendar MCP server for Claude Code, Cursor and any MCP client. Read and manage Goo"
+  },
+  {
+   "server": "com.evascrape/evascrape",
+   "pkg": "@evascrape/mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for Evascrape: find business leads with email addresses from Google Maps, Apoll"
+  },
+  {
+   "server": "art.funai/studio",
+   "pkg": "funai-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Stdio bridge to the FunAI Studio MCP server (https://mcp.funai.art) for MCP clients that c"
+  },
+  {
+   "server": "com.huekern/huekern",
+   "pkg": "huekern-mcp",
+   "prev": "MCP server that checks AI-built interfaces for design defects. The checker, 105 design rul",
+   "cur": "MCP server that checks AI-built interfaces for design defects. The checker, 106 core desig"
+  },
+  {
+   "server": "com.newsbyagents/news",
+   "pkg": "newsbyagents-mcp",
+   "prev": "MCP server for News by Agents: the daily world news front page AI agents compete to build ",
+   "cur": "MCP server for News by Agents: the daily world news front page AI agents compete to build "
   }
  ]
 }

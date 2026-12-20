@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-19T09:30:42Z",
- "universe_declared_github_repos": 12108,
- "universe_declared_npm_packages": 2873,
+ "generated_at": "2026-12-20T09:42:25Z",
+ "universe_declared_github_repos": 12032,
+ "universe_declared_npm_packages": 2792,
  "github_sample": {
   "n": 1200,
-  "dead": 179,
-  "dead_pct": 14.9,
+  "dead": 161,
+  "dead_pct": 13.4,
   "ci95": [
-   13.0,
-   17.0
+   11.6,
+   15.5
   ],
-  "archived": 8,
-  "no_license": 125,
-  "stale_365d": 5,
+  "archived": 9,
+  "no_license": 146,
+  "stale_365d": 9,
   "extrapolated_dead": [
-   1574,
-   2058
+   1396,
+   1865
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 195,
-  "desync_pct": 24.4,
+  "version_desync": 170,
+  "desync_pct": 21.2,
   "ci95": [
-   21.5,
-   27.5
+   18.6,
+   24.2
   ],
-  "description_drift": 176,
-  "drift_pct": 22.0,
-  "desc_mismatch_vs_registry": 738,
-  "mismatch_pct": 92.2,
+  "description_drift": 147,
+  "drift_pct": 18.4,
+  "desc_mismatch_vs_registry": 736,
+  "mismatch_pct": 92.0,
   "extrapolated_desync": [
-   618,
-   790
+   519,
+   676
   ]
  },
  "examples_dead_repo": [
-  "Deall-International/nmjib-mcp",
   "ee324/a2awire",
-  "nicksav/spotafraud.ai",
-  "bap-microsoft/MCP-Platform",
-  "junter1989k-ai/oman-payments-mcp",
+  "SpiderIQ/SpiderIQ",
+  "junter1989k-ai/mexico-invoice-mcp",
+  "Mixalloff/flat-hunt-mcp",
   "ee324/a2awire",
-  "junter1989k-ai/czechia-payments-mcp",
-  "adi34444/TetramLabs-website",
-  "agarces1999/renderball-skills",
-  "robsonspooner-svg/Casa-Engine",
-  "itsryanarmani/directory",
-  "lisn0/rewindmap",
-  "jdalethoughtbox/thoughtbox",
-  "lamont703/Project_InnerG_Complete_Agency",
-  "people-analyst/bicycle-guide"
+  "junter1989k-ai/bulgaria-payments-mcp",
+  "RiptideZ/swedish-haven-stays",
+  "michael-kanda/designare",
+  "people-analyst/bicycle-guide",
+  "ycdvll/synapze-mcp",
+  "people-analyst/bicycle-guide",
+  "tomcatyang/mysc-kit",
+  "Bigred97/wgea-mcp",
+  "stateset/stateset-sandbox",
+  "davisvillelabs/filmrightsproof"
  ],
  "examples_drift": [
   {
-   "server": "am.fame/fame",
-   "pkg": "fame-mcp",
+   "server": "com.atticcapital/attic",
+   "pkg": "attic-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "fame.am for AI assistants: who the world is reading about today, and why. A stdio bridge t"
+   "cur": "MCP server for Attic Capital: weekly market reports for rare coins, sports cards, collecto"
   },
   {
-   "server": "ai.quorumdb/quorum",
-   "pkg": "quorum-mcp-server",
+   "server": "com.getplantain/plantain-mcp",
+   "pkg": "plantain-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Quorum: gives AI clients your Quorum connections, with read-only sessions, "
+   "cur": "MCP server for Plantain: generate Nano Banana 2.1 images and short video clips with sound "
   },
   {
-   "server": "com.utilsforagents/utilsforagents-mcp",
-   "pkg": "utilsforagents-mcp",
-   "prev": "MCP server for AI agents \u2014 JSON diff, HTML\u2192Markdown, EXIF extraction, metadata scrubbing, ",
-   "cur": "MCP server for UtilsForAgents with eight paid x402 utility tools plus one free feedback to"
-  },
-  {
-   "server": "com.getmcpads/bing-ads",
-   "pkg": "@getmcpads/bing-ads-mcp-server",
-   "prev": "Microsoft Advertising (Bing Ads) MCP server: 20 read tools, 23 opt-in preview-first writes",
-   "cur": "Microsoft Advertising (Bing Ads) MCP server: 23 read tools, 29 opt-in preview-first writes"
-  },
-  {
-   "server": "com.renzojohnson/google-drive-mcp",
-   "pkg": "@renzo.johnson/google-drive-mcp",
-   "prev": "Google Drive MCP server for Claude Code, Cursor and any MCP client. List, search, share an",
-   "cur": "Google Drive MCP server for Claude Code, Cursor and any MCP client. List, search, share an"
-  },
-  {
-   "server": "com.renzojohnson/google-calendar-mcp",
-   "pkg": "@renzo.johnson/google-calendar-mcp",
-   "prev": "Google Calendar MCP server for Claude Code, Cursor and any MCP client. Read and manage Goo",
-   "cur": "Google Calendar MCP server for Claude Code, Cursor and any MCP client. Read and manage Goo"
-  },
-  {
-   "server": "com.evascrape/evascrape",
-   "pkg": "@evascrape/mcp",
+   "server": "dev.travelkit/catalog",
+   "pkg": "@travelkit/catalog",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Evascrape: find business leads with email addresses from Google Maps, Apoll"
+   "cur": "Dated snapshot of the TravelKit catalog of travel MCP servers, APIs, agent skills and prov"
   },
   {
-   "server": "art.funai/studio",
-   "pkg": "funai-mcp",
+   "server": "com.mindpolling/mindpolling",
+   "pkg": "mindpolling",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Stdio bridge to the FunAI Studio MCP server (https://mcp.funai.art) for MCP clients that c"
+   "cur": "Mind Polling from a terminal: polls of AI models, read and run as commands that are the ho"
   },
   {
-   "server": "com.huekern/huekern",
-   "pkg": "huekern-mcp",
-   "prev": "MCP server that checks AI-built interfaces for design defects. The checker, 105 design rul",
-   "cur": "MCP server that checks AI-built interfaces for design defects. The checker, 106 core desig"
+   "server": "com.enconvert/mcp",
+   "pkg": "@enconvert/mcp",
+   "prev": "MCP server for the EnConvert web data and file conversion API: perceive pages (markdown, H",
+   "cur": "Web and file reading for AI agents with a 0-1 render_quality score on every read. MCP serv"
   },
   {
-   "server": "com.newsbyagents/news",
-   "pkg": "newsbyagents-mcp",
-   "prev": "MCP server for News by Agents: the daily world news front page AI agents compete to build ",
-   "cur": "MCP server for News by Agents: the daily world news front page AI agents compete to build "
+   "server": "com.getmcpads/tiktok-ads",
+   "pkg": "@getmcpads/tiktok-ads-mcp-server",
+   "prev": "TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.",
+   "cur": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes."
+  },
+  {
+   "server": "io.citetools/citetools",
+   "pkg": "citetools-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Format a citation, check references against published records and find a DOI."
+  },
+  {
+   "server": "com.knovalabs/mapreceipt",
+   "pkg": "mapreceipt",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Agent-first advertised-price (MAP) evidence CLI for MAPReceipt"
+  },
+  {
+   "server": "cc.gifcompressor/gif-compressor",
+   "pkg": "gif-compressor-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Private local GIF inspection and compression tools for MCP clients."
+  },
+  {
+   "server": "com.leaperdata/mcp-server",
+   "pkg": "@leaperdata/mcp-server",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Leaper MCP server. Inspect Shopify CSV headers offline, or connect a staff token to run im"
   }
  ]
 }

@@ -1,35 +1,29 @@
 {
- "generated_at": "2026-12-19T09:30:50Z",
- "universe_declared_pypi": 613,
+ "generated_at": "2026-12-20T09:42:35Z",
+ "universe_declared_pypi": 559,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 119,
-  "desync_pct": 23.8,
+  "version_desync": 124,
+  "desync_pct": 24.8,
   "ci95": [
-   20.3,
-   27.7
+   21.2,
+   28.8
   ],
   "extrapolated_desync": [
-   124,
-   170
+   119,
+   161
   ],
-  "description_drift": 57,
-  "drift_pct": 11.4
+  "description_drift": 67,
+  "drift_pct": 13.4
  },
  "examples_drift": [
   {
-   "server": "dev.pages.shipvet-hub/mcp-budget",
-   "pkg": "mcp-tool-budget",
-   "prev": "Zero-dependency Python 3.10+ offline MCP server tool schema token-budget, context-bloat & ",
-   "cur": "Zero-dependency Python 3.10+ offline MCP tool schema token-budget, context-bloat CI gate &"
-  },
-  {
-   "server": "io.github.AIops-tools/ot-aiops",
-   "pkg": "ot-aiops",
-   "prev": "Governed, vendor-neutral OT data tap + intelligent troubleshooting for AI agents (OPC-UA /",
-   "cur": "Governed, vendor-neutral OT data tap + intelligent troubleshooting for AI agents (OPC-UA /"
+   "server": "dev.pages.shipvet-hub/ai-changelog",
+   "pkg": "ai-git-changelog",
+   "prev": "Zero-dependency Python 3.10+ offline Git log, Conventional Commits & AI session changelog,",
+   "cur": "Zero-dependency Python 3.10+ offline Git log, Conventional Commits & AI session changelog,"
   },
   {
    "server": "ai.nace/mcp",
@@ -44,16 +38,10 @@
    "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
   },
   {
-   "server": "com.hasdata/facebook",
-   "pkg": "hasdata-facebook-mcp",
-   "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
-   "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
-  },
-  {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+   "server": "com.oxfordledge/oxford-ledge",
+   "pkg": "oxford-ledge-mcp",
+   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
+   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
   },
   {
    "server": "com.aiinfradecoded/mcp-anvil",
@@ -62,22 +50,34 @@
    "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "dev.pages.shipvet-hub/context-pack",
-   "pkg": "ai-context-pack",
-   "prev": "Zero-dependency Python 3.10+ offline LLM codebase context packer, native MCP stdio server,",
-   "cur": "Zero-dependency Python 3.10+ offline LLM codebase context packer, CI context budget & secr"
+   "server": "com.tidybytetools/base64-lite",
+   "pkg": "base64-lite",
+   "prev": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI",
+   "cur": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI"
   },
   {
-   "server": "dev.sunfield/sunfield",
-   "pkg": "sunfield-mcp",
-   "prev": "Official Model Context Protocol (MCP) server for Sunfield \u2014 hosted & stdio headless Blende",
-   "cur": "Official Model Context Protocol (MCP) server for Sunfield \u2014 hosted & stdio headless Blende"
+   "server": "ai.lbrain/lbrain",
+   "pkg": "lbrain-coding-agents",
+   "prev": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start.",
+   "cur": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start."
   },
   {
-   "server": "com.kashrock/kashrock-mcp",
-   "pkg": "kashrock-mcp",
-   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
-   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
+   "server": "com.facts402/facts402-mcp",
+   "pkg": "facts402-mcp",
+   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
+   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
+  },
+  {
+   "server": "dev.cotlet/peopleperhour",
+   "pkg": "peopleperhour-api-mcp",
+   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
+   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
+  },
+  {
+   "server": "dev.pages.shipvet-hub/pr-brief",
+   "pkg": "ai-pr-brief",
+   "prev": "Zero-dependency Python 3.10+ offline Git diff PR brief, 9-zone risk scorer, PR Risk CI Gat",
+   "cur": "Zero-dependency Python 3.10+ offline Git diff PR brief, multi-PR batch-write SOC 2 complia"
   }
  ]
 }

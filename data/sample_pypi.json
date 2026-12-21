@@ -1,30 +1,24 @@
 {
- "generated_at": "2026-12-20T09:42:35Z",
- "universe_declared_pypi": 559,
+ "generated_at": "2026-12-21T10:58:45Z",
+ "universe_declared_pypi": 517,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 124,
-  "desync_pct": 24.8,
+  "version_desync": 122,
+  "desync_pct": 24.4,
   "ci95": [
-   21.2,
-   28.8
+   20.8,
+   28.4
   ],
   "extrapolated_desync": [
-   119,
-   161
+   108,
+   147
   ],
-  "description_drift": 67,
-  "drift_pct": 13.4
+  "description_drift": 64,
+  "drift_pct": 12.8
  },
  "examples_drift": [
-  {
-   "server": "dev.pages.shipvet-hub/ai-changelog",
-   "pkg": "ai-git-changelog",
-   "prev": "Zero-dependency Python 3.10+ offline Git log, Conventional Commits & AI session changelog,",
-   "cur": "Zero-dependency Python 3.10+ offline Git log, Conventional Commits & AI session changelog,"
-  },
   {
    "server": "ai.nace/mcp",
    "pkg": "nace-mcp",
@@ -32,28 +26,16 @@
    "cur": "MCP server for Claude Code, Cursor and Codex: scanned PDFs and Office files to Markdown wi"
   },
   {
-   "server": "ai.sugra/api-mcp",
-   "pkg": "sugra-api-mcp",
-   "prev": "Connect AI agents to primary sources - markets, macro, entities, news, network, earth and ",
-   "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
   },
   {
-   "server": "com.oxfordledge/oxford-ledge",
-   "pkg": "oxford-ledge-mcp",
-   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
-   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
-  },
-  {
-   "server": "com.aiinfradecoded/mcp-anvil",
-   "pkg": "mcp-anvil",
-   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
-   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
-  },
-  {
-   "server": "com.tidybytetools/base64-lite",
-   "pkg": "base64-lite",
-   "prev": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI",
-   "cur": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI"
+   "server": "dev.helve/helve",
+   "pkg": "helve-mcp",
+   "prev": "Zero-dependency stdio-to-Streamable-HTTP MCP bridge and Python client for Helve (324 tools",
+   "cur": "Zero-dependency stdio-to-Streamable-HTTP MCP bridge and Python client for Helve (330+ APIs"
   },
   {
    "server": "ai.lbrain/lbrain",
@@ -62,22 +44,40 @@
    "cur": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start."
   },
   {
-   "server": "com.facts402/facts402-mcp",
-   "pkg": "facts402-mcp",
-   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
-   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
+   "server": "com.macaroonnetwork/mcp-server",
+   "pkg": "macaroonnetwork-mcp",
+   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
+   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
   },
   {
-   "server": "dev.cotlet/peopleperhour",
-   "pkg": "peopleperhour-api-mcp",
-   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
-   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
+   "server": "ai.greyridgesignals/tech-risk",
+   "pkg": "greyridge-x402-tools",
+   "prev": "x402 safe-fetch: free preflight before paying + dual-RPC on-chain receipt proof (fails clo",
+   "cur": "Live decision-tagged DeFi & trading market data for AI agents, keyless x402 pay-per-call o"
   },
   {
-   "server": "dev.pages.shipvet-hub/pr-brief",
-   "pkg": "ai-pr-brief",
-   "prev": "Zero-dependency Python 3.10+ offline Git diff PR brief, 9-zone risk scorer, PR Risk CI Gat",
-   "cur": "Zero-dependency Python 3.10+ offline Git diff PR brief, multi-PR batch-write SOC 2 complia"
+   "server": "dev.ithz/ithz-mcp",
+   "pkg": "ithz-mcp",
+   "prev": "Local-first deterministic project memory for AI coding agents and MCP workflows.",
+   "cur": "Local project memory for MCP clients with versioned receipts, evidence retrieval and revie"
+  },
+  {
+   "server": "com.tidybytetools/doc2md-lite",
+   "pkg": "doc2md-lite",
+   "prev": "Turn a text PDF or HTML file into clean Markdown, with tables kept as Markdown tables. Run",
+   "cur": "Turn a text PDF or HTML file into clean Markdown, with tables kept as Markdown tables. Run"
+  },
+  {
+   "server": "dev.pages.shipvet-hub/session-handoff",
+   "pkg": "agent-session-handoff",
+   "prev": "Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session-to-HANDOFF.md comp",
+   "cur": "Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session-to-HANDOFF.md comp"
+  },
+  {
+   "server": "io.arcaeon/adapter",
+   "pkg": "arcaeon-adapter",
+   "prev": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta",
+   "cur": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta"
   }
  ]
 }

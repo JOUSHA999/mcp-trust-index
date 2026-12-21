@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-20T09:42:25Z",
- "universe_declared_github_repos": 12032,
- "universe_declared_npm_packages": 2792,
+ "generated_at": "2026-12-21T10:58:34Z",
+ "universe_declared_github_repos": 12135,
+ "universe_declared_npm_packages": 2686,
  "github_sample": {
   "n": 1200,
-  "dead": 161,
-  "dead_pct": 13.4,
+  "dead": 183,
+  "dead_pct": 15.2,
   "ci95": [
-   11.6,
-   15.5
+   13.3,
+   17.4
   ],
-  "archived": 9,
-  "no_license": 146,
-  "stale_365d": 9,
+  "archived": 6,
+  "no_license": 127,
+  "stale_365d": 7,
   "extrapolated_dead": [
-   1396,
-   1865
+   1614,
+   2111
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 170,
-  "desync_pct": 21.2,
+  "version_desync": 167,
+  "desync_pct": 20.9,
   "ci95": [
-   18.6,
-   24.2
+   18.2,
+   23.8
   ],
-  "description_drift": 147,
-  "drift_pct": 18.4,
-  "desc_mismatch_vs_registry": 736,
-  "mismatch_pct": 92.0,
+  "description_drift": 163,
+  "drift_pct": 20.4,
+  "desc_mismatch_vs_registry": 750,
+  "mismatch_pct": 93.8,
   "extrapolated_desync": [
-   519,
-   676
+   489,
+   639
   ]
  },
  "examples_dead_repo": [
+  "bwalvoord/gumball",
+  "JovenSoh/morigraph",
+  "solara-sniper-bot/AI-Crypto-Sniper-MCP",
+  "itsryanarmani/directory",
   "ee324/a2awire",
-  "SpiderIQ/SpiderIQ",
-  "junter1989k-ai/mexico-invoice-mcp",
-  "Mixalloff/flat-hunt-mcp",
+  "people-analyst/bicycle-guide",
+  "junter1989k-ai/italy-payments-mcp",
   "ee324/a2awire",
-  "junter1989k-ai/bulgaria-payments-mcp",
-  "RiptideZ/swedish-haven-stays",
-  "michael-kanda/designare",
-  "people-analyst/bicycle-guide",
-  "ycdvll/synapze-mcp",
-  "people-analyst/bicycle-guide",
-  "tomcatyang/mysc-kit",
-  "Bigred97/wgea-mcp",
-  "stateset/stateset-sandbox",
-  "davisvillelabs/filmrightsproof"
+  "kwnva/kwnva.design",
+  "Radarbg/radar-mcp-server",
+  "The-Lambda-Group/query-omega-mcp",
+  "studiolab-dev/gency-mcp",
+  "M2201/TEKBOSS",
+  "urlsnapdev/urlsnap-mcp",
+  "elseee/wem"
  ],
  "examples_drift": [
   {
-   "server": "com.atticcapital/attic",
-   "pkg": "attic-mcp",
+   "server": "com.a11ychk/mcp",
+   "pkg": "@a11ychk/mcp",
+   "prev": "A11y Check MCP server \u2014 web accessibility scanning (WCAG 2.2 AA + KWCAG 2.2) with Korean r",
+   "cur": "A11y Check MCP server \u2014 web accessibility scanning (WCAG 2.2 AA + KWCAG 2.2) with remediat"
+  },
+  {
+   "server": "com.hayakit/calculators",
+   "pkg": "hayakit-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Attic Capital: weekly market reports for rare coins, sports cards, collecto"
+   "cur": "Offline Japanese/Taiwan era, craft, booklet imposition, camping, and cassette calculators "
   },
   {
-   "server": "com.getplantain/plantain-mcp",
-   "pkg": "plantain-mcp",
+   "server": "com.getmcpads/pinterest-ads",
+   "pkg": "@getmcpads/pinterest-ads-mcp-server",
+   "prev": "Pinterest Ads MCP server: 29 read tools, 30 opt-in preview-first writes.",
+   "cur": "Pinterest Ads MCP server: 30 read tools, 34 opt-in preview-first writes."
+  },
+  {
+   "server": "com.bidsparq/mcp",
+   "pkg": "bidsparq-mcp-server",
+   "prev": "BidSparq MCP server \u2014 query federal RFPs, subaward primes, pricing percentiles, wired-RFP ",
+   "cur": "BidSparq MCP server: query federal, state and local RFPs, subaward primes, pricing percent"
+  },
+  {
+   "server": "com.hasdata/instagram",
+   "pkg": "@hasdata/instagram-mcp",
+   "prev": "MCP server for public Instagram data through HasData's hosted API: profile lookup by handl",
+   "cur": "MCP server for public Instagram data through HasData's hosted API: profiles, post feeds, r"
+  },
+  {
+   "server": "io.demoman/demoman",
+   "pkg": "demoman",
+   "prev": "Polished demo videos of web apps, made by your coding agent.",
+   "cur": "Ship demos as fast as you ship code. Record demos with agents. Keep them current in CI."
+  },
+  {
+   "server": "app.zolvaagent/zolva",
+   "pkg": "@zolva/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Plantain: generate Nano Banana 2.1 images and short video clips with sound "
+   "cur": "Zolva's MCP server over stdio: trading agents on Robinhood Chain, every decision with its "
   },
   {
-   "server": "dev.travelkit/catalog",
-   "pkg": "@travelkit/catalog",
+   "server": "com.getmcpads/google-ads",
+   "pkg": "@getmcpads/google-ads-mcp-server",
+   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
+   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
+  },
+  {
+   "server": "dev.centquery/mcp",
+   "pkg": "@centquery/mcp",
+   "prev": "Official read-only MCP server for CentQuery Direct APIs and Marketplace catalog discovery.",
+   "cur": "Official read-only MCP server for CentQuery data, analytics APIs and Marketplace discovery"
+  },
+  {
+   "server": "dev.travelkit/airports-mcp",
+   "pkg": "@travelkit/airports-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Dated snapshot of the TravelKit catalog of travel MCP servers, APIs, agent skills and prov"
-  },
-  {
-   "server": "com.mindpolling/mindpolling",
-   "pkg": "mindpolling",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Mind Polling from a terminal: polls of AI models, read and run as commands that are the ho"
-  },
-  {
-   "server": "com.enconvert/mcp",
-   "pkg": "@enconvert/mcp",
-   "prev": "MCP server for the EnConvert web data and file conversion API: perceive pages (markdown, H",
-   "cur": "Web and file reading for AI agents with a 0-1 render_quality score on every read. MCP serv"
-  },
-  {
-   "server": "com.getmcpads/tiktok-ads",
-   "pkg": "@getmcpads/tiktok-ads-mcp-server",
-   "prev": "TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.",
-   "cur": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes."
-  },
-  {
-   "server": "io.citetools/citetools",
-   "pkg": "citetools-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Format a citation, check references against published records and find a DOI."
-  },
-  {
-   "server": "com.knovalabs/mapreceipt",
-   "pkg": "mapreceipt",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Agent-first advertised-price (MAP) evidence CLI for MAPReceipt"
-  },
-  {
-   "server": "cc.gifcompressor/gif-compressor",
-   "pkg": "gif-compressor-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Private local GIF inspection and compression tools for MCP clients."
-  },
-  {
-   "server": "com.leaperdata/mcp-server",
-   "pkg": "@leaperdata/mcp-server",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Leaper MCP server. Inspect Shopify CSV headers offline, or connect a staff token to run im"
+   "cur": "Offline, read-only travel MCP server for global airport lookup (IATA/ICAO/metro), Haversin"
   }
  ]
 }

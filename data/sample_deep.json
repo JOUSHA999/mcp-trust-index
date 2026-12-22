@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-21T10:58:34Z",
- "universe_declared_github_repos": 12135,
- "universe_declared_npm_packages": 2686,
+ "generated_at": "2026-12-22T10:36:51Z",
+ "universe_declared_github_repos": 12273,
+ "universe_declared_npm_packages": 2641,
  "github_sample": {
   "n": 1200,
-  "dead": 183,
-  "dead_pct": 15.2,
+  "dead": 204,
+  "dead_pct": 17.0,
   "ci95": [
-   13.3,
-   17.4
+   15.0,
+   19.2
   ],
-  "archived": 6,
-  "no_license": 127,
-  "stale_365d": 7,
+  "archived": 14,
+  "no_license": 132,
+  "stale_365d": 6,
   "extrapolated_dead": [
-   1614,
-   2111
+   1841,
+   2356
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 167,
-  "desync_pct": 20.9,
+  "version_desync": 162,
+  "desync_pct": 20.2,
   "ci95": [
-   18.2,
-   23.8
+   17.6,
+   23.2
   ],
-  "description_drift": 163,
-  "drift_pct": 20.4,
-  "desc_mismatch_vs_registry": 750,
-  "mismatch_pct": 93.8,
+  "description_drift": 172,
+  "drift_pct": 21.5,
+  "desc_mismatch_vs_registry": 745,
+  "mismatch_pct": 93.1,
   "extrapolated_desync": [
-   489,
-   639
+   465,
+   613
   ]
  },
  "examples_dead_repo": [
-  "bwalvoord/gumball",
-  "JovenSoh/morigraph",
-  "solara-sniper-bot/AI-Crypto-Sniper-MCP",
-  "itsryanarmani/directory",
+  "adrianchinghc/nucleus",
+  "binarytechstaysol/wiretensors",
+  "joeetdev/venture-estate",
   "ee324/a2awire",
-  "people-analyst/bicycle-guide",
-  "junter1989k-ai/italy-payments-mcp",
+  "jjfisherdev/firsthandapi-mcp-server",
+  "smithery-ai/mcp-servers",
+  "vritul/wedyesday",
+  "junter1989k-ai/germany-logistics-mcp",
   "ee324/a2awire",
-  "kwnva/kwnva.design",
-  "Radarbg/radar-mcp-server",
-  "The-Lambda-Group/query-omega-mcp",
-  "studiolab-dev/gency-mcp",
-  "M2201/TEKBOSS",
-  "urlsnapdev/urlsnap-mcp",
-  "elseee/wem"
+  "Fonciq/fonciq",
+  "no3z/gasoliguapis",
+  "junter1989k-ai/uganda-payments-mcp",
+  "axiomhq/mcp",
+  "gandhisachin2001/policy-feed",
+  "joeetdev/venture-estate"
  ],
  "examples_drift": [
   {
-   "server": "com.a11ychk/mcp",
-   "pkg": "@a11ychk/mcp",
-   "prev": "A11y Check MCP server \u2014 web accessibility scanning (WCAG 2.2 AA + KWCAG 2.2) with Korean r",
-   "cur": "A11y Check MCP server \u2014 web accessibility scanning (WCAG 2.2 AA + KWCAG 2.2) with remediat"
-  },
-  {
-   "server": "com.hayakit/calculators",
-   "pkg": "hayakit-mcp",
+   "server": "com.influensea/mcp",
+   "pkg": "@influensea/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Offline Japanese/Taiwan era, craft, booklet imposition, camping, and cassette calculators "
+   "cur": "Influensea MCP server: let Claude, Cursor or any MCP client write in your voice, save draf"
   },
   {
-   "server": "com.getmcpads/pinterest-ads",
-   "pkg": "@getmcpads/pinterest-ads-mcp-server",
-   "prev": "Pinterest Ads MCP server: 29 read tools, 30 opt-in preview-first writes.",
-   "cur": "Pinterest Ads MCP server: 30 read tools, 34 opt-in preview-first writes."
-  },
-  {
-   "server": "com.bidsparq/mcp",
-   "pkg": "bidsparq-mcp-server",
-   "prev": "BidSparq MCP server \u2014 query federal RFPs, subaward primes, pricing percentiles, wired-RFP ",
-   "cur": "BidSparq MCP server: query federal, state and local RFPs, subaward primes, pricing percent"
-  },
-  {
-   "server": "com.hasdata/instagram",
-   "pkg": "@hasdata/instagram-mcp",
-   "prev": "MCP server for public Instagram data through HasData's hosted API: profile lookup by handl",
-   "cur": "MCP server for public Instagram data through HasData's hosted API: profiles, post feeds, r"
-  },
-  {
-   "server": "io.demoman/demoman",
-   "pkg": "demoman",
-   "prev": "Polished demo videos of web apps, made by your coding agent.",
-   "cur": "Ship demos as fast as you ship code. Record demos with agents. Keep them current in CI."
-  },
-  {
-   "server": "app.zolvaagent/zolva",
-   "pkg": "@zolva/mcp",
+   "server": "ai.topy/cpo",
+   "pkg": "@topy-ai/cpo-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Zolva's MCP server over stdio: trading agents on Robinhood Chain, every decision with its "
+   "cur": "TOPY.AI's AI CPO as a local stdio MCP server, for MCP clients that only run local servers."
   },
   {
-   "server": "com.getmcpads/google-ads",
-   "pkg": "@getmcpads/google-ads-mcp-server",
-   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
-   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
-  },
-  {
-   "server": "dev.centquery/mcp",
-   "pkg": "@centquery/mcp",
-   "prev": "Official read-only MCP server for CentQuery Direct APIs and Marketplace catalog discovery.",
-   "cur": "Official read-only MCP server for CentQuery data, analytics APIs and Marketplace discovery"
-  },
-  {
-   "server": "dev.travelkit/airports-mcp",
-   "pkg": "@travelkit/airports-mcp",
+   "server": "app.fluxygram/mcp",
+   "pkg": "@fluxygram/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Offline, read-only travel MCP server for global airport lookup (IATA/ICAO/metro), Haversin"
+   "cur": "Fluxygram MCP server: lets AI agents write, validate and share animated step-by-step diagr"
+  },
+  {
+   "server": "com.datasparc/dbhawk",
+   "pkg": "@dbhawk/mcp",
+   "prev": "MCP server bridging an AI assistant to the DBHawk /api/v2/mcp REST API (read-only datasour",
+   "cur": "MCP server bridging an AI assistant to the DBHawk /api/v2/mcp REST API (datasource explora"
+  },
+  {
+   "server": "com.squawkflow.mcp/market-structure",
+   "pkg": "squawkflow-mcp",
+   "prev": "Read-only MCP server for SquawkFlow's free market structure data: dealer gamma levels, the",
+   "cur": "Read-only MCP server for SquawkFlow's free market structure data: dealer gamma levels, the"
+  },
+  {
+   "server": "com.fynepdf/fynepdf",
+   "pkg": "@fynepdf/mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "FynePDF's MCP server over stdio, with tools to upload files from this computer and save re"
+  },
+  {
+   "server": "ai.relaycut/relay-cut",
+   "pkg": "relay-cut-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for Relay Cut, the desktop video editor your agent can drive. Starts the agent "
+  },
+  {
+   "server": "com.tradealmanac/mcp-server",
+   "pkg": "@tradealmanac/mcp-server",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for the TradeAlmanac public API: dividends, screener, indicators, calendar effe"
+  },
+  {
+   "server": "com.getmcpads/chatgpt-ads",
+   "pkg": "@getmcpads/chatgpt-ads-mcp-server",
+   "prev": "ChatGPT Ads MCP server: 30 read tools, 28 opt-in preview-first writes.",
+   "cur": "ChatGPT Ads MCP server: 30 read tools, 34 opt-in preview-first writes."
+  },
+  {
+   "server": "com.beforeshare/metadata-remover",
+   "pkg": "beforeshare",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Remove AI metadata, C2PA Content Credentials, EXIF and GPS from images, videos, PDF and Of"
   }
  ]
 }

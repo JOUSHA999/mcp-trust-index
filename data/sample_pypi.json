@@ -1,24 +1,42 @@
 {
- "generated_at": "2026-12-21T10:58:45Z",
- "universe_declared_pypi": 517,
+ "generated_at": "2026-12-22T10:36:57Z",
+ "universe_declared_pypi": 502,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 122,
-  "desync_pct": 24.4,
+  "version_desync": 113,
+  "desync_pct": 22.6,
   "ci95": [
-   20.8,
-   28.4
+   19.2,
+   26.5
   ],
   "extrapolated_desync": [
-   108,
-   147
+   96,
+   133
   ],
-  "description_drift": 64,
-  "drift_pct": 12.8
+  "description_drift": 65,
+  "drift_pct": 13.0
  },
  "examples_drift": [
+  {
+   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
+   "pkg": "veles-finance-mcp",
+   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
+   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+  },
+  {
+   "server": "com.coinrailz/mcp",
+   "pkg": "coinrailz-mcp",
+   "prev": "MCP server exposing 63 Coin Railz x402 micropayment services \u2014 crypto analytics, trading s",
+   "cur": "MCP server exposing 63 Coin Railz tools \u2014 crypto analytics, trading signals, NASA/ESA sate"
+  },
+  {
+   "server": "com.baaaton/mcp-server",
+   "pkg": "baaaton-mcp-server",
+   "prev": "Official Model Context Protocol (MCP) server for BaaaTON \u2014 verify AI agent & MCP server sa",
+   "cur": "Official Model Context Protocol (MCP) server for BaaaTON v1.2.0 \u2014 3-Tier Trust Pyramid (SA"
+  },
   {
    "server": "ai.nace/mcp",
    "pkg": "nace-mcp",
@@ -26,16 +44,10 @@
    "cur": "MCP server for Claude Code, Cursor and Codex: scanned PDFs and Office files to Markdown wi"
   },
   {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
-  },
-  {
-   "server": "dev.helve/helve",
-   "pkg": "helve-mcp",
-   "prev": "Zero-dependency stdio-to-Streamable-HTTP MCP bridge and Python client for Helve (324 tools",
-   "cur": "Zero-dependency stdio-to-Streamable-HTTP MCP bridge and Python client for Helve (330+ APIs"
+   "server": "com.facts402/facts402-mcp",
+   "pkg": "facts402-mcp",
+   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
+   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
   },
   {
    "server": "ai.lbrain/lbrain",
@@ -44,10 +56,10 @@
    "cur": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start."
   },
   {
-   "server": "com.macaroonnetwork/mcp-server",
-   "pkg": "macaroonnetwork-mcp",
-   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
-   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
+   "server": "com.oxfordledge/oxford-ledge",
+   "pkg": "oxford-ledge-mcp",
+   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
+   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
   },
   {
    "server": "ai.greyridgesignals/tech-risk",
@@ -56,28 +68,16 @@
    "cur": "Live decision-tagged DeFi & trading market data for AI agents, keyless x402 pay-per-call o"
   },
   {
-   "server": "dev.ithz/ithz-mcp",
-   "pkg": "ithz-mcp",
-   "prev": "Local-first deterministic project memory for AI coding agents and MCP workflows.",
-   "cur": "Local project memory for MCP clients with versioned receipts, evidence retrieval and revie"
+   "server": "gg.batru/batru-mcp",
+   "pkg": "batru-mcp",
+   "prev": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock win-rate predictio",
+   "cur": "Read-only MCP server over batru.gg's live, calibrated Dota 2 / Deadlock / Marvel Rivals wi"
   },
   {
-   "server": "com.tidybytetools/doc2md-lite",
-   "pkg": "doc2md-lite",
-   "prev": "Turn a text PDF or HTML file into clean Markdown, with tables kept as Markdown tables. Run",
-   "cur": "Turn a text PDF or HTML file into clean Markdown, with tables kept as Markdown tables. Run"
-  },
-  {
-   "server": "dev.pages.shipvet-hub/session-handoff",
-   "pkg": "agent-session-handoff",
-   "prev": "Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session-to-HANDOFF.md comp",
-   "cur": "Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session-to-HANDOFF.md comp"
-  },
-  {
-   "server": "io.arcaeon/adapter",
-   "pkg": "arcaeon-adapter",
-   "prev": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta",
-   "cur": "Compatibility shim: arcaeon-adapter is now part of arcaeon (arcaeon.record.adapter). Insta"
+   "server": "com.quantworlds.api/quantworlds",
+   "pkg": "quantworlds-mcp",
+   "prev": "MCP client for the QuantWorlds verification API.",
+   "cur": "Local deterministic quantitative finance MCP server for options pricing, signal backtestin"
   }
  ]
 }

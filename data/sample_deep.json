@@ -1,95 +1,71 @@
 {
- "generated_at": "2026-12-22T10:36:51Z",
- "universe_declared_github_repos": 12273,
- "universe_declared_npm_packages": 2641,
+ "generated_at": "2026-12-23T10:28:59Z",
+ "universe_declared_github_repos": 12155,
+ "universe_declared_npm_packages": 2625,
  "github_sample": {
   "n": 1200,
-  "dead": 204,
-  "dead_pct": 17.0,
+  "dead": 203,
+  "dead_pct": 16.9,
   "ci95": [
-   15.0,
-   19.2
+   14.9,
+   19.1
   ],
-  "archived": 14,
-  "no_license": 132,
-  "stale_365d": 6,
+  "archived": 9,
+  "no_license": 148,
+  "stale_365d": 8,
   "extrapolated_dead": [
-   1841,
-   2356
+   1811,
+   2322
   ]
  },
  "npm_sample": {
   "n": 800,
-  "resolved": 800,
-  "unresolved": 0,
-  "version_desync": 162,
-  "desync_pct": 20.2,
+  "resolved": 799,
+  "unresolved": 1,
+  "version_desync": 157,
+  "desync_pct": 19.6,
   "ci95": [
-   17.6,
-   23.2
+   17.0,
+   22.5
   ],
-  "description_drift": 172,
-  "drift_pct": 21.5,
-  "desc_mismatch_vs_registry": 745,
-  "mismatch_pct": 93.1,
+  "description_drift": 159,
+  "drift_pct": 19.9,
+  "desc_mismatch_vs_registry": 739,
+  "mismatch_pct": 92.4,
   "extrapolated_desync": [
-   465,
-   613
+   446,
+   591
   ]
  },
  "examples_dead_repo": [
-  "adrianchinghc/nucleus",
-  "binarytechstaysol/wiretensors",
+  "altshulerfamilyholdings/mcp-servers",
   "joeetdev/venture-estate",
-  "ee324/a2awire",
-  "jjfisherdev/firsthandapi-mcp-server",
+  "willform-ai/willform-agent",
+  "JojoYay/splitbill-mcp",
+  "altshulerfamilyholdings/mcp-servers",
+  "asynq-org/asynq-family",
   "smithery-ai/mcp-servers",
-  "vritul/wedyesday",
-  "junter1989k-ai/germany-logistics-mcp",
+  "Michelangelo-Z/ai-design-blueprint",
+  "Radarbg/radar-mcp-server",
+  "maskjelly/warrant",
   "ee324/a2awire",
-  "Fonciq/fonciq",
-  "no3z/gasoliguapis",
-  "junter1989k-ai/uganda-payments-mcp",
-  "axiomhq/mcp",
-  "gandhisachin2001/policy-feed",
-  "joeetdev/venture-estate"
+  "OperatingSystem-1/website",
+  "DIGIBIZ360-COM/adoraads",
+  "hanshs474/kavel-mcp",
+  "junter1989k-ai/luxembourg-invoice-mcp"
  ],
  "examples_drift": [
   {
-   "server": "com.influensea/mcp",
-   "pkg": "@influensea/mcp",
+   "server": "com.getscreenshotapi/mcp",
+   "pkg": "getscreenshot-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Influensea MCP server: let Claude, Cursor or any MCP client write in your voice, save draf"
+   "cur": "MCP server and CLI for the GetScreenshot API: capture web pages, render HTML, diff screens"
   },
   {
-   "server": "ai.topy/cpo",
-   "pkg": "@topy-ai/cpo-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "TOPY.AI's AI CPO as a local stdio MCP server, for MCP clients that only run local servers."
-  },
-  {
-   "server": "app.fluxygram/mcp",
-   "pkg": "@fluxygram/mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Fluxygram MCP server: lets AI agents write, validate and share animated step-by-step diagr"
-  },
-  {
-   "server": "com.datasparc/dbhawk",
-   "pkg": "@dbhawk/mcp",
-   "prev": "MCP server bridging an AI assistant to the DBHawk /api/v2/mcp REST API (read-only datasour",
-   "cur": "MCP server bridging an AI assistant to the DBHawk /api/v2/mcp REST API (datasource explora"
-  },
-  {
-   "server": "com.squawkflow.mcp/market-structure",
-   "pkg": "squawkflow-mcp",
-   "prev": "Read-only MCP server for SquawkFlow's free market structure data: dealer gamma levels, the",
-   "cur": "Read-only MCP server for SquawkFlow's free market structure data: dealer gamma levels, the"
-  },
-  {
-   "server": "com.fynepdf/fynepdf",
-   "pkg": "@fynepdf/mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "FynePDF's MCP server over stdio, with tools to upload files from this computer and save re"
+   "server": "com.antideploy/antideploy-mcp",
+   "pkg": "antideploy-mcp",
+   "prev": "Deploy an application to Antideploy from a coding agent. MCP server and CLI.",
+   "cur": "Deploy and run applications on Antideploy from a coding agent: Claude Code, Cursor, Codex,"
   },
   {
    "server": "ai.relaycut/relay-cut",
@@ -98,22 +74,46 @@
    "cur": "MCP server for Relay Cut, the desktop video editor your agent can drive. Starts the agent "
   },
   {
-   "server": "com.tradealmanac/mcp-server",
-   "pkg": "@tradealmanac/mcp-server",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for the TradeAlmanac public API: dividends, screener, indicators, calendar effe"
+   "server": "com.gtxagent/gtxagent-mcp",
+   "pkg": "gtxagent-mcp",
+   "prev": "GTXAgent x402 tools for MCP clients: a zero-account wallet bridge with five decision tools",
+   "cur": "GTXAgent x402 tools for MCP clients: a zero-account wallet bridge with five decision tools"
   },
   {
-   "server": "com.getmcpads/chatgpt-ads",
-   "pkg": "@getmcpads/chatgpt-ads-mcp-server",
-   "prev": "ChatGPT Ads MCP server: 30 read tools, 28 opt-in preview-first writes.",
-   "cur": "ChatGPT Ads MCP server: 30 read tools, 34 opt-in preview-first writes."
+   "server": "com.tileio/tileio",
+   "pkg": "tileio-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "The Tileio MCP server over stdio: search 700+ design layers and fetch build prompts for yo"
   },
   {
-   "server": "com.beforeshare/metadata-remover",
-   "pkg": "beforeshare",
+   "server": "com.hasdata/skyscanner",
+   "pkg": "@hasdata/skyscanner-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Remove AI metadata, C2PA Content Credentials, EXIF and GPS from images, videos, PDF and Of"
+   "cur": "MCP server for Skyscanner through HasData's hosted API: search flights and hotels, open th"
+  },
+  {
+   "server": "com.gameshipkit/gameshipkit",
+   "pkg": "gameshipkit-mcp",
+   "prev": "GameShipKit MCP server for AI assistants: fix AI-generated PNGs, fake pixel art, messy spr",
+   "cur": "GameShipKit MCP server for AI assistants: pixel character and monster sprite sheets from p"
+  },
+  {
+   "server": "com.quanttogo/quanttogo-mcp",
+   "pkg": "quanttogo-mcp",
+   "prev": "\u98ce\u63a7\u5355 QuantToGo \u2014 MCP server: risk readings, reason checks and risk orders for A-share holdi",
+   "cur": "QuantToGo Reason Index: every reason people buy or sell stocks, turned into an index \u2014 Hal"
+  },
+  {
+   "server": "app.paramability/mcp",
+   "pkg": "@paramability/mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Links an AI assistant app to the open Paramability tab in Chrome. A small local MCP server"
+  },
+  {
+   "server": "com.hasdata/glassdoor",
+   "pkg": "@hasdata/glassdoor-mcp",
+   "prev": "MCP server for Glassdoor through HasData's hosted API: search job listings by keyword and ",
+   "cur": "MCP server for Glassdoor through HasData's hosted API: search job listings by keyword and "
   }
  ]
 }

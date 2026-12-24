@@ -1,59 +1,47 @@
 {
- "generated_at": "2026-12-23T10:29:06Z",
- "universe_declared_pypi": 499,
+ "generated_at": "2026-12-24T10:46:33Z",
+ "universe_declared_pypi": 503,
  "sample": {
-  "n_sampled": 499,
-  "resolved": 499,
+  "n_sampled": 500,
+  "resolved": 500,
   "unresolved": 0,
-  "version_desync": 110,
-  "desync_pct": 22.0,
+  "version_desync": 109,
+  "desync_pct": 21.8,
   "ci95": [
-   18.6,
-   25.9
+   18.4,
+   25.6
   ],
   "extrapolated_desync": [
    93,
    129
   ],
-  "description_drift": 69,
-  "drift_pct": 13.8
+  "description_drift": 67,
+  "drift_pct": 13.4
  },
  "examples_drift": [
   {
-   "server": "dev.pages.shipvet-hub/session-audit",
-   "pkg": "agent-session-audit",
-   "prev": "Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session token spend, promp",
-   "cur": "Zero-dependency Python 3.10+ offline Claude Code & OpenAI Codex session token spend, runaw"
+   "server": "dev.cotlet/pirate-ship",
+   "pkg": "pirate-ship-api-mcp",
+   "prev": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Noncommercial use (",
+   "cur": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Use Pirate Ship fro"
   },
   {
-   "server": "dev.citadeldb/mcp",
-   "pkg": "citadeldb-mcp",
-   "prev": "Model Context Protocol server for Citadel: encrypted memory as MCP tools",
-   "cur": "Model Context Protocol (MCP) server for persistent AI memory in a local Citadel vault"
+   "server": "dev.pages.shipvet-hub/agentvet-guard",
+   "pkg": "agentvet-guard",
+   "prev": "Zero-dependency Python 3.10+ AI agent security guardrails & 3-primitive MCP 2025-11-25 std",
+   "cur": "Zero-dependency Python 3.10+ AST multi-file auto-remediation engine (agentvet-guard fix), "
   },
   {
-   "server": "dev.cotlet/peopleperhour",
-   "pkg": "peopleperhour-api-mcp",
-   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
-   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "com.cgajs/nl2cga-mcp",
-   "pkg": "nl2cga-mcp",
-   "prev": "NL2CGA Cloud MCP server: natural language to CGA rules for MCP clients (kimi code, codex, ",
-   "cur": "MCP server for nl2cga.com"
-  },
-  {
-   "server": "com.agentavow/agentavow-trust",
-   "pkg": "agentavow-trust",
-   "prev": "Is this MCP server, package, repo or agent skill safe to connect? MCP server that answers ",
-   "cur": "Is this MCP server, package, repo or agent skill safe to connect? MCP server that answers "
-  },
-  {
-   "server": "com.hasdata/facebook",
-   "pkg": "hasdata-facebook-mcp",
-   "prev": "MCP server for Facebook through HasData's hosted API. 1,000 free credits every month.",
-   "cur": "MCP server for Facebook pages, profiles and Reels through HasData's hosted API. 1,000 free"
+   "server": "dev.cotlet/partiful",
+   "pkg": "partiful-api-mcp",
+   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
+   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
   },
   {
    "server": "ai.nace/mcp",
@@ -62,22 +50,34 @@
    "cur": "MCP server for Claude Code, Cursor and Codex: scanned PDFs and Office files to Markdown wi"
   },
   {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
-  },
-  {
-   "server": "com.oxfordledge/oxford-ledge",
-   "pkg": "oxford-ledge-mcp",
-   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
-   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
-  },
-  {
    "server": "ai.lbrain/lbrain",
    "pkg": "lbrain-coding-agents",
    "prev": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start.",
    "cur": "Install LBrain into coding agents: native MCP, companion skill, fail-closed session start."
+  },
+  {
+   "server": "co.apillow/zillow",
+   "pkg": "apillow-mcp",
+   "prev": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric",
+   "cur": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric"
+  },
+  {
+   "server": "ai.greyridgesignals/tech-risk",
+   "pkg": "greyridge-x402-tools",
+   "prev": "x402 safe-fetch: free preflight before paying + dual-RPC on-chain receipt proof (fails clo",
+   "cur": "Live decision-tagged DeFi & trading market data for AI agents, keyless x402 pay-per-call o"
+  },
+  {
+   "server": "com.kashrock/kashrock-mcp",
+   "pkg": "kashrock-mcp",
+   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
+   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
+  },
+  {
+   "server": "com.macaroonnetwork/mcp-server",
+   "pkg": "macaroonnetwork-mcp",
+   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
+   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
   }
  ]
 }

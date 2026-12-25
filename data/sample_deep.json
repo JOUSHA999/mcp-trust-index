@@ -1,101 +1,65 @@
 {
- "generated_at": "2026-12-24T10:46:24Z",
- "universe_declared_github_repos": 12009,
- "universe_declared_npm_packages": 2513,
+ "generated_at": "2026-12-25T10:55:50Z",
+ "universe_declared_github_repos": 12001,
+ "universe_declared_npm_packages": 2518,
  "github_sample": {
   "n": 1200,
-  "dead": 222,
-  "dead_pct": 18.5,
+  "dead": 197,
+  "dead_pct": 16.4,
   "ci95": [
-   16.4,
-   20.8
+   14.4,
+   18.6
   ],
-  "archived": 4,
+  "archived": 10,
   "no_license": 129,
-  "stale_365d": 10,
+  "stale_365d": 12,
   "extrapolated_dead": [
-   1969,
-   2498
+   1728,
+   2232
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 158,
-  "desync_pct": 19.8,
+  "version_desync": 178,
+  "desync_pct": 22.2,
   "ci95": [
-   17.1,
-   22.7
+   19.5,
+   25.3
   ],
-  "description_drift": 150,
-  "drift_pct": 18.8,
-  "desc_mismatch_vs_registry": 742,
-  "mismatch_pct": 92.8,
+  "description_drift": 157,
+  "drift_pct": 19.6,
+  "desc_mismatch_vs_registry": 745,
+  "mismatch_pct": 93.1,
   "extrapolated_desync": [
-   430,
-   570
+   491,
+   637
   ]
  },
  "examples_dead_repo": [
+  "hanshs474/kavel-mcp",
+  "joeetdev/venture-estate",
+  "BuyWhere/buywhere-mcp",
   "altshulerfamilyholdings/mcp-servers",
-  "chibitek/nexus",
-  "bjothorl/ai-website-builder",
-  "fortuneflick/Admaxxercom",
-  "Terahertz-Inc/sandwich-platform",
-  "fenilsonani/gmh",
-  "Tixdorm/tixdorm",
+  "pythondev-pro/egw_writings_mcp_server",
   "Radarbg/radar-mcp-server",
-  "Orange-Sky-Software-Inc/echosaw-com",
+  "general-remigius/orbilyn",
   "ee324/a2awire",
-  "mayleaf/scaffoldquote",
-  "DIGIBIZ360-COM/adoraads",
-  "hananzlot/move-studios",
-  "Scytalex-LLC/pcrzero-mcp",
-  "clareo-org/clareo-app"
+  "mayleaf/pavequote",
+  "mira-gift-hq/KOLAgent",
+  "junter1989k-ai/denmark-payments-mcp",
+  "mayleaf/caterquote",
+  "mayleaf/charterquote",
+  "phbernard/hoaster-app",
+  "support502/unstuckapi"
  ],
  "examples_drift": [
   {
-   "server": "com.pushizo/mcp",
-   "pkg": "@pushizo/mcp-server",
-   "prev": "Pushizo MCP server: 228 read and draft tools (stdio + Streamable HTTP). Test sends go to t",
-   "cur": "Pushizo MCP server: 231 read, draft and setup tools (stdio + Streamable HTTP). Test sends "
-  },
-  {
-   "server": "com.tileio/tileio",
-   "pkg": "tileio-mcp",
+   "server": "dev.pages.shipvet-hub/mcp-budget",
+   "pkg": "@tychebe/mcp-budget",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "The Tileio MCP server over stdio: search 700+ design layers and fetch build prompts for yo"
-  },
-  {
-   "server": "app.onvaou/itineraires",
-   "pkg": "onvaou-itineraires-mcp",
-   "prev": "MCP server for the \u00ab On va o\u00f9 ? \u00bb Routing API: bike, e-bike, kick scooter, motorcycle, whe",
-   "cur": "MCP server for the \u00ab On va o\u00f9 ? \u00bb Routing API: address geocoding, and bike, e-bike, kick s"
-  },
-  {
-   "server": "app.veriql/veriql-mcp",
-   "pkg": "veriql-mcp",
-   "prev": "Veriql as MCP tools for agents that move money: a USDT pre-send check, payee and signature",
-   "cur": "Veriql as MCP tools for agents that move money or trade: a USDT pre-send check, payee and "
-  },
-  {
-   "server": "ai.whyiq.www/whyiq",
-   "pkg": "whyiq-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Zero-dependency MCP stdio bridge and OAuth 2.1 PKCE helper for WhyIQ CRO & AI Visibility A"
-  },
-  {
-   "server": "com.klakix/mcp",
-   "pkg": "klakix-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Klakix MCP server for Claude Desktop and any stdio MCP client: generate AI videos, images,"
-  },
-  {
-   "server": "ai.dinglebear/rapprise",
-   "pkg": "@dinglebear/rapprise",
-   "prev": "MCP server and CLI for Apprise: fan out notifications to dozens of delivery backends over ",
-   "cur": "Apprise notifications over MCP and CLI with authenticated stdio and HTTP transports."
+   "cur": "Zero-dependency offline MCP tool schema token-cost & context-bloat optimizer, project-scop"
   },
   {
    "server": "com.haoyoubox/publish",
@@ -104,16 +68,52 @@
    "cur": "Publish local HTML or Markdown files as expiring password-protected HaoyouBox links."
   },
   {
-   "server": "app.multidesktop/m11",
-   "pkg": "multidesktop-mcp",
-   "prev": "Runs Multidesktop's computer-use MCP server, the installed `m11 mcp`, over stdio, and says",
-   "cur": "Install Multidesktop, authorize an agent in the browser and use connected computers over M"
+   "server": "app.veriql/veriql-mcp",
+   "pkg": "veriql-mcp",
+   "prev": "Veriql as MCP tools for agents that move money: a USDT pre-send check, payee and signature",
+   "cur": "Veriql as MCP tools for agents that move money or trade: a USDT pre-send check, payee and "
   },
   {
-   "server": "ai.oathbreaker/oathbreaker",
-   "pkg": "oathbreaker-mcp",
+   "server": "com.hasdata/facebook",
+   "pkg": "@hasdata/facebook-mcp",
+   "prev": "MCP server for Facebook through HasData's hosted API: a public page or profile by handle w",
+   "cur": "MCP server for Facebook through HasData's hosted API: a public page or profile by handle w"
+  },
+  {
+   "server": "com.hedwigai/hedwigai",
+   "pkg": "hedwigai",
+   "prev": "The hedwigai MCP server for clients that run servers as local commands: cited data on comp",
+   "cur": "Notes your AI assistants share: Claude, Codex and Cursor save the decisions, figures and n"
+  },
+  {
+   "server": "ca.xcelsior/gpu-cloud",
+   "pkg": "@xcelsior-gpu/mcp",
+   "prev": "Stdio MCP client for the Xcelsior GPU platform \u2014 use with npx @xcelsior-gpu/mcp",
+   "cur": "Stdio MCP server for the Xcelsior GPU platform \u2014 use with npx @xcelsior-gpu/mcp"
+  },
+  {
+   "server": "au.com.byronwebstudio.hypelens/agent-rail",
+   "pkg": "@hypelens/hypelens-agent-rail",
+   "prev": "MCP server for Hyperliquid perps: free real liquidation data (walls, cascades, pre-trade c",
+   "cur": "MCP server for Hyperliquid perps: live market data, free real liquidation data (walls, cas"
+  },
+  {
+   "server": "com.kariaa/mcp",
+   "pkg": "@kariaa/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Oathbreaker: ask abliterated GLM, DeepSeek and Kimi models from Claude Code"
+   "cur": "Kariaa MCP server: career help for people and their AI agents. Job search, freelance work,"
+  },
+  {
+   "server": "cheap.doc/mcp",
+   "pkg": "@doc-cheap/mcp",
+   "prev": "MCP server for passport, ID and MRZ recognition via the doc.cheap API \u2013 Free: 100 document",
+   "cur": "MCP server that reads a passport, national ID card or driver's licence image into structur"
+  },
+  {
+   "server": "com.cloudinary/analysis-mcp",
+   "pkg": "@cloudinary/analysis-mcp",
+   "prev": "<!-- mcp-name: io.github.cloudinary/analysis-mcp -->",
+   "cur": "<!-- mcp-name: com.cloudinary/analysis-mcp -->"
   }
  ]
 }

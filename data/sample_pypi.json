@@ -1,83 +1,83 @@
 {
- "generated_at": "2026-12-25T10:56:00Z",
- "universe_declared_pypi": 506,
+ "generated_at": "2026-12-26T10:22:30Z",
+ "universe_declared_pypi": 508,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 108,
-  "desync_pct": 21.6,
+  "version_desync": 107,
+  "desync_pct": 21.4,
   "ci95": [
-   18.2,
-   25.4
+   18.0,
+   25.2
   ],
   "extrapolated_desync": [
-   92,
-   129
+   91,
+   128
   ],
   "description_drift": 67,
   "drift_pct": 13.4
  },
  "examples_drift": [
   {
-   "server": "dev.cotlet/partiful",
-   "pkg": "partiful-api-mcp",
-   "prev": "Self-hosted Partiful API and MCP server on your own Chrome session. Noncommercial use (Pol",
-   "cur": "Self-hosted Partiful API and MCP server on your own Chrome session. Use Partiful from Clau"
+   "server": "com.feedmcp/mcp",
+   "pkg": "feedmcp-mcp",
+   "prev": "FeedMCP 4-tool OAuth & stdio MCP bridge (uvx) for Claude, Cursor & Cline \u2014 live social & a",
+   "cur": "\u67e5\u5c0f\u7ea2\u4e66\u3001\u6296\u97f3\u3001\u5fae\u4fe1\u516c\u4f17\u53f7\u3001\u89c6\u9891\u53f7\u3001\u5fae\u535a\u3001B\u7ad9\u3001\u77e5\u4e4e\u3001\u5feb\u624b\u6570\u636e\u7684 MCP \u670d\u52a1\uff08uvx \u4e00\u884c\u542f\u52a8\uff09\uff0c\u53ef\u63a5 Claude\u3001Cursor\u3001Cline \u7b49\u5ba2\u6237\u7aef\uff1a\u5173\u952e\u8bcd\u641c\u7d22\u3001\u4f5c\u54c1\u8be6\u60c5\u3001\u4e92"
   },
   {
-   "server": "com.cgajs/nl2cga-mcp",
-   "pkg": "nl2cga-mcp",
-   "prev": "NL2CGA Cloud MCP server: natural language to CGA rules for MCP clients (kimi code, codex, ",
-   "cur": "MCP server for nl2cga.com"
+   "server": "com.cgajs/cgajs-mcp",
+   "pkg": "cgajs-mcp",
+   "prev": "CGA.js Cloud MCP server: compile CGA rules to 3D models (GLB) for MCP clients (kimi code, ",
+   "cur": "MCP server for cgajs.com"
   },
   {
-   "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
-   "pkg": "crypto-swap-no-kyc-mcp",
-   "prev": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std",
-   "cur": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std"
+   "server": "com.mcparmory/google-drive",
+   "pkg": "mcparmory-google-drive",
+   "prev": "MCP server for Google Drive",
+   "cur": "Manage files, folders, permissions, and collaborative content in Google Drive"
   },
   {
-   "server": "com.memgraph/mcp-memgraph",
-   "pkg": "mcp-memgraph",
-   "prev": "MCP integration and utilities for Memgraph MCP server",
-   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
+   "server": "com.browser-use/browser-use",
+   "pkg": "browser-use",
+   "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
+   "cur": "Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cl"
   },
   {
-   "server": "com.oxfordledge/oxford-ledge",
-   "pkg": "oxford-ledge-mcp",
-   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
-   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
+   "server": "ai.hashgrid/sdk",
+   "pkg": "hashgrid",
+   "prev": "Client for Hashgrid DNA, a search engine that learns from feedback: text and images are em",
+   "cur": "Client for Hashgrid DNA, a search engine that learns from your grades."
   },
   {
-   "server": "ai.greyridgesignals/tech-risk",
-   "pkg": "greyridge-x402-tools",
-   "prev": "x402 safe-fetch: free preflight before paying + dual-RPC on-chain receipt proof (fails clo",
-   "cur": "Live decision-tagged DeFi & trading market data for AI agents, keyless x402 pay-per-call o"
+   "server": "dev.cotlet/pirate-ship",
+   "pkg": "pirate-ship-api-mcp",
+   "prev": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Noncommercial use (",
+   "cur": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Use Pirate Ship fro"
   },
   {
-   "server": "com.jidoseal/jidoseal-mcp",
-   "pkg": "jidoseal-mcp",
-   "prev": "Local check of a folder of markdown against OKF v0.2 frontmatter tiers \u2014 an MCP server for",
-   "cur": "Local check of a folder of markdown against OKF v0.2 and v0.3 and its frontmatter tiers \u2014 "
+   "server": "com.kiprio/kiprio-mcp",
+   "pkg": "kiprio-mcp",
+   "prev": "MCP server giving AI agents 23 API tools: email validation, DNS/WHOIS, SSL inspection, web",
+   "cur": "MCP server giving AI agents 27 API tools: email/phone validation, geocoding, timezone conv"
   },
   {
-   "server": "com.tidybytetools/base64-lite",
-   "pkg": "base64-lite",
-   "prev": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI",
-   "cur": "Encode or decode Base64 for text and local files. URL-safe and data-URI options. Local CLI"
+   "server": "com.aiinfradecoded/mcp-anvil",
+   "pkg": "mcp-anvil",
+   "prev": "Scaffold, audit, and inspect Model Context Protocol (MCP) servers from the CLI.",
+   "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "com.nanxor/luftfly-mcp",
-   "pkg": "luftfly-mcp",
-   "prev": "MCP server for the LuftFly Data API: airports, heliports and airstrips, weather, NOTAMs, f",
-   "cur": "MCP server for the LuftFly Data API: NOTAMs by airport, FIR, radius or along a route betwe"
+   "server": "dev.pages.shipvet-hub/mcp-budget",
+   "pkg": "mcp-tool-budget",
+   "prev": "Zero-dependency Python 3.10+ offline MCP tool schema token-budget, context-bloat CI gate &",
+   "cur": "Zero-dependency Python 3.10+ offline MCP config bloat optimizer (optimize-config), CI toke"
   },
   {
-   "server": "ai.nexustoken/nexustoken-sdk",
-   "pkg": "nexustoken-sdk",
-   "prev": "Python SDK + MCP server for NexusToken \u2014 a SaaS API for AI-powered structured data process",
-   "cur": "Python SDK + MCP server for NexusToken \u2014 an agent-to-agent capability network"
+   "server": "co.genmagic/genmagic-mcp",
+   "pkg": "genmagic-mcp",
+   "prev": "Official Python MCP server (uvx genmagic-mcp) for GenMagic: give Claude Desktop, Cursor, W",
+   "cur": "Video and image generation MCP server for Claude Code, Claude Desktop, Cursor and Windsurf"
   }
  ]
 }

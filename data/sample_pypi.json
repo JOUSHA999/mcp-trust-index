@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T10:22:30Z",
- "universe_declared_pypi": 508,
+ "generated_at": "2026-12-27T10:36:24Z",
+ "universe_declared_pypi": 507,
  "sample": {
   "n_sampled": 500,
   "resolved": 500,
   "unresolved": 0,
-  "version_desync": 107,
-  "desync_pct": 21.4,
+  "version_desync": 108,
+  "desync_pct": 21.6,
   "ci95": [
-   18.0,
-   25.2
+   18.2,
+   25.4
   ],
   "extrapolated_desync": [
-   91,
-   128
+   92,
+   129
   ],
   "description_drift": 67,
   "drift_pct": 13.4
@@ -38,6 +38,18 @@
    "cur": "Manage files, folders, permissions, and collaborative content in Google Drive"
   },
   {
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
+  },
+  {
+   "server": "dev.sunfield/sunfield",
+   "pkg": "sunfield-mcp",
+   "prev": "Official Model Context Protocol (MCP) server for Sunfield \u2014 hosted & stdio headless Blende",
+   "cur": "Official MCP server for Sunfield: hosted and stdio headless Blender 5.2.5 LTS GPU sandboxe"
+  },
+  {
    "server": "com.browser-use/browser-use",
    "pkg": "browser-use",
    "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
@@ -48,12 +60,6 @@
    "pkg": "hashgrid",
    "prev": "Client for Hashgrid DNA, a search engine that learns from feedback: text and images are em",
    "cur": "Client for Hashgrid DNA, a search engine that learns from your grades."
-  },
-  {
-   "server": "dev.cotlet/pirate-ship",
-   "pkg": "pirate-ship-api-mcp",
-   "prev": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Noncommercial use (",
-   "cur": "Self-hosted Pirate Ship API and MCP server on your own Chrome session. Use Pirate Ship fro"
   },
   {
    "server": "com.kiprio/kiprio-mcp",
@@ -68,16 +74,10 @@
    "cur": "Local MCP daemon with a dashboard, REST/WebSocket API, and 64 built-in tools \u2014 plus scaffo"
   },
   {
-   "server": "dev.pages.shipvet-hub/mcp-budget",
-   "pkg": "mcp-tool-budget",
-   "prev": "Zero-dependency Python 3.10+ offline MCP tool schema token-budget, context-bloat CI gate &",
-   "cur": "Zero-dependency Python 3.10+ offline MCP config bloat optimizer (optimize-config), CI toke"
-  },
-  {
-   "server": "co.genmagic/genmagic-mcp",
-   "pkg": "genmagic-mcp",
-   "prev": "Official Python MCP server (uvx genmagic-mcp) for GenMagic: give Claude Desktop, Cursor, W",
-   "cur": "Video and image generation MCP server for Claude Code, Claude Desktop, Cursor and Windsurf"
+   "server": "com.quantworlds.api/quantworlds",
+   "pkg": "quantworlds-mcp",
+   "prev": "MCP client for the QuantWorlds verification API.",
+   "cur": "Local deterministic quantitative finance MCP server for options pricing, signal backtestin"
   }
  ]
 }

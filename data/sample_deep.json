@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-26T10:22:23Z",
- "universe_declared_github_repos": 11943,
- "universe_declared_npm_packages": 2524,
+ "generated_at": "2026-12-27T10:36:16Z",
+ "universe_declared_github_repos": 11924,
+ "universe_declared_npm_packages": 2485,
  "github_sample": {
   "n": 1200,
-  "dead": 189,
-  "dead_pct": 15.8,
+  "dead": 185,
+  "dead_pct": 15.4,
   "ci95": [
-   13.8,
-   17.9
+   13.5,
+   17.6
   ],
-  "archived": 7,
-  "no_license": 125,
-  "stale_365d": 9,
+  "archived": 5,
+  "no_license": 141,
+  "stale_365d": 11,
   "extrapolated_dead": [
-   1648,
-   2138
+   1610,
+   2099
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 193,
-  "desync_pct": 24.1,
+  "version_desync": 175,
+  "desync_pct": 21.9,
   "ci95": [
-   21.3,
-   27.2
+   19.1,
+   24.9
   ],
-  "description_drift": 162,
-  "drift_pct": 20.2,
-  "desc_mismatch_vs_registry": 750,
-  "mismatch_pct": 93.8,
+  "description_drift": 164,
+  "drift_pct": 20.5,
+  "desc_mismatch_vs_registry": 736,
+  "mismatch_pct": 92.0,
   "extrapolated_desync": [
-   538,
-   687
+   475,
+   619
   ]
  },
  "examples_dead_repo": [
-  "joeetdev/venture-estate",
-  "altshulerfamilyholdings/mcp-servers",
-  "digitalpromptmarket-beep/docqa-mcp",
-  "Iyonx/tollmint",
-  "BuyWhere/buywhere-mcp",
+  "mikemorakis/chatgpt-sites",
   "SolidKeyAB/lore-mcp",
-  "ee324/a2awire",
-  "middlefieldgs/jupitersignup",
-  "findmetool/findmetool",
+  "LumiRx/num-mcp",
+  "altshulerfamilyholdings/mcp-servers",
+  "mayleaf/shoprate",
+  "gradebg96/candidatehub",
+  "tudorbotezan/mfg-dir",
   "Radarbg/radar-mcp-server",
+  "joeetdev/venture-estate",
   "ee324/a2awire",
+  "mayleaf/dockdoorquote",
+  "tgaeta/nullpath",
+  "jcooley8/Schedulix",
   "mayleaf/secheader",
-  "ssmancha/jeikin",
-  "codmir/codmir",
-  "axiomhq/mcp"
+  "elkassabgi/hfdatalibrary"
  ],
  "examples_drift": [
   {
-   "server": "app.onvaou/itineraires",
-   "pkg": "onvaou-itineraires-mcp",
-   "prev": "MCP server for the \u00ab On va o\u00f9 ? \u00bb Routing API: bike, e-bike, kick scooter, motorcycle, whe",
-   "cur": "MCP server for the \u00ab On va o\u00f9 ? \u00bb Routing API: address geocoding, and bike, e-bike, kick s"
-  },
-  {
-   "server": "com.homecoverhq/rates-index",
-   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
-   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
-   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
-  },
-  {
-   "server": "ai.whyiq.www/whyiq",
-   "pkg": "whyiq-mcp",
+   "server": "com.didyouseo/mcp",
+   "pkg": "@didyouseo/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Zero-dependency MCP stdio bridge and OAuth 2.1 PKCE helper for WhyIQ CRO & AI Visibility A"
+   "cur": "Connect DidYouSEO's SEO audit and site tools to any MCP client (Claude, ChatGPT, Cursor). "
   },
   {
-   "server": "com.hasdata/trustpilot",
-   "pkg": "@hasdata/trustpilot-mcp",
+   "server": "com.getmcpads/linkedin-ads",
+   "pkg": "@getmcpads/linkedin-ads-mcp-server",
+   "prev": "LinkedIn Ads MCP server: 18 read tools, 15 opt-in preview-first writes.",
+   "cur": "LinkedIn Ads MCP server: 18 read tools, 16 opt-in preview-first writes."
+  },
+  {
+   "server": "ai.spiderbrain/spiderbrain",
+   "pkg": "spiderbrain",
+   "prev": "A committed understanding layer for your repo: give it one (create) and read it (blast rad",
+   "cur": "A deterministic context layer for your repo, committed beside the code: blast radius, keys"
+  },
+  {
+   "server": "com.gtxagent/gtxagent-mcp",
+   "pkg": "gtxagent-mcp",
+   "prev": "GTXAgent x402 tools for MCP clients: a zero-account wallet bridge with five decision tools",
+   "cur": "GTXAgent x402 tools for MCP clients: a zero-account wallet bridge with five decision tools"
+  },
+  {
+   "server": "com.iptorch/patent-research",
+   "pkg": "iptorch-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Trustpilot through HasData's hosted API: company search, company profiles w"
+   "cur": "MCP server for IPtorch: prior-art and invalidity search for mechanical patents, with claim"
   },
   {
-   "server": "com.hproxy/mcp",
-   "pkg": "hproxy-mcp",
+   "server": "com.everformat/mcp-server",
+   "pkg": "@everformat/mcp-server",
+   "prev": "Official Model Context Protocol (MCP) server for the Everformat Legacy Document API. Parse",
+   "cur": "Official Model Context Protocol (MCP) server for the Everformat Legacy Document API. Parse"
+  },
+  {
+   "server": "app.datatoll/app-store-reviews",
+   "pkg": "app-store-reviews-mcp",
+   "prev": "Zero-key MCP server to fetch live iOS App Store & Google Play user reviews, filter 1-star ",
+   "cur": "Zero-key MCP server to fetch live iOS App Store & Google Play user reviews, filter 1-star "
+  },
+  {
+   "server": "com.pcrzero/mcp",
+   "pkg": "@scytalex-llc/pcrzero-mcp",
+   "prev": "PCRZERO MCP server \u2014 issue signed receipts for agent actions and verify any receipt offlin",
+   "cur": "PCRZERO MCP server \u2014 issue signed receipts for agent actions and verify any receipt offlin"
+  },
+  {
+   "server": "com.goautolane/courier",
+   "pkg": "@autolane/courier-mcp",
+   "prev": "Autolane Courier MCP for agents on any machine: a local stdio server that links through th",
+   "cur": "Courier by Autolane MCP for agents on any machine: a local stdio server that links through"
+  },
+  {
+   "server": "app.mapexporter/mapexporter",
+   "pkg": "google-maps-scraper-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "HProxy's MCP server for AI assistants, and a small command line: a live free proxy list, a"
-  },
-  {
-   "server": "com.gscmagic/gsc-magic",
-   "pkg": "gsc-magic-mcp",
-   "prev": "MCP server and CLI for Google Search Console, Bing Webmaster Tools, IndexNow, Core Web Vit",
-   "cur": "MCP server and CLI for Google Search Console (including AI Overviews & AI Mode visibility)"
-  },
-  {
-   "server": "br.com.signdocs/mcp-server",
-   "pkg": "@signdocs-brasil/mcp-server",
-   "prev": "Model Context Protocol (MCP) server for the SignDocs Brasil e-signature API \u2014 lets AI agen",
-   "cur": "Servidor MCP oficial da SignDocs Brasil: assinatura eletr\u00f4nica e digital com ICP-Brasil, b"
-  },
-  {
-   "server": "app.multidesktop/m11",
-   "pkg": "multidesktop-mcp",
-   "prev": "Runs Multidesktop's computer-use MCP server, the installed `m11 mcp`, over stdio, and says",
-   "cur": "Install Multidesktop, authorize an agent in the browser and use connected computers over M"
-  },
-  {
-   "server": "ai.note1/mcp",
-   "pkg": "@note1ai/mcp",
-   "prev": "note1 MCP server connector \u2014 ask about your meetings, read speaker and question insights, ",
-   "cur": "note1 MCP server connector \u2014 upload recordings, ask about meetings, read insights, manage "
-  },
-  {
-   "server": "com.getmcpads/pinterest-ads",
-   "pkg": "@getmcpads/pinterest-ads-mcp-server",
-   "prev": "Pinterest Ads MCP server: 29 read tools, 30 opt-in preview-first writes.",
-   "cur": "Pinterest Ads MCP server: 30 read tools, 34 opt-in preview-first writes."
+   "cur": "Google Maps scraper MCP server (stdio) and CLI for MapExporter: search places, read review"
   }
  ]
 }

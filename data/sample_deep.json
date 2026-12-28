@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-27T10:36:16Z",
- "universe_declared_github_repos": 11924,
- "universe_declared_npm_packages": 2485,
+ "generated_at": "2026-12-28T11:54:13Z",
+ "universe_declared_github_repos": 11883,
+ "universe_declared_npm_packages": 2448,
  "github_sample": {
   "n": 1200,
-  "dead": 185,
-  "dead_pct": 15.4,
+  "dead": 208,
+  "dead_pct": 17.3,
   "ci95": [
-   13.5,
-   17.6
+   15.3,
+   19.6
   ],
-  "archived": 5,
-  "no_license": 141,
-  "stale_365d": 11,
+  "archived": 3,
+  "no_license": 132,
+  "stale_365d": 9,
   "extrapolated_dead": [
-   1610,
-   2099
+   1818,
+   2329
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 175,
-  "desync_pct": 21.9,
+  "version_desync": 182,
+  "desync_pct": 22.8,
   "ci95": [
-   19.1,
-   24.9
+   20.0,
+   25.8
   ],
-  "description_drift": 164,
-  "drift_pct": 20.5,
-  "desc_mismatch_vs_registry": 736,
-  "mismatch_pct": 92.0,
+  "description_drift": 159,
+  "drift_pct": 19.9,
+  "desc_mismatch_vs_registry": 735,
+  "mismatch_pct": 91.9,
   "extrapolated_desync": [
-   475,
-   619
+   490,
+   632
   ]
  },
  "examples_dead_repo": [
-  "mikemorakis/chatgpt-sites",
-  "SolidKeyAB/lore-mcp",
-  "LumiRx/num-mcp",
-  "altshulerfamilyholdings/mcp-servers",
-  "mayleaf/shoprate",
-  "gradebg96/candidatehub",
-  "tudorbotezan/mfg-dir",
-  "Radarbg/radar-mcp-server",
-  "joeetdev/venture-estate",
+  "jeisenberg/ai-brand-studio",
+  "DoanThu/accuracite",
+  "mayleaf/plumbquote",
+  "robertoyanguas-ops/assay",
+  "openmediainc/chief-agentic-officer-mini",
+  "mayleaf/brewmath",
   "ee324/a2awire",
-  "mayleaf/dockdoorquote",
-  "tgaeta/nullpath",
-  "jcooley8/Schedulix",
-  "mayleaf/secheader",
-  "elkassabgi/hfdatalibrary"
+  "Radarbg/radar-mcp-server",
+  "yassinifguisse1/phereusa",
+  "Ansarii/neoninnovationlab",
+  "markchiang/go-agents",
+  "KekwanuLabs/syncline",
+  "mayleaf/billrate",
+  "pagofix/pagofix-mcp",
+  "PAID-LLC/paid-llc-website"
  ],
  "examples_drift": [
   {
-   "server": "com.didyouseo/mcp",
-   "pkg": "@didyouseo/mcp",
+   "server": "com.fidalon/core-spend",
+   "pkg": "fidalon-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Connect DidYouSEO's SEO audit and site tools to any MCP client (Claude, ChatGPT, Cursor). "
+   "cur": "Fidalon Core stdio MCP server for simulated spending checks and expense reports. No money "
   },
   {
-   "server": "com.getmcpads/linkedin-ads",
-   "pkg": "@getmcpads/linkedin-ads-mcp-server",
-   "prev": "LinkedIn Ads MCP server: 18 read tools, 15 opt-in preview-first writes.",
-   "cur": "LinkedIn Ads MCP server: 18 read tools, 16 opt-in preview-first writes."
-  },
-  {
-   "server": "ai.spiderbrain/spiderbrain",
-   "pkg": "spiderbrain",
-   "prev": "A committed understanding layer for your repo: give it one (create) and read it (blast rad",
-   "cur": "A deterministic context layer for your repo, committed beside the code: blast radius, keys"
-  },
-  {
-   "server": "com.gtxagent/gtxagent-mcp",
-   "pkg": "gtxagent-mcp",
-   "prev": "GTXAgent x402 tools for MCP clients: a zero-account wallet bridge with five decision tools",
-   "cur": "GTXAgent x402 tools for MCP clients: a zero-account wallet bridge with five decision tools"
-  },
-  {
-   "server": "com.iptorch/patent-research",
-   "pkg": "iptorch-mcp",
+   "server": "com.hasdata/skyscanner",
+   "pkg": "@hasdata/skyscanner-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for IPtorch: prior-art and invalidity search for mechanical patents, with claim"
+   "cur": "MCP server for Skyscanner through HasData's hosted API: search flights and hotels, open th"
   },
   {
-   "server": "com.everformat/mcp-server",
-   "pkg": "@everformat/mcp-server",
-   "prev": "Official Model Context Protocol (MCP) server for the Everformat Legacy Document API. Parse",
-   "cur": "Official Model Context Protocol (MCP) server for the Everformat Legacy Document API. Parse"
+   "server": "com.delegancebrokerage/insurance",
+   "pkg": "@delegance/cli",
+   "prev": "Business insurance quotes for AI coding agents and the terminal: general liability, worker",
+   "cur": "Free real carrier quotes for general liability, workers comp, BOP and cyber, with no signu"
   },
   {
-   "server": "app.datatoll/app-store-reviews",
-   "pkg": "app-store-reviews-mcp",
-   "prev": "Zero-key MCP server to fetch live iOS App Store & Google Play user reviews, filter 1-star ",
-   "cur": "Zero-key MCP server to fetch live iOS App Store & Google Play user reviews, filter 1-star "
+   "server": "com.yaktool/pdf",
+   "pkg": "yaktool-pdf-mcp",
+   "prev": "PDF organisation as an MCP server: merge, split, compress image-heavy files, unlock passwo",
+   "cur": "PDF work as an MCP server: merge with the bookmarks preserved, split, compress image-heavy"
   },
   {
-   "server": "com.pcrzero/mcp",
-   "pkg": "@scytalex-llc/pcrzero-mcp",
-   "prev": "PCRZERO MCP server \u2014 issue signed receipts for agent actions and verify any receipt offlin",
-   "cur": "PCRZERO MCP server \u2014 issue signed receipts for agent actions and verify any receipt offlin"
+   "server": "ai.specstream/specstream",
+   "pkg": "@specstream/mcp",
+   "prev": "SpecStream MCP server, the live web data engine: 2.18B+ verified CSV and Excel datasets ac",
+   "cur": "SpecStream MCP server: 58.9M+ ready B2B datasets across 240 categories ($29/$49/$99/$249 U"
   },
   {
-   "server": "com.goautolane/courier",
-   "pkg": "@autolane/courier-mcp",
-   "prev": "Autolane Courier MCP for agents on any machine: a local stdio server that links through th",
-   "cur": "Courier by Autolane MCP for agents on any machine: a local stdio server that links through"
+   "server": "br.com.picchat/mcp",
+   "pkg": "picchat-mcp",
+   "prev": "Servidor MCP oficial da PicChat \u2014 consultas da conta (t\u00edquetes, contatos, campanhas...) re",
+   "cur": "Servidor MCP oficial do Picchat: opere o WhatsApp oficial da sua empresa pelo ChatGPT, Cla"
   },
   {
-   "server": "app.mapexporter/mapexporter",
-   "pkg": "google-maps-scraper-mcp",
+   "server": "com.imbawallet/agent-docs",
+   "pkg": "@imba_wallet/agent-mcp-docs",
+   "prev": "Read-only MCP for IMBA prepaid Agent API: Visa prepaid, eSIM, gift-card, and KYT playbooks",
+   "cur": "Read-only Ed25519 MCP server for IMBA prepaid Agent API: virtual Visa/Mastercard prepaid c"
+  },
+  {
+   "server": "com.enconvert/mcp",
+   "pkg": "@enconvert/mcp",
+   "prev": "MCP server for the EnConvert web data and file conversion API: perceive pages (markdown, H",
+   "cur": "Web and file reading for AI agents with a 0-1 render_quality score on every read. MCP serv"
+  },
+  {
+   "server": "dev.craswitch/mcp-server",
+   "pkg": "@craswitch/mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Google Maps scraper MCP server (stdio) and CLI for MapExporter: search places, read review"
+   "cur": "Zero-dependency MCP server for EU CRA Article 14 triage, .cra-vex.json v2 management, ENIS"
+  },
+  {
+   "server": "cc.gifcompressor/gif-compressor",
+   "pkg": "gif-compressor-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Private local GIF inspection and compression tools for MCP clients."
   }
  ]
 }

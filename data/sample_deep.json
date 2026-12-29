@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T11:54:13Z",
- "universe_declared_github_repos": 11883,
- "universe_declared_npm_packages": 2448,
+ "generated_at": "2026-12-29T11:25:26Z",
+ "universe_declared_github_repos": 11896,
+ "universe_declared_npm_packages": 2430,
  "github_sample": {
   "n": 1200,
   "dead": 208,
@@ -10,110 +10,110 @@
    15.3,
    19.6
   ],
-  "archived": 3,
-  "no_license": 132,
-  "stale_365d": 9,
+  "archived": 4,
+  "no_license": 144,
+  "stale_365d": 10,
   "extrapolated_dead": [
-   1818,
-   2329
+   1820,
+   2332
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 182,
-  "desync_pct": 22.8,
+  "version_desync": 172,
+  "desync_pct": 21.5,
   "ci95": [
-   20.0,
-   25.8
+   18.8,
+   24.5
   ],
-  "description_drift": 159,
-  "drift_pct": 19.9,
-  "desc_mismatch_vs_registry": 735,
-  "mismatch_pct": 91.9,
+  "description_drift": 179,
+  "drift_pct": 22.4,
+  "desc_mismatch_vs_registry": 738,
+  "mismatch_pct": 92.2,
   "extrapolated_desync": [
-   490,
-   632
+   457,
+   595
   ]
  },
  "examples_dead_repo": [
-  "jeisenberg/ai-brand-studio",
-  "DoanThu/accuracite",
-  "mayleaf/plumbquote",
-  "robertoyanguas-ops/assay",
-  "openmediainc/chief-agentic-officer-mini",
-  "mayleaf/brewmath",
+  "geoffsdesk/web",
+  "eventhorizonfuture/sobertennessee-",
+  "InfoLang-Inc/infolang-services",
   "ee324/a2awire",
+  "skvcool-rgb/BoundaryAI",
+  "MadDegenOG/solsnap-mcp",
+  "mayleaf/chillerquote",
+  "NicoLeblanc/andiamo",
+  "mayleaf/reviewgap",
+  "hbroek/lgg-claude",
+  "ee324/a2awire",
+  "williamisnotdefined/chatbud",
+  "mayleaf/lockquote",
   "Radarbg/radar-mcp-server",
-  "yassinifguisse1/phereusa",
-  "Ansarii/neoninnovationlab",
-  "markchiang/go-agents",
-  "KekwanuLabs/syncline",
-  "mayleaf/billrate",
-  "pagofix/pagofix-mcp",
-  "PAID-LLC/paid-llc-website"
+  "altshulerfamilyholdings/mcp-servers"
  ],
  "examples_drift": [
   {
-   "server": "com.fidalon/core-spend",
-   "pkg": "fidalon-mcp",
+   "server": "com.decionis/commerce-gate",
+   "pkg": "@decionis/commerce",
+   "prev": "Commerce Gate MCP with eleven commerce-action preflights (seven published plus four unrele",
+   "cur": "Commerce Gate MCP provides eleven commerce-action preflights, D365 authorization, and poli"
+  },
+  {
+   "server": "com.homecoverhq/rates-index",
+   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
+   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
+   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
+  },
+  {
+   "server": "com.goautolane/courier",
+   "pkg": "@autolane/courier-mcp",
+   "prev": "Autolane Courier MCP for agents on any machine: a local stdio server that links through th",
+   "cur": "Courier by Autolane MCP for agents on any machine: a local stdio server that links through"
+  },
+  {
+   "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
+   "pkg": "crypto-swap-no-kyc-mcp",
+   "prev": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std",
+   "cur": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std"
+  },
+  {
+   "server": "com.leaperdata/mcp-server",
+   "pkg": "@leaperdata/mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Fidalon Core stdio MCP server for simulated spending checks and expense reports. No money "
+   "cur": "Leaper MCP server. Inspect Shopify CSV headers offline, or connect a staff token to run im"
   },
   {
-   "server": "com.hasdata/skyscanner",
-   "pkg": "@hasdata/skyscanner-mcp",
+   "server": "com.getplantain/plantain-mcp",
+   "pkg": "plantain-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Skyscanner through HasData's hosted API: search flights and hotels, open th"
+   "cur": "MCP server for Plantain: generate Nano Banana 2.1 images and short video clips with sound "
   },
   {
-   "server": "com.delegancebrokerage/insurance",
-   "pkg": "@delegance/cli",
-   "prev": "Business insurance quotes for AI coding agents and the terminal: general liability, worker",
-   "cur": "Free real carrier quotes for general liability, workers comp, BOP and cyber, with no signu"
+   "server": "com.getmcpads/snapchat-ads",
+   "pkg": "@getmcpads/snapchat-ads-mcp-server",
+   "prev": "Snapchat Ads MCP server: 21 read tools, 25 opt-in preview-first writes.",
+   "cur": "Snapchat Ads MCP server: 21 read tools, 28 opt-in preview-first writes."
   },
   {
-   "server": "com.yaktool/pdf",
-   "pkg": "yaktool-pdf-mcp",
-   "prev": "PDF organisation as an MCP server: merge, split, compress image-heavy files, unlock passwo",
-   "cur": "PDF work as an MCP server: merge with the bookmarks preserved, split, compress image-heavy"
+   "server": "app.insightsocial/insightsocial",
+   "pkg": "insightsocial",
+   "prev": "Official CLI and MCP server for the InsightSocial API: 930+ public data endpoints across 6",
+   "cur": "Official CLI and MCP server for the InsightSocial API: 1,200+ public data endpoints across"
   },
   {
-   "server": "ai.specstream/specstream",
-   "pkg": "@specstream/mcp",
-   "prev": "SpecStream MCP server, the live web data engine: 2.18B+ verified CSV and Excel datasets ac",
-   "cur": "SpecStream MCP server: 58.9M+ ready B2B datasets across 240 categories ($29/$49/$99/$249 U"
+   "server": "ai.nace/mcp",
+   "pkg": "@nace-ai/mcp",
+   "prev": "Connect any stdio MCP client to Nace's hosted MCP server: Drex decisions, documents and wo",
+   "cur": "Parse scanned PDFs and Office files to Markdown with OCR and tables, extract fields with c"
   },
   {
-   "server": "br.com.picchat/mcp",
-   "pkg": "picchat-mcp",
-   "prev": "Servidor MCP oficial da PicChat \u2014 consultas da conta (t\u00edquetes, contatos, campanhas...) re",
-   "cur": "Servidor MCP oficial do Picchat: opere o WhatsApp oficial da sua empresa pelo ChatGPT, Cla"
-  },
-  {
-   "server": "com.imbawallet/agent-docs",
-   "pkg": "@imba_wallet/agent-mcp-docs",
-   "prev": "Read-only MCP for IMBA prepaid Agent API: Visa prepaid, eSIM, gift-card, and KYT playbooks",
-   "cur": "Read-only Ed25519 MCP server for IMBA prepaid Agent API: virtual Visa/Mastercard prepaid c"
-  },
-  {
-   "server": "com.enconvert/mcp",
-   "pkg": "@enconvert/mcp",
-   "prev": "MCP server for the EnConvert web data and file conversion API: perceive pages (markdown, H",
-   "cur": "Web and file reading for AI agents with a 0-1 render_quality score on every read. MCP serv"
-  },
-  {
-   "server": "dev.craswitch/mcp-server",
-   "pkg": "@craswitch/mcp-server",
+   "server": "co.getcookies/getcookies-mcp",
+   "pkg": "getcookies-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Zero-dependency MCP server for EU CRA Article 14 triage, .cra-vex.json v2 management, ENIS"
-  },
-  {
-   "server": "cc.gifcompressor/gif-compressor",
-   "pkg": "gif-compressor-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Private local GIF inspection and compression tools for MCP clients."
+   "cur": "Official GetCookies MCP server: set up a GDPR/CCPA cookie consent banner from Claude, Curs"
   }
  ]
 }

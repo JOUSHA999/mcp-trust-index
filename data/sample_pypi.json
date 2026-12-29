@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-28T11:54:19Z",
- "universe_declared_pypi": 504,
+ "generated_at": "2026-12-29T11:25:34Z",
+ "universe_declared_pypi": 487,
  "sample": {
-  "n_sampled": 500,
-  "resolved": 500,
+  "n_sampled": 487,
+  "resolved": 487,
   "unresolved": 0,
-  "version_desync": 107,
-  "desync_pct": 21.4,
+  "version_desync": 102,
+  "desync_pct": 20.9,
   "ci95": [
-   18.0,
-   25.2
+   17.6,
+   24.8
   ],
   "extrapolated_desync": [
-   91,
-   127
+   86,
+   121
   ],
-  "description_drift": 68,
+  "description_drift": 66,
   "drift_pct": 13.6
  },
  "examples_drift": [
@@ -30,18 +30,6 @@
    "pkg": "mcparmory-google-drive",
    "prev": "MCP server for Google Drive",
    "cur": "Manage files, folders, permissions, and collaborative content in Google Drive"
-  },
-  {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
-  },
-  {
-   "server": "co.genmagic/genmagic-mcp",
-   "pkg": "genmagic-mcp",
-   "prev": "Official Python MCP server (uvx genmagic-mcp) for GenMagic: give Claude Desktop, Cursor, W",
-   "cur": "Video and image generation MCP server for Claude Code, Claude Desktop, Cursor and Windsurf"
   },
   {
    "server": "ai.hashgrid/sdk",
@@ -62,12 +50,6 @@
    "cur": "MCP server for the LuftFly Data API: NOTAMs by airport, FIR, radius or along a route betwe"
   },
   {
-   "server": "dev.cotlet/peopleperhour",
-   "pkg": "peopleperhour-api-mcp",
-   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
-   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
-  },
-  {
    "server": "com.kashrock/kashrock-mcp",
    "pkg": "kashrock-mcp",
    "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
@@ -78,6 +60,24 @@
    "pkg": "dataxapi-mcp",
    "prev": "DataXAPI's MCP server on stdio: public data from Douyin, Xiaohongshu (RedNote), WeChat Off",
    "cur": "DataXAPI \u672c\u5730 MCP \u6865\uff0c\u8fde\u63a5\u8fdc\u7a0b\u670d\u52a1\u67e5\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001\u516c\u4f17\u53f7\u3001\u89c6\u9891\u53f7\u3001TikTok\u3001X \u548c\u7535\u5546\u6570\u636e\u3001AI \u56de\u7b54\u4e0e\u5f15\u7528\u3001\u641c\u7d22\u3001SEO\u3001\u5e94\u7528\u8bc4\u4ef7\u3001\u62db\u8058\u623f\u4ea7\uff0c\u652f\u6301\u751f\u56fe\u548c\u751f\u89c6\u9891\u4efb"
+  },
+  {
+   "server": "cc.operandi/operandi",
+   "pkg": "operandi-mcp",
+   "prev": "MCP server \u2014 let any LLM agent identify an appliance and pull its grounded, safety-checked",
+   "cur": "Read-only appliance manual lookup over MCP. Find exact models, search page text and follow"
+  },
+  {
+   "server": "dev.ithz/ithz-mcp",
+   "pkg": "ithz-mcp",
+   "prev": "Local-first deterministic project memory for AI coding agents and MCP workflows.",
+   "cur": "Local project memory for MCP clients with versioned receipts, evidence retrieval and revie"
+  },
+  {
+   "server": "ai.nauro/nauro",
+   "pkg": "nauro",
+   "prev": "Decision system for software built with AI. Keep your project's direction in human hands a",
+   "cur": "Help coding agents build what you decided. Keep your project's direction in human hands as"
   }
  ]
 }

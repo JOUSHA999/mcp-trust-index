@@ -1,35 +1,29 @@
 {
- "generated_at": "2026-12-29T11:25:34Z",
- "universe_declared_pypi": 487,
+ "generated_at": "2026-12-30T11:04:28Z",
+ "universe_declared_pypi": 482,
  "sample": {
-  "n_sampled": 487,
-  "resolved": 487,
+  "n_sampled": 482,
+  "resolved": 482,
   "unresolved": 0,
-  "version_desync": 102,
-  "desync_pct": 20.9,
+  "version_desync": 101,
+  "desync_pct": 21.0,
   "ci95": [
    17.6,
    24.8
   ],
   "extrapolated_desync": [
-   86,
-   121
+   85,
+   120
   ],
-  "description_drift": 66,
-  "drift_pct": 13.6
+  "description_drift": 57,
+  "drift_pct": 11.8
  },
  "examples_drift": [
   {
-   "server": "com.browser-use/browser-use",
-   "pkg": "browser-use",
-   "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
-   "cur": "Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cl"
-  },
-  {
-   "server": "com.mcparmory/google-drive",
-   "pkg": "mcparmory-google-drive",
-   "prev": "MCP server for Google Drive",
-   "cur": "Manage files, folders, permissions, and collaborative content in Google Drive"
+   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
+   "pkg": "veles-finance-mcp",
+   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
+   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
   },
   {
    "server": "ai.hashgrid/sdk",
@@ -38,28 +32,10 @@
    "cur": "Client for Hashgrid DNA, a search engine that learns from your grades."
   },
   {
-   "server": "com.facts402/facts402-mcp",
-   "pkg": "facts402-mcp",
-   "prev": "MCP server: pay-per-call fact checks for AI agents (IBAN, EU VAT, OFAC sanctions, LEI, pho",
-   "cur": "MCP server: find the right paid x402 API for a task, plus pay-per-call fact checks for AI "
-  },
-  {
-   "server": "com.nanxor/luftfly-mcp",
-   "pkg": "luftfly-mcp",
-   "prev": "MCP server for the LuftFly Data API: airports, heliports and airstrips, weather, NOTAMs, f",
-   "cur": "MCP server for the LuftFly Data API: NOTAMs by airport, FIR, radius or along a route betwe"
-  },
-  {
-   "server": "com.kashrock/kashrock-mcp",
-   "pkg": "kashrock-mcp",
-   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
-   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
-  },
-  {
-   "server": "com.dataxapi/mcp",
-   "pkg": "dataxapi-mcp",
-   "prev": "DataXAPI's MCP server on stdio: public data from Douyin, Xiaohongshu (RedNote), WeChat Off",
-   "cur": "DataXAPI \u672c\u5730 MCP \u6865\uff0c\u8fde\u63a5\u8fdc\u7a0b\u670d\u52a1\u67e5\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001\u516c\u4f17\u53f7\u3001\u89c6\u9891\u53f7\u3001TikTok\u3001X \u548c\u7535\u5546\u6570\u636e\u3001AI \u56de\u7b54\u4e0e\u5f15\u7528\u3001\u641c\u7d22\u3001SEO\u3001\u5e94\u7528\u8bc4\u4ef7\u3001\u62db\u8058\u623f\u4ea7\uff0c\u652f\u6301\u751f\u56fe\u548c\u751f\u89c6\u9891\u4efb"
+   "server": "com.jidoseal/jidoseal-mcp",
+   "pkg": "jidoseal-mcp",
+   "prev": "Local check of a folder of markdown against OKF v0.2 frontmatter tiers \u2014 an MCP server for",
+   "cur": "Local check of a folder of markdown against OKF v0.2 and v0.3 and its frontmatter tiers \u2014 "
   },
   {
    "server": "cc.operandi/operandi",
@@ -68,16 +44,40 @@
    "cur": "Read-only appliance manual lookup over MCP. Find exact models, search page text and follow"
   },
   {
-   "server": "dev.ithz/ithz-mcp",
-   "pkg": "ithz-mcp",
-   "prev": "Local-first deterministic project memory for AI coding agents and MCP workflows.",
-   "cur": "Local project memory for MCP clients with versioned receipts, evidence retrieval and revie"
+   "server": "com.kiprio/kiprio-mcp",
+   "pkg": "kiprio-mcp",
+   "prev": "MCP server giving AI agents 23 API tools: email validation, DNS/WHOIS, SSL inspection, web",
+   "cur": "MCP server giving AI agents 27 API tools: email/phone validation, geocoding, timezone conv"
+  },
+  {
+   "server": "com.browser-use/browser-use",
+   "pkg": "browser-use",
+   "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
+   "cur": "Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cl"
+  },
+  {
+   "server": "com.oxfordledge/oxford-ledge",
+   "pkg": "oxford-ledge-mcp",
+   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
+   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
   },
   {
    "server": "ai.nauro/nauro",
    "pkg": "nauro",
    "prev": "Decision system for software built with AI. Keep your project's direction in human hands a",
    "cur": "Help coding agents build what you decided. Keep your project's direction in human hands as"
+  },
+  {
+   "server": "ai.starithm/toolkit",
+   "pkg": "starithm-toolkit",
+   "prev": "Open-source analysis tools and a local MCP server for transient astronomy: light-curve and",
+   "cur": "Open-source analysis tools and a local MCP server for transient astronomy: light-curve and"
+  },
+  {
+   "server": "com.undercurrentholdings/aegis",
+   "pkg": "aegis-governance",
+   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
+   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
   }
  ]
 }

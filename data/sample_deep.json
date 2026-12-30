@@ -1,95 +1,95 @@
 {
- "generated_at": "2026-12-29T11:25:26Z",
- "universe_declared_github_repos": 11896,
- "universe_declared_npm_packages": 2430,
+ "generated_at": "2026-12-30T11:04:25Z",
+ "universe_declared_github_repos": 11718,
+ "universe_declared_npm_packages": 2404,
  "github_sample": {
   "n": 1200,
-  "dead": 208,
-  "dead_pct": 17.3,
+  "dead": 190,
+  "dead_pct": 15.8,
   "ci95": [
-   15.3,
-   19.6
+   13.9,
+   18.0
   ],
-  "archived": 4,
-  "no_license": 144,
+  "archived": 7,
+  "no_license": 138,
   "stale_365d": 10,
   "extrapolated_dead": [
-   1820,
-   2332
+   1629,
+   2109
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 172,
-  "desync_pct": 21.5,
+  "version_desync": 182,
+  "desync_pct": 22.8,
   "ci95": [
-   18.8,
-   24.5
+   20.0,
+   25.8
   ],
-  "description_drift": 179,
-  "drift_pct": 22.4,
-  "desc_mismatch_vs_registry": 738,
-  "mismatch_pct": 92.2,
+  "description_drift": 173,
+  "drift_pct": 21.6,
+  "desc_mismatch_vs_registry": 735,
+  "mismatch_pct": 91.9,
   "extrapolated_desync": [
-   457,
-   595
+   481,
+   620
   ]
  },
  "examples_dead_repo": [
-  "geoffsdesk/web",
-  "eventhorizonfuture/sobertennessee-",
-  "InfoLang-Inc/infolang-services",
   "ee324/a2awire",
+  "eventhorizonfuture/soberlouisiana",
   "skvcool-rgb/BoundaryAI",
-  "MadDegenOG/solsnap-mcp",
-  "mayleaf/chillerquote",
-  "NicoLeblanc/andiamo",
-  "mayleaf/reviewgap",
-  "hbroek/lgg-claude",
   "ee324/a2awire",
-  "williamisnotdefined/chatbud",
-  "mayleaf/lockquote",
+  "nokhiz/depfeed",
+  "developermcconnected/lightrez",
+  "eliu243/oura-mcp-server",
+  "HifdhQ/hifdhq-mcp",
   "Radarbg/radar-mcp-server",
-  "altshulerfamilyholdings/mcp-servers"
+  "thinkchainai/mcp",
+  "kaidos1111/paran-regulatory-mcp",
+  "naso/ui.fabio.cv",
+  "rwkaspar/dealmonitor",
+  "ee324/a2awire",
+  "SpiderIQ/SpiderIQ"
  ],
  "examples_drift": [
   {
-   "server": "com.decionis/commerce-gate",
-   "pkg": "@decionis/commerce",
-   "prev": "Commerce Gate MCP with eleven commerce-action preflights (seven published plus four unrele",
-   "cur": "Commerce Gate MCP provides eleven commerce-action preflights, D365 authorization, and poli"
-  },
-  {
-   "server": "com.homecoverhq/rates-index",
-   "pkg": "@ellul-estate/homecoverhq-com-rates-index-mcp",
-   "prev": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2",
-   "cur": "HomeCover HQ: the average annual renters insurance premium, read from renter households (2"
-  },
-  {
-   "server": "com.goautolane/courier",
-   "pkg": "@autolane/courier-mcp",
-   "prev": "Autolane Courier MCP for agents on any machine: a local stdio server that links through th",
-   "cur": "Courier by Autolane MCP for agents on any machine: a local stdio server that links through"
-  },
-  {
-   "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
-   "pkg": "crypto-swap-no-kyc-mcp",
-   "prev": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std",
-   "cur": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std"
-  },
-  {
-   "server": "com.leaperdata/mcp-server",
-   "pkg": "@leaperdata/mcp-server",
+   "server": "com.woolii/wooliiporter-logistics",
+   "pkg": "@wooliiporter/mcp-server",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Leaper MCP server. Inspect Shopify CSV headers offline, or connect a staff token to run im"
+   "cur": "WooliiPorter MCP server v2.0 \u2014 dual-mode Streamable HTTP remote bridge (https://api.woolii"
   },
   {
-   "server": "com.getplantain/plantain-mcp",
-   "pkg": "plantain-mcp",
+   "server": "ai.snowsure/snow",
+   "pkg": "snowsure-mcp-server",
+   "prev": "MCP server for ski resort snow: real-time powder rankings, 14-day forecasts, 500+ resorts ",
+   "cur": "MCP stdio bridge to SnowSure hosted server \u2014 full tool surface (ask_snowdata, get_destinat"
+  },
+  {
+   "server": "com.hedwigai/hedwigai",
+   "pkg": "hedwigai",
+   "prev": "The hedwigai MCP server for clients that run servers as local commands: cited data on comp",
+   "cur": "Notes your AI assistants share: Claude, Codex and Cursor save the decisions, figures and n"
+  },
+  {
+   "server": "ai.vidofy/mcp",
+   "pkg": "@vidofy/mcp",
+   "prev": "MCP server for Vidofy \u2014 generate video, images, audio and speech from Claude, ChatGPT, Cur",
+   "cur": "MCP server for Vidofy \u2014 generate video, images, audio and speech from Claude, ChatGPT, Cur"
+  },
+  {
+   "server": "app.yourcompanyos/discovery",
+   "pkg": "yourcompanyos-discovery-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Plantain: generate Nano Banana 2.1 images and short video clips with sound "
+   "cur": "Public read-only Model Context Protocol (MCP) discovery server for Match-AI B.V., Your Com"
+  },
+  {
+   "server": "com.certpie/mcp",
+   "pkg": "@certpie/mcp-server",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for CertPie: generate and verify certificates from your AI assistant. Needs a C"
   },
   {
    "server": "com.getmcpads/snapchat-ads",
@@ -98,10 +98,10 @@
    "cur": "Snapchat Ads MCP server: 21 read tools, 28 opt-in preview-first writes."
   },
   {
-   "server": "app.insightsocial/insightsocial",
-   "pkg": "insightsocial",
-   "prev": "Official CLI and MCP server for the InsightSocial API: 930+ public data endpoints across 6",
-   "cur": "Official CLI and MCP server for the InsightSocial API: 1,200+ public data endpoints across"
+   "server": "com.getmcpads/google-ads",
+   "pkg": "@getmcpads/google-ads-mcp-server",
+   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
+   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
   },
   {
    "server": "ai.nace/mcp",
@@ -110,10 +110,10 @@
    "cur": "Parse scanned PDFs and Office files to Markdown with OCR and tables, extract fields with c"
   },
   {
-   "server": "co.getcookies/getcookies-mcp",
-   "pkg": "getcookies-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Official GetCookies MCP server: set up a GDPR/CCPA cookie consent banner from Claude, Curs"
+   "server": "co.fictura/mcp",
+   "pkg": "@fictura/mcp",
+   "prev": "Fictura MCP server for coding agents \u2014 read your app's paywalls, funnel, experiments, erro",
+   "cur": "Fictura MCP server for AI agents \u2014 read your app's paywalls, funnel, experiments, attribut"
   }
  ]
 }

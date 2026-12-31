@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-30T11:04:28Z",
+ "generated_at": "2026-12-31T11:21:00Z",
  "universe_declared_pypi": 482,
  "sample": {
   "n_sampled": 482,
   "resolved": 482,
   "unresolved": 0,
-  "version_desync": 101,
-  "desync_pct": 21.0,
+  "version_desync": 98,
+  "desync_pct": 20.3,
   "ci95": [
-   17.6,
-   24.8
+   17.0,
+   24.2
   ],
   "extrapolated_desync": [
-   85,
-   120
+   82,
+   117
   ],
-  "description_drift": 57,
-  "drift_pct": 11.8
+  "description_drift": 55,
+  "drift_pct": 11.4
  },
  "examples_drift": [
   {
-   "server": "dev.fly.veles-finance-gateway/veles-finance-mcp",
-   "pkg": "veles-finance-mcp",
-   "prev": "MCP server for Veles Finance Agent \u2014 AI-powered financial analysis via x402 micropayments ",
-   "cur": "Veles Finance Agent MCP server \u2014 institutional DD reports for Claude Desktop, Cursor, Wind"
+   "server": "co.apillow/zillow",
+   "pkg": "apillow-mcp",
+   "prev": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric",
+   "cur": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric"
   },
   {
    "server": "ai.hashgrid/sdk",
@@ -32,10 +32,22 @@
    "cur": "Client for Hashgrid DNA, a search engine that learns from your grades."
   },
   {
-   "server": "com.jidoseal/jidoseal-mcp",
-   "pkg": "jidoseal-mcp",
-   "prev": "Local check of a folder of markdown against OKF v0.2 frontmatter tiers \u2014 an MCP server for",
-   "cur": "Local check of a folder of markdown against OKF v0.2 and v0.3 and its frontmatter tiers \u2014 "
+   "server": "com.dataxapi/mcp",
+   "pkg": "dataxapi-mcp",
+   "prev": "DataXAPI's MCP server on stdio: public data from Douyin, Xiaohongshu (RedNote), WeChat Off",
+   "cur": "DataXAPI \u672c\u5730 MCP \u6865\uff0c\u8fde\u63a5\u8fdc\u7a0b\u670d\u52a1\u67e5\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001\u516c\u4f17\u53f7\u3001\u89c6\u9891\u53f7\u3001TikTok\u3001X \u548c\u7535\u5546\u6570\u636e\u3001AI \u56de\u7b54\u4e0e\u5f15\u7528\u3001\u641c\u7d22\u3001SEO\u3001\u5e94\u7528\u8bc4\u4ef7\u3001\u62db\u8058\u623f\u4ea7\uff0c\u652f\u6301\u751f\u56fe\u548c\u751f\u89c6\u9891\u4efb"
+  },
+  {
+   "server": "com.hasdata/glassdoor",
+   "pkg": "hasdata-glassdoor-mcp",
+   "prev": "MCP server for Glassdoor through HasData's hosted API. 1,000 free credits every month.",
+   "cur": "MCP server for Glassdoor jobs, salaries and employee reviews through HasData's hosted API."
+  },
+  {
+   "server": "com.quantworlds.api/quantworlds",
+   "pkg": "quantworlds-mcp",
+   "prev": "MCP client for the QuantWorlds verification API.",
+   "cur": "Local deterministic quantitative finance MCP server for options pricing, signal backtestin"
   },
   {
    "server": "cc.operandi/operandi",
@@ -44,40 +56,28 @@
    "cur": "Read-only appliance manual lookup over MCP. Find exact models, search page text and follow"
   },
   {
-   "server": "com.kiprio/kiprio-mcp",
-   "pkg": "kiprio-mcp",
-   "prev": "MCP server giving AI agents 23 API tools: email validation, DNS/WHOIS, SSL inspection, web",
-   "cur": "MCP server giving AI agents 27 API tools: email/phone validation, geocoding, timezone conv"
+   "server": "dev.cotlet/peopleperhour",
+   "pkg": "peopleperhour-api-mcp",
+   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
+   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
   },
   {
-   "server": "com.browser-use/browser-use",
-   "pkg": "browser-use",
-   "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
-   "cur": "Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cl"
+   "server": "com.kashrock/kashrock-mcp",
+   "pkg": "kashrock-mcp",
+   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
+   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
   },
   {
-   "server": "com.oxfordledge/oxford-ledge",
-   "pkg": "oxford-ledge-mcp",
-   "prev": "MCP server for Oxford Ledge \u2014 29 tools built on U.S.-government public data (SEC EDGAR, FR",
-   "cur": "MCP server for SEC EDGAR filings, XBRL fundamentals, 13F holdings, Form 4 insider trades, "
+   "server": "com.macaroonnetwork/mcp-server",
+   "pkg": "macaroonnetwork-mcp",
+   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
+   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
   },
   {
    "server": "ai.nauro/nauro",
    "pkg": "nauro",
    "prev": "Decision system for software built with AI. Keep your project's direction in human hands a",
    "cur": "Help coding agents build what you decided. Keep your project's direction in human hands as"
-  },
-  {
-   "server": "ai.starithm/toolkit",
-   "pkg": "starithm-toolkit",
-   "prev": "Open-source analysis tools and a local MCP server for transient astronomy: light-curve and",
-   "cur": "Open-source analysis tools and a local MCP server for transient astronomy: light-curve and"
-  },
-  {
-   "server": "com.undercurrentholdings/aegis",
-   "pkg": "aegis-governance",
-   "prev": "Quantitative AI governance \u2014 works immediately, no signup required. 10 free evaluations/da",
-   "cur": "AEGIS governance Python client, async client, and local MCP server. The hosted evaluation "
   }
  ]
 }

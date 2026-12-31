@@ -1,119 +1,119 @@
 {
- "generated_at": "2026-12-30T11:04:25Z",
- "universe_declared_github_repos": 11718,
- "universe_declared_npm_packages": 2404,
+ "generated_at": "2026-12-31T11:20:54Z",
+ "universe_declared_github_repos": 11724,
+ "universe_declared_npm_packages": 2372,
  "github_sample": {
   "n": 1200,
-  "dead": 190,
-  "dead_pct": 15.8,
+  "dead": 193,
+  "dead_pct": 16.1,
   "ci95": [
-   13.9,
-   18.0
+   14.1,
+   18.3
   ],
   "archived": 7,
   "no_license": 138,
-  "stale_365d": 10,
+  "stale_365d": 7,
   "extrapolated_dead": [
-   1629,
-   2109
+   1653,
+   2145
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 182,
-  "desync_pct": 22.8,
+  "version_desync": 178,
+  "desync_pct": 22.2,
   "ci95": [
-   20.0,
-   25.8
+   19.5,
+   25.3
   ],
-  "description_drift": 173,
-  "drift_pct": 21.6,
-  "desc_mismatch_vs_registry": 735,
-  "mismatch_pct": 91.9,
+  "description_drift": 185,
+  "drift_pct": 23.1,
+  "desc_mismatch_vs_registry": 742,
+  "mismatch_pct": 92.8,
   "extrapolated_desync": [
-   481,
-   620
+   463,
+   600
   ]
  },
  "examples_dead_repo": [
+  "b1tw0rker/seofuxx",
+  "elCanosail/notamet",
   "ee324/a2awire",
-  "eventhorizonfuture/soberlouisiana",
-  "skvcool-rgb/BoundaryAI",
   "ee324/a2awire",
-  "nokhiz/depfeed",
-  "developermcconnected/lightrez",
+  "theluckystrike/mcp-servers",
+  "forge-treasury/forge-cursor-plugin",
   "eliu243/oura-mcp-server",
-  "HifdhQ/hifdhq-mcp",
-  "Radarbg/radar-mcp-server",
-  "thinkchainai/mcp",
-  "kaidos1111/paran-regulatory-mcp",
-  "naso/ui.fabio.cv",
-  "rwkaspar/dealmonitor",
   "ee324/a2awire",
+  "brentgilmore/superforms-v2",
+  "Radarbg/radar-mcp-server",
+  "Radarbg/radar-mcp-server",
+  "kaidos1111/paran-regulatory-mcp",
+  "robertoyanguas-ops/assay",
+  "jekaterinavaivade-del/tovrek",
   "SpiderIQ/SpiderIQ"
  ],
  "examples_drift": [
   {
-   "server": "com.woolii/wooliiporter-logistics",
-   "pkg": "@wooliiporter/mcp-server",
+   "server": "ai.snapdiff/mcp",
+   "pkg": "@corralimited/snapdiff-mcp",
+   "prev": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect",
+   "cur": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect"
+  },
+  {
+   "server": "com.hayakit/calculators",
+   "pkg": "hayakit-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "WooliiPorter MCP server v2.0 \u2014 dual-mode Streamable HTTP remote bridge (https://api.woolii"
+   "cur": "Offline Japanese/Taiwan era, craft, booklet imposition, camping, and cassette calculators "
   },
   {
-   "server": "ai.snowsure/snow",
-   "pkg": "snowsure-mcp-server",
-   "prev": "MCP server for ski resort snow: real-time powder rankings, 14-day forecasts, 500+ resorts ",
-   "cur": "MCP stdio bridge to SnowSure hosted server \u2014 full tool surface (ask_snowdata, get_destinat"
+   "server": "app.ymove/exercise-api",
+   "pkg": "ymove-exercise-mcp",
+   "prev": "MCP server for the YMove Exercise Video API - use 1,413+ HD exercise videos, workout gener",
+   "cur": "MCP server for the YMove Exercise Video API - use 2,005+ HD exercise videos, workout gener"
   },
   {
-   "server": "com.hedwigai/hedwigai",
-   "pkg": "hedwigai",
-   "prev": "The hedwigai MCP server for clients that run servers as local commands: cited data on comp",
-   "cur": "Notes your AI assistants share: Claude, Codex and Cursor save the decisions, figures and n"
-  },
-  {
-   "server": "ai.vidofy/mcp",
-   "pkg": "@vidofy/mcp",
-   "prev": "MCP server for Vidofy \u2014 generate video, images, audio and speech from Claude, ChatGPT, Cur",
-   "cur": "MCP server for Vidofy \u2014 generate video, images, audio and speech from Claude, ChatGPT, Cur"
-  },
-  {
-   "server": "app.yourcompanyos/discovery",
-   "pkg": "yourcompanyos-discovery-mcp",
+   "server": "com.huntapi/mcp",
+   "pkg": "@huntapi/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Public read-only Model Context Protocol (MCP) discovery server for Match-AI B.V., Your Com"
+   "cur": "HuntAPI MCP server: Download video and audio from public media URLs, or extract their meta"
   },
   {
-   "server": "com.certpie/mcp",
-   "pkg": "@certpie/mcp-server",
+   "server": "cz.postbot/postbot",
+   "pkg": "@postbotcz/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for CertPie: generate and verify certificates from your AI assistant. Needs a C"
+   "cur": "Self-hosted Postbot MCP server \u2014 let an AI agent mail real paper letters in the Czech Repu"
   },
   {
-   "server": "com.getmcpads/snapchat-ads",
-   "pkg": "@getmcpads/snapchat-ads-mcp-server",
-   "prev": "Snapchat Ads MCP server: 21 read tools, 25 opt-in preview-first writes.",
-   "cur": "Snapchat Ads MCP server: 21 read tools, 28 opt-in preview-first writes."
+   "server": "com.kontoxl/kontoxl",
+   "pkg": "kontoxl-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "KontoXL local tools: MCP server for AI assistants, command line and local HTTP API to read"
   },
   {
-   "server": "com.getmcpads/google-ads",
-   "pkg": "@getmcpads/google-ads-mcp-server",
-   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
-   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
+   "server": "com.checkleaked/whatsapp-data",
+   "pkg": "whatsapp-data-sdk",
+   "prev": "TypeScript SDK for the WhatsApp Data API (checkleaked.cc / RapidAPI): profile info, phone ",
+   "cur": "TypeScript SDK and local MCP server for the WhatsApp Data API (checkleaked.cc / RapidAPI):"
   },
   {
-   "server": "ai.nace/mcp",
-   "pkg": "@nace-ai/mcp",
-   "prev": "Connect any stdio MCP client to Nace's hosted MCP server: Drex decisions, documents and wo",
-   "cur": "Parse scanned PDFs and Office files to Markdown with OCR and tables, extract fields with c"
+   "server": "com.hasdata/facebook",
+   "pkg": "@hasdata/facebook-mcp",
+   "prev": "MCP server for Facebook through HasData's hosted API: a public page or profile by handle w",
+   "cur": "MCP server for Facebook through HasData's hosted API: a public page or profile by handle w"
   },
   {
-   "server": "co.fictura/mcp",
-   "pkg": "@fictura/mcp",
-   "prev": "Fictura MCP server for coding agents \u2014 read your app's paywalls, funnel, experiments, erro",
-   "cur": "Fictura MCP server for AI agents \u2014 read your app's paywalls, funnel, experiments, attribut"
+   "server": "com.getmcpads/meta-ads",
+   "pkg": "@getmcpads/meta-ads-mcp-server",
+   "prev": "Meta Ads MCP server: 42 read tools, 24 opt-in preview-first writes.",
+   "cur": "Meta Ads MCP server: 60 read tools, 56 opt-in preview-first writes."
+  },
+  {
+   "server": "com.fidalon/core-spend",
+   "pkg": "fidalon-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Fidalon Core stdio MCP server for simulated spending checks and expense reports. No money "
   }
  ]
 }

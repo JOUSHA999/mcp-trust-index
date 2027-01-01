@@ -1,29 +1,41 @@
 {
- "generated_at": "2026-12-31T11:21:00Z",
- "universe_declared_pypi": 482,
+ "generated_at": "2027-01-01T11:28:09Z",
+ "universe_declared_pypi": 472,
  "sample": {
-  "n_sampled": 482,
-  "resolved": 482,
+  "n_sampled": 472,
+  "resolved": 472,
   "unresolved": 0,
-  "version_desync": 98,
-  "desync_pct": 20.3,
+  "version_desync": 90,
+  "desync_pct": 19.1,
   "ci95": [
-   17.0,
-   24.2
+   15.8,
+   22.9
   ],
   "extrapolated_desync": [
-   82,
-   117
+   75,
+   108
   ],
-  "description_drift": 55,
-  "drift_pct": 11.4
+  "description_drift": 51,
+  "drift_pct": 10.8
  },
  "examples_drift": [
   {
-   "server": "co.apillow/zillow",
-   "pkg": "apillow-mcp",
-   "prev": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric",
-   "cur": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric"
+   "server": "com.engineeringcorpus/engineering-corpus",
+   "pkg": "engineering-corpus",
+   "prev": "Placeholder for engineering-corpus; version 0.1 is not out yet.",
+   "cur": "Research agents that study how open-source projects solved your problem and cite every sou"
+  },
+  {
+   "server": "com.nanxor/luftfly-mcp",
+   "pkg": "luftfly-mcp",
+   "prev": "MCP server for the LuftFly Data API: airports, heliports and airstrips, weather, NOTAMs, f",
+   "cur": "MCP server for the LuftFly Data API: NOTAMs by airport, FIR, radius or along a route betwe"
+  },
+  {
+   "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
+   "pkg": "crypto-swap-no-kyc-mcp",
+   "prev": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std",
+   "cur": "No KYC crypto swap for AI agents: any pair among 600+ coins and tokens on 69 networks. Std"
   },
   {
    "server": "ai.hashgrid/sdk",
@@ -32,52 +44,40 @@
    "cur": "Client for Hashgrid DNA, a search engine that learns from your grades."
   },
   {
-   "server": "com.dataxapi/mcp",
-   "pkg": "dataxapi-mcp",
-   "prev": "DataXAPI's MCP server on stdio: public data from Douyin, Xiaohongshu (RedNote), WeChat Off",
-   "cur": "DataXAPI \u672c\u5730 MCP \u6865\uff0c\u8fde\u63a5\u8fdc\u7a0b\u670d\u52a1\u67e5\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001\u516c\u4f17\u53f7\u3001\u89c6\u9891\u53f7\u3001TikTok\u3001X \u548c\u7535\u5546\u6570\u636e\u3001AI \u56de\u7b54\u4e0e\u5f15\u7528\u3001\u641c\u7d22\u3001SEO\u3001\u5e94\u7528\u8bc4\u4ef7\u3001\u62db\u8058\u623f\u4ea7\uff0c\u652f\u6301\u751f\u56fe\u548c\u751f\u89c6\u9891\u4efb"
+   "server": "com.plainkitbin/plainkitbin-statements",
+   "pkg": "plainkitbin-statements",
+   "prev": "Free offline converter: MT940, camt.053, BAI2, CODA, Norma 43, OFX to CSV, hledger or bean",
+   "cur": "MT940, camt.053, BAI2, OFX, CODA and Norma 43 bank statements to CSV for a spreadsheet pro"
   },
   {
-   "server": "com.hasdata/glassdoor",
-   "pkg": "hasdata-glassdoor-mcp",
-   "prev": "MCP server for Glassdoor through HasData's hosted API. 1,000 free credits every month.",
-   "cur": "MCP server for Glassdoor jobs, salaries and employee reviews through HasData's hosted API."
+   "server": "com.browser-use/browser-use",
+   "pkg": "browser-use",
+   "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
+   "cur": "Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cl"
   },
   {
-   "server": "com.quantworlds.api/quantworlds",
-   "pkg": "quantworlds-mcp",
-   "prev": "MCP client for the QuantWorlds verification API.",
-   "cur": "Local deterministic quantitative finance MCP server for options pricing, signal backtestin"
-  },
-  {
-   "server": "cc.operandi/operandi",
-   "pkg": "operandi-mcp",
-   "prev": "MCP server \u2014 let any LLM agent identify an appliance and pull its grounded, safety-checked",
-   "cur": "Read-only appliance manual lookup over MCP. Find exact models, search page text and follow"
-  },
-  {
-   "server": "dev.cotlet/peopleperhour",
-   "pkg": "peopleperhour-api-mcp",
-   "prev": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Noncommercial use",
-   "cur": "Self-hosted PeoplePerHour API and MCP server on your own Chrome session. Use PeoplePerHour"
-  },
-  {
-   "server": "com.kashrock/kashrock-mcp",
-   "pkg": "kashrock-mcp",
-   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
-   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
-  },
-  {
-   "server": "com.macaroonnetwork/mcp-server",
-   "pkg": "macaroonnetwork-mcp",
-   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
-   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
+   "server": "com.memgraph/mcp-memgraph",
+   "pkg": "mcp-memgraph",
+   "prev": "MCP integration and utilities for Memgraph MCP server",
+   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
   },
   {
    "server": "ai.nauro/nauro",
    "pkg": "nauro",
    "prev": "Decision system for software built with AI. Keep your project's direction in human hands a",
    "cur": "Help coding agents build what you decided. Keep your project's direction in human hands as"
+  },
+  {
+   "server": "ai.sugra/api-mcp",
+   "pkg": "sugra-api-mcp",
+   "prev": "Connect AI agents to primary sources - markets, macro, entities, news, network, earth and ",
+   "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
+  },
+  {
+   "server": "com.scento/perfume-api",
+   "pkg": "scento-perfume-api",
+   "prev": "Scento Perfume API: a free perfume and fragrance API and MCP server over Scento's verified",
+   "cur": "Free perfume API and perfume MCP server: 1,500+ perfumes, 160+ houses, 400+ raw materials "
   }
  ]
 }

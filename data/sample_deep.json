@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T11:20:54Z",
- "universe_declared_github_repos": 11724,
- "universe_declared_npm_packages": 2372,
+ "generated_at": "2027-01-01T11:28:00Z",
+ "universe_declared_github_repos": 11659,
+ "universe_declared_npm_packages": 2368,
  "github_sample": {
   "n": 1200,
   "dead": 193,
@@ -10,110 +10,110 @@
    14.1,
    18.3
   ],
-  "archived": 7,
-  "no_license": 138,
-  "stale_365d": 7,
+  "archived": 5,
+  "no_license": 126,
+  "stale_365d": 11,
   "extrapolated_dead": [
-   1653,
-   2145
+   1644,
+   2134
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 178,
-  "desync_pct": 22.2,
+  "version_desync": 186,
+  "desync_pct": 23.2,
   "ci95": [
-   19.5,
-   25.3
+   20.5,
+   26.3
   ],
-  "description_drift": 185,
-  "drift_pct": 23.1,
-  "desc_mismatch_vs_registry": 742,
-  "mismatch_pct": 92.8,
+  "description_drift": 167,
+  "drift_pct": 20.9,
+  "desc_mismatch_vs_registry": 734,
+  "mismatch_pct": 91.8,
   "extrapolated_desync": [
-   463,
-   600
+   485,
+   623
   ]
  },
  "examples_dead_repo": [
-  "b1tw0rker/seofuxx",
-  "elCanosail/notamet",
   "ee324/a2awire",
   "ee324/a2awire",
-  "theluckystrike/mcp-servers",
-  "forge-treasury/forge-cursor-plugin",
-  "eliu243/oura-mcp-server",
+  "clpi/clp-mcp",
   "ee324/a2awire",
-  "brentgilmore/superforms-v2",
+  "rambov1/sivut-x402-public-data",
   "Radarbg/radar-mcp-server",
-  "Radarbg/radar-mcp-server",
+  "Youismw/quickcoderhub-web",
   "kaidos1111/paran-regulatory-mcp",
-  "robertoyanguas-ops/assay",
-  "jekaterinavaivade-del/tovrek",
-  "SpiderIQ/SpiderIQ"
+  "tokcloner/tokcloner",
+  "marcus160365/numbru-mcp-server",
+  "ee324/a2awire",
+  "ee324/a2awire",
+  "bleep-team/bleep",
+  "lateos-ai/website",
+  "ellelion/themeaningofnumbers"
  ],
  "examples_drift": [
   {
-   "server": "ai.snapdiff/mcp",
-   "pkg": "@corralimited/snapdiff-mcp",
-   "prev": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect",
-   "cur": "Standalone MCP server for SnapDiff. Exposes visual-diff, screenshot capture, change detect"
+   "server": "com.getmcpads/tiktok-ads",
+   "pkg": "@getmcpads/tiktok-ads-mcp-server",
+   "prev": "TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.",
+   "cur": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes."
   },
   {
-   "server": "com.hayakit/calculators",
-   "pkg": "hayakit-mcp",
+   "server": "com.dustforge/demipass",
+   "pkg": "demipass",
+   "prev": "Secrets management for LLM sessions. Keep credentials out of context windows.",
+   "cur": "DemiPass is no longer distributed on npm. See https://demipass.com"
+  },
+  {
+   "server": "care.nove/nove",
+   "pkg": "nove-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Offline Japanese/Taiwan era, craft, booklet imposition, camping, and cassette calculators "
+   "cur": "MCP server for Nove (nove.care): pregnancy week by week, due date calculator and search, o"
   },
   {
-   "server": "app.ymove/exercise-api",
-   "pkg": "ymove-exercise-mcp",
-   "prev": "MCP server for the YMove Exercise Video API - use 1,413+ HD exercise videos, workout gener",
-   "cur": "MCP server for the YMove Exercise Video API - use 2,005+ HD exercise videos, workout gener"
-  },
-  {
-   "server": "com.huntapi/mcp",
-   "pkg": "@huntapi/mcp",
+   "server": "com.klakix/mcp",
+   "pkg": "klakix-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "HuntAPI MCP server: Download video and audio from public media URLs, or extract their meta"
+   "cur": "Klakix MCP server for Claude Desktop and any stdio MCP client: generate AI videos, images,"
   },
   {
-   "server": "cz.postbot/postbot",
-   "pkg": "@postbotcz/mcp",
+   "server": "com.chartquery/mcp",
+   "pkg": "@chartquery/mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Self-hosted Postbot MCP server \u2014 let an AI agent mail real paper letters in the Czech Repu"
+   "cur": "ChartQuery MCP server: Generate chart images, diagrams, barcodes, QR codes and thermal lab"
   },
   {
-   "server": "com.kontoxl/kontoxl",
-   "pkg": "kontoxl-mcp",
+   "server": "com.getmcpads/google-ads",
+   "pkg": "@getmcpads/google-ads-mcp-server",
+   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
+   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
+  },
+  {
+   "server": "ai.nace/drex-goose",
+   "pkg": "@nace-ai/drex-goose",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "KontoXL local tools: MCP server for AI assistants, command line and local HTTP API to read"
+   "cur": "Goose extension (stdio MCP server) that adds drex_decide, a tool the model calls to get ca"
   },
   {
-   "server": "com.checkleaked/whatsapp-data",
-   "pkg": "whatsapp-data-sdk",
-   "prev": "TypeScript SDK for the WhatsApp Data API (checkleaked.cc / RapidAPI): profile info, phone ",
-   "cur": "TypeScript SDK and local MCP server for the WhatsApp Data API (checkleaked.cc / RapidAPI):"
-  },
-  {
-   "server": "com.hasdata/facebook",
-   "pkg": "@hasdata/facebook-mcp",
-   "prev": "MCP server for Facebook through HasData's hosted API: a public page or profile by handle w",
-   "cur": "MCP server for Facebook through HasData's hosted API: a public page or profile by handle w"
-  },
-  {
-   "server": "com.getmcpads/meta-ads",
-   "pkg": "@getmcpads/meta-ads-mcp-server",
-   "prev": "Meta Ads MCP server: 42 read tools, 24 opt-in preview-first writes.",
-   "cur": "Meta Ads MCP server: 60 read tools, 56 opt-in preview-first writes."
-  },
-  {
-   "server": "com.fidalon/core-spend",
-   "pkg": "fidalon-mcp",
+   "server": "com.postbing/postbing",
+   "pkg": "postbing",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Fidalon Core stdio MCP server for simulated spending checks and expense reports. No money "
+   "cur": "The Postbing command line: publish SEO articles to your sites, test webhooks locally, and "
+  },
+  {
+   "server": "app.zolvaagent/zolva",
+   "pkg": "@zolva/mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "Zolva's MCP server over stdio: trading agents on Robinhood Chain, every decision with its "
+  },
+  {
+   "server": "com.getrecited/read-api",
+   "pkg": "getrecited-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "GetRecited MCP server for stdio clients: AI visibility of your brands, scans, cited source"
   }
  ]
 }

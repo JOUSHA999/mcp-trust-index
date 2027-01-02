@@ -1,35 +1,35 @@
 {
- "generated_at": "2027-01-01T11:28:09Z",
- "universe_declared_pypi": 472,
+ "generated_at": "2027-01-02T10:40:49Z",
+ "universe_declared_pypi": 469,
  "sample": {
-  "n_sampled": 472,
-  "resolved": 472,
+  "n_sampled": 469,
+  "resolved": 469,
   "unresolved": 0,
-  "version_desync": 90,
-  "desync_pct": 19.1,
+  "version_desync": 88,
+  "desync_pct": 18.8,
   "ci95": [
-   15.8,
-   22.9
+   15.5,
+   22.5
   ],
   "extrapolated_desync": [
-   75,
-   108
+   73,
+   106
   ],
-  "description_drift": 51,
-  "drift_pct": 10.8
+  "description_drift": 53,
+  "drift_pct": 11.3
  },
  "examples_drift": [
   {
-   "server": "com.engineeringcorpus/engineering-corpus",
-   "pkg": "engineering-corpus",
-   "prev": "Placeholder for engineering-corpus; version 0.1 is not out yet.",
-   "cur": "Research agents that study how open-source projects solved your problem and cite every sou"
+   "server": "co.apillow/zillow",
+   "pkg": "apillow-mcp",
+   "prev": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric",
+   "cur": "MCP server for Apillow \u2014 Zillow property data API. Search properties, get Zestimates, pric"
   },
   {
-   "server": "com.nanxor/luftfly-mcp",
-   "pkg": "luftfly-mcp",
-   "prev": "MCP server for the LuftFly Data API: airports, heliports and airstrips, weather, NOTAMs, f",
-   "cur": "MCP server for the LuftFly Data API: NOTAMs by airport, FIR, radius or along a route betwe"
+   "server": "com.tidybytetools/redirect-check-lite",
+   "pkg": "redirect-check-lite",
+   "prev": "Test a site-move redirect map: does every old URL end on the right new page? CLI and MCP s",
+   "cur": "Test a site-move redirect map: does every old URL end on the right new page? CLI and optio"
   },
   {
    "server": "app.zcashswap/crypto-swap-no-kyc-mcp",
@@ -44,40 +44,40 @@
    "cur": "Client for Hashgrid DNA, a search engine that learns from your grades."
   },
   {
-   "server": "com.plainkitbin/plainkitbin-statements",
-   "pkg": "plainkitbin-statements",
-   "prev": "Free offline converter: MT940, camt.053, BAI2, CODA, Norma 43, OFX to CSV, hledger or bean",
-   "cur": "MT940, camt.053, BAI2, OFX, CODA and Norma 43 bank statements to CSV for a spreadsheet pro"
+   "server": "com.hasdata/glassdoor",
+   "pkg": "hasdata-glassdoor-mcp",
+   "prev": "MCP server for Glassdoor through HasData's hosted API. 1,000 free credits every month.",
+   "cur": "MCP server for Glassdoor jobs, salaries and employee reviews through HasData's hosted API."
   },
   {
-   "server": "com.browser-use/browser-use",
-   "pkg": "browser-use",
-   "prev": "Browser agent on Pydantic AI: one persistent Python REPL on raw CDP, cloud or local Chrome",
-   "cur": "Stealth browser infrastructure for AI agents: the open-source browser agent on raw CDP, cl"
+   "server": "com.macaroonnetwork/mcp-server",
+   "pkg": "macaroonnetwork-mcp",
+   "prev": "MCP client for Macaroon Network -- discover and buy from a live marketplace where AI agent",
+   "cur": "MCP discovery router for Macaroon Network categories, sources, vertical MCPs, and x402 USD"
   },
   {
-   "server": "com.memgraph/mcp-memgraph",
-   "pkg": "mcp-memgraph",
-   "prev": "MCP integration and utilities for Memgraph MCP server",
-   "cur": "MCP server for Memgraph: run Cypher queries, explore the graph schema and switch databases"
+   "server": "com.nanxor/luftfly-mcp",
+   "pkg": "luftfly-mcp",
+   "prev": "MCP server for the LuftFly Data API: airports, heliports and airstrips, weather, NOTAMs, f",
+   "cur": "MCP server for the LuftFly Data API: NOTAMs by airport, FIR, radius or along a route betwe"
   },
   {
-   "server": "ai.nauro/nauro",
-   "pkg": "nauro",
-   "prev": "Decision system for software built with AI. Keep your project's direction in human hands a",
-   "cur": "Help coding agents build what you decided. Keep your project's direction in human hands as"
+   "server": "com.matlogica/aadc-mcp",
+   "pkg": "aadc-mcp",
+   "prev": "MatLogica AADC and the AADC Tracer from your coding agent: a local MCP server that checks ",
+   "cur": "MatLogica AADC from your coding agent: exact AAD derivatives and Greeks for Python pricers"
   },
   {
-   "server": "ai.sugra/api-mcp",
-   "pkg": "sugra-api-mcp",
-   "prev": "Connect AI agents to primary sources - markets, macro, entities, news, network, earth and ",
-   "cur": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and "
+   "server": "com.kashrock/kashrock-mcp",
+   "pkg": "kashrock-mcp",
+   "prev": "KashRock esports MCP \u2014 full tier-scoped API for agents. Google login, then build.",
+   "cur": "KashRock esports MCP: full tier-scoped API for agents. Google login, then build."
   },
   {
-   "server": "com.scento/perfume-api",
-   "pkg": "scento-perfume-api",
-   "prev": "Scento Perfume API: a free perfume and fragrance API and MCP server over Scento's verified",
-   "cur": "Free perfume API and perfume MCP server: 1,500+ perfumes, 160+ houses, 400+ raw materials "
+   "server": "com.thetribunl/tribunl",
+   "pkg": "tribunl-mcp",
+   "prev": "MCP server for Tribunl: verify AI-generated code, research, or deliverables in a hardware-",
+   "cur": "MCP server for Tribunl: check AI work in a hardware-attested TEE before you pay or merge, "
   }
  ]
 }

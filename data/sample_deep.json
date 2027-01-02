@@ -1,107 +1,65 @@
 {
- "generated_at": "2027-01-01T11:28:00Z",
- "universe_declared_github_repos": 11659,
- "universe_declared_npm_packages": 2368,
+ "generated_at": "2027-01-02T10:40:43Z",
+ "universe_declared_github_repos": 11569,
+ "universe_declared_npm_packages": 2338,
  "github_sample": {
   "n": 1200,
-  "dead": 193,
-  "dead_pct": 16.1,
+  "dead": 190,
+  "dead_pct": 15.8,
   "ci95": [
-   14.1,
-   18.3
+   13.9,
+   18.0
   ],
   "archived": 5,
-  "no_license": 126,
-  "stale_365d": 11,
+  "no_license": 144,
+  "stale_365d": 17,
   "extrapolated_dead": [
-   1644,
-   2134
+   1608,
+   2082
   ]
  },
  "npm_sample": {
   "n": 800,
   "resolved": 800,
   "unresolved": 0,
-  "version_desync": 186,
-  "desync_pct": 23.2,
+  "version_desync": 176,
+  "desync_pct": 22.0,
   "ci95": [
-   20.5,
-   26.3
+   19.3,
+   25.0
   ],
-  "description_drift": 167,
-  "drift_pct": 20.9,
-  "desc_mismatch_vs_registry": 734,
-  "mismatch_pct": 91.8,
+  "description_drift": 173,
+  "drift_pct": 21.6,
+  "desc_mismatch_vs_registry": 737,
+  "mismatch_pct": 92.1,
   "extrapolated_desync": [
-   485,
-   623
+   451,
+   584
   ]
  },
  "examples_dead_repo": [
+  "davisvillelabs/filmrightsproof",
   "ee324/a2awire",
   "ee324/a2awire",
-  "clpi/clp-mcp",
   "ee324/a2awire",
-  "rambov1/sivut-x402-public-data",
-  "Radarbg/radar-mcp-server",
-  "Youismw/quickcoderhub-web",
-  "kaidos1111/paran-regulatory-mcp",
-  "tokcloner/tokcloner",
-  "marcus160365/numbru-mcp-server",
+  "Scytalex-LLC/pcrzero-mcp",
+  "pareen/vcdir",
+  "elseee/wem",
+  "vmatresu/ailaunchspace",
+  "nickvorobiov/betterjobs",
+  "adrianchinghc/nucleus",
+  "SaveWell/consumer-interface",
+  "ibouazizi/specproof",
+  "altshulerfamilyholdings/mcp-servers",
   "ee324/a2awire",
-  "ee324/a2awire",
-  "bleep-team/bleep",
-  "lateos-ai/website",
-  "ellelion/themeaningofnumbers"
+  "ee324/a2awire"
  ],
  "examples_drift": [
   {
-   "server": "com.getmcpads/tiktok-ads",
-   "pkg": "@getmcpads/tiktok-ads-mcp-server",
-   "prev": "TikTok Ads MCP server: 35 read tools, 30 opt-in preview-first writes.",
-   "cur": "TikTok Ads MCP server: 39 read tools, 43 opt-in preview-first writes."
-  },
-  {
-   "server": "com.dustforge/demipass",
-   "pkg": "demipass",
-   "prev": "Secrets management for LLM sessions. Keep credentials out of context windows.",
-   "cur": "DemiPass is no longer distributed on npm. See https://demipass.com"
-  },
-  {
-   "server": "care.nove/nove",
-   "pkg": "nove-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "MCP server for Nove (nove.care): pregnancy week by week, due date calculator and search, o"
-  },
-  {
-   "server": "com.klakix/mcp",
-   "pkg": "klakix-mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Klakix MCP server for Claude Desktop and any stdio MCP client: generate AI videos, images,"
-  },
-  {
-   "server": "com.chartquery/mcp",
-   "pkg": "@chartquery/mcp",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "ChartQuery MCP server: Generate chart images, diagrams, barcodes, QR codes and thermal lab"
-  },
-  {
-   "server": "com.getmcpads/google-ads",
-   "pkg": "@getmcpads/google-ads-mcp-server",
-   "prev": "Google Ads MCP server: 35 read tools, 13 opt-in preview-first writes.",
-   "cur": "Google Ads MCP server: 36 read tools, 22 opt-in preview-first writes."
-  },
-  {
-   "server": "ai.nace/drex-goose",
-   "pkg": "@nace-ai/drex-goose",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "Goose extension (stdio MCP server) that adds drex_decide, a tool the model calls to get ca"
-  },
-  {
-   "server": "com.postbing/postbing",
-   "pkg": "postbing",
-   "prev": "Temporary package placeholder for staged publishing",
-   "cur": "The Postbing command line: publish SEO articles to your sites, test webhooks locally, and "
+   "server": "ai.nace/mcp",
+   "pkg": "@nace-ai/mcp",
+   "prev": "Connect any stdio MCP client to Nace's hosted MCP server: Drex decisions, documents and wo",
+   "cur": "Parse scanned PDFs and Office files to Markdown with OCR and tables, extract fields with c"
   },
   {
    "server": "app.zolvaagent/zolva",
@@ -110,10 +68,52 @@
    "cur": "Zolva's MCP server over stdio: trading agents on Robinhood Chain, every decision with its "
   },
   {
-   "server": "com.getrecited/read-api",
-   "pkg": "getrecited-mcp",
+   "server": "com.getpathprobe/jackedin",
+   "pkg": "jackedin-mcp",
+   "prev": "Run the JackedIN 1.5.0 local stdio MCP server with one command: npx -y jackedin-mcp. Downl",
+   "cur": "Run the JackedIN 1.5.1 local stdio MCP server with one command: npx -y jackedin-mcp. Downl"
+  },
+  {
+   "server": "cc.ipforai/ipforai",
+   "pkg": "ipforai-mcp",
+   "prev": "MCP server for ipforai.cc: check exit IP, AI official status (weather), regional API reach",
+   "cur": "MCP server for ipforai.cc: check exit IP, AI official status (weather), regional API reach"
+  },
+  {
+   "server": "com.tinyall/mcp",
+   "pkg": "tinyall-mcp",
    "prev": "Temporary package placeholder for staged publishing",
-   "cur": "GetRecited MCP server for stdio clients: AI visibility of your brands, scans, cited source"
+   "cur": "100% local, zero-upload MCP server for image compression (with exact target-KB binary sear"
+  },
+  {
+   "server": "ai.verlon/mcp",
+   "pkg": "@verlon-ai/mcp",
+   "prev": "Model Context Protocol server for Verlon AI. Exposes gates, logs and models as MCP tools s",
+   "cur": "MCP server for Verlon, which gives coding agents like Claude Code every model they need, p"
+  },
+  {
+   "server": "com.hasdata/instagram",
+   "pkg": "@hasdata/instagram-mcp",
+   "prev": "MCP server for public Instagram data through HasData's hosted API: profile lookup by handl",
+   "cur": "MCP server for public Instagram data through HasData's hosted API: profiles, post feeds, r"
+  },
+  {
+   "server": "ai.relaycut/relay-cut",
+   "pkg": "relay-cut-mcp",
+   "prev": "Temporary package placeholder for staged publishing",
+   "cur": "MCP server for Relay Cut, the desktop video editor your agent can drive. Starts the agent "
+  },
+  {
+   "server": "com.getmcpads/pinterest-ads",
+   "pkg": "@getmcpads/pinterest-ads-mcp-server",
+   "prev": "Pinterest Ads MCP server: 29 read tools, 30 opt-in preview-first writes.",
+   "cur": "Pinterest Ads MCP server: 30 read tools, 34 opt-in preview-first writes."
+  },
+  {
+   "server": "com.skopik/mcp",
+   "pkg": "@skopiklabs/mcp",
+   "prev": "Skopik MCP server \u2014 your org's AI agents, tasks, runs, search, and brain files as MCP tool",
+   "cur": "Skopik MCP server \u2014 your org's AI agents, sessions, search, and brain files as MCP tools a"
   }
  ]
 }
